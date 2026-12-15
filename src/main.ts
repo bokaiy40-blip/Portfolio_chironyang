@@ -204,8 +204,7 @@ topographyBackground.className = 'topography-container topography-fallback'
 topographyBackground.setAttribute('aria-hidden', 'true')
 app.prepend(topographyBackground)
 requestAnimationFrame(() => requestAnimationFrame(() => {
-  topographyBackground.classList.remove('topography-fallback')
-  if (!prefersLightMedia()) void import('./topography').then(({ createTopography }) => createTopography(topographyBackground)).catch(() => topographyBackground.classList.add('topography-fallback'))
+  if (!prefersLightMedia()) void import('./topography').then(({ createTopography }) => { topographyBackground.classList.remove('topography-fallback'); createTopography(topographyBackground) }).catch(() => topographyBackground.classList.add('topography-fallback'))
   else topographyBackground.classList.add('topography-fallback')
 }))
 const aboutProfileImage = app.querySelector<HTMLImageElement>('.about-reference-head .profile-image')
@@ -1038,7 +1037,7 @@ const createPracticeWallHover = () => {
     }
     const handlePreviewLoad = () => {
       const loadedSource = previewImage.currentSrc || previewImage.src
-      const expectedSource = activePreviewSource ? new URL(activePreviewSource, window.location.href).href : ''
+      const expectedSource = activePreviewSource ? new URL(mediaUrl(activePreviewSource), window.location.href).href : ''
       if (expectedSource && loadedSource !== expectedSource) return
       preview.classList.remove('is-image-loading')
       resizePreviewToImage()
