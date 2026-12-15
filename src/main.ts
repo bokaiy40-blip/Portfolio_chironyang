@@ -249,6 +249,11 @@ const createAboutTextReveals = () => {
 }
 
 const mainContent = app.querySelector('main')!
+const quickProfile = document.createElement('a')
+quickProfile.href = '/resume/'
+quickProfile.textContent = 'EN / QUICK PROFILE'
+quickProfile.style.cssText = 'display:block;text-align:center;padding:18px;font-size:12px;letter-spacing:.12em;background:#fcfcfb;color:#111;text-decoration:underline;text-underline-offset:4px'
+app.append(quickProfile)
 const skillsSection = document.querySelector<HTMLElement>('#skills')!
 const practiceSection = document.querySelector<HTMLElement>('#practice')!
 const backgroundSection = document.querySelector<HTMLElement>('#background')!
