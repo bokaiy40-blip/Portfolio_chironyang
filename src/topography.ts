@@ -136,7 +136,7 @@ export const createTopography = (container: HTMLElement, options: TopographyOpti
   let renderer: Renderer
 
   try {
-    renderer = new Renderer({ webgl: 2, alpha: true, premultipliedAlpha: true, antialias: false, dpr: Math.min(window.devicePixelRatio || 1, 2) })
+    renderer = new Renderer({ webgl: 2, alpha: true, premultipliedAlpha: true, antialias: false, dpr: Math.min(window.devicePixelRatio || 1, window.matchMedia('(pointer: coarse)').matches ? 1.25 : 2) })
   } catch {
     container.classList.add('topography-fallback')
     return () => {}
