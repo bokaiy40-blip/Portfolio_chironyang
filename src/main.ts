@@ -7,7 +7,7 @@ import { createElement } from 'react'
 import { flushSync } from 'react-dom'
 import { createRoot } from 'react-dom/client'
 import StaggeredMenu, { type StaggeredMenuItem } from './components/StaggeredMenu'
-import { createTopography } from './topography'
+import { mediaUrl, applyResponsiveImage, responsiveImageProps, prefersLightMedia } from './media'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -205,10 +205,11 @@ topographyBackground.setAttribute('aria-hidden', 'true')
 app.prepend(topographyBackground)
 requestAnimationFrame(() => requestAnimationFrame(() => {
   topographyBackground.classList.remove('topography-fallback')
-  createTopography(topographyBackground)
+  if (!prefersLightMedia()) void import('./topography').then(({ createTopography }) => createTopography(topographyBackground)).catch(() => topographyBackground.classList.add('topography-fallback'))
+  else topographyBackground.classList.add('topography-fallback')
 }))
 const aboutProfileImage = app.querySelector<HTMLImageElement>('.about-reference-head .profile-image')
-if (aboutProfileImage) aboutProfileImage.src = '/about-profile-2026.png'
+if (aboutProfileImage) applyResponsiveImage(aboutProfileImage, '/about-profile-2026.png', '120px')
 document.querySelectorAll<HTMLElement>('[data-about-reveal]').forEach((target) => {
   target.textContent = target.dataset.aboutReveal || ''
 })
@@ -287,7 +288,7 @@ const loadPhotographyStack = async () => {
     mobileClickOnly: true,
     cards: photoWallItems.map((item) => createElement('img', {
       key: item.src,
-      src: item.src,
+      ...responsiveImageProps(item.src, '(max-width: 768px) 85vw, 520px'),
       alt: item.alt,
       className: 'photo-wall-card-image',
       loading: item.src.includes('10-大连夜景') ? 'eager' : 'lazy',
@@ -321,15 +322,6 @@ if (hobbyFooter) {
   hobbyTrack?.insertAdjacentHTML('beforeend', yoyoHobbyMarkup)
 }
 hobbyFooter?.remove()
-const yoyoVideos = [...hobbiesSection.querySelectorAll<HTMLVideoElement>('.hobby-editorial-yoyo video')]
-yoyoVideos.forEach((video) => {
-  video.loop = true
-  video.muted = true
-  video.playsInline = true
-  const resumePlayback = () => { video.play().catch(() => undefined) }
-  video.addEventListener('canplay', resumePlayback, { once: true })
-  resumePlayback()
-})
 mainContent.insertBefore(backgroundSection, skillsSection)
 mainContent.insertBefore(practiceSection, skillsSection)
 mainContent.insertBefore(competitionSection, practiceSection)
@@ -354,67 +346,94 @@ socialsSection.querySelector<HTMLElement>('.socials-footer')?.remove()
 
 const setupDeferredMedia = () => {
   const videos = [...document.querySelectorAll<HTMLVideoElement>('video[data-src]')]
-  const socialVideos = videos.filter((video) => video.closest('.social-video-card'))
-  const deferredVideos = videos.filter((video) => !video.closest('.social-video-card'))
-  const loadVideo = (video: HTMLVideoElement, shouldPlay = true) => {
-    if (video.dataset.mediaLoaded === 'true') {
-      if (shouldPlay) video.play().catch(() => undefined)
-      return
-    }
-    const source = video.dataset.src
-    if (!source) return
-    video.dataset.mediaLoaded = 'true'
-    video.preload = 'auto'
-    const poster = video.dataset.poster
-    if (poster) {
-      video.poster = poster
-      video.removeAttribute('data-poster')
-    }
-    const webmSource = video.dataset.webm
-    if (webmSource) {
-      const sourceElement = document.createElement('source')
-      sourceElement.src = webmSource
-      sourceElement.type = 'video/webm'
-      video.append(sourceElement)
-    }
-    const fallbackSource = document.createElement('source')
-    fallbackSource.src = source
-    fallbackSource.type = 'video/mp4'
-    video.append(fallbackSource)
-    if (shouldPlay) {
-      video.addEventListener('canplay', () => { video.play().catch(() => undefined) }, { once: true })
-    }
-    video.load()
-    if (shouldPlay) video.play().catch(() => undefined)
+  const socialVideos = videos.filter(video => video.closest('.social-video-card'))
+  const otherVideos = videos.filter(video => !socialVideos.includes(video))
+  const gallery = socialsSection.querySelector('[data-socials-gallery]')
+  const visible = new Set<HTMLVideoElement>()
+  const manual = new Set<HTMLVideoElement>()
+  let selected = socialVideos.find(video => video.closest('.is-selected')) || socialVideos[0]
+  let galleryVisible = false
+  const setPoster = (video: HTMLVideoElement) => {
+    if (video.dataset.poster && !video.poster) video.poster = mediaUrl(video.dataset.poster)
   }
-  if (!videos.length) return
-  const activateSocialVideo = (video: HTMLVideoElement) => {
-    loadVideo(video)
+  const loadVideo = (video: HTMLVideoElement) => {
+    setPoster(video)
+    if (!video.dataset.mediaLoaded && video.dataset.src) {
+      video.preload = 'metadata'
+      const source = document.createElement('source')
+      source.src = mediaUrl(video.dataset.src)
+      source.type = 'video/mp4'
+      video.append(source)
+      if (video.dataset.webm) {
+        const fallback = document.createElement('source')
+        fallback.src = mediaUrl(video.dataset.webm)
+        fallback.type = 'video/webm'
+        video.append(fallback)
+      }
+      video.dataset.mediaLoaded = 'true'
+      video.load()
+    }
+    video.play().catch(() => undefined)
   }
-  const activateAllSocialVideos = () => socialVideos.forEach((video) => loadVideo(video))
-  socialVideos.forEach((video) => {
-    video.closest<HTMLButtonElement>('.social-video-card')?.addEventListener('click', () => activateSocialVideo(video))
+  videos.forEach(video => {
+    video.autoplay = false
+    video.removeAttribute('autoplay')
+    video.muted = true
+    video.loop = true
+    video.playsInline = true
   })
-  if (!('IntersectionObserver' in window)) {
-    activateAllSocialVideos()
-    deferredVideos.forEach((video) => loadVideo(video))
-    return
-  }
-  const socialObserver = new IntersectionObserver((entries) => {
-    if (!entries.some((entry) => entry.isIntersecting)) return
-    activateAllSocialVideos()
-    socialObserver.disconnect()
-  }, { rootMargin: '160px 0px' })
-  socialObserver.observe(socialsSection)
-  const videoObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return
-      const video = entry.target as HTMLVideoElement
-      loadVideo(video)
-      videoObserver.unobserve(video)
+  const sync = () => {
+    const active = !document.hidden
+    const lite = prefersLightMedia()
+    const hobbyVideo = otherVideos.find(video => visible.has(video) && (!lite || manual.has(video)))
+    const target = active && galleryVisible && selected && (!lite || manual.has(selected)) ? selected : active ? hobbyVideo : undefined
+    videos.forEach(video => {
+      if (video === target) loadVideo(video)
+      else video.pause()
     })
-  }, { rootMargin: '240px 0px' })
-  deferredVideos.forEach((video) => videoObserver.observe(video))
+  }
+  socialVideos.forEach(video => {
+    video.closest('button')?.addEventListener('click', () => {
+      selected = video
+      manual.add(video)
+      sync()
+    })
+  })
+  otherVideos.forEach(video => {
+    video.addEventListener('click', () => { manual.add(video); sync() })
+    video.tabIndex = 0
+    video.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); manual.add(video); sync() }
+    })
+  })
+  if ('IntersectionObserver' in window) {
+    const posterObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return
+        if (entry.target === gallery) socialVideos.forEach(setPoster)
+        else setPoster(entry.target as HTMLVideoElement)
+        posterObserver.unobserve(entry.target)
+      })
+    }, { rootMargin: '600px 0px' })
+    if (gallery) posterObserver.observe(gallery)
+    otherVideos.forEach(video => posterObserver.observe(video))
+    const playbackObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.target === gallery) galleryVisible = entry.isIntersecting
+        else if (entry.isIntersecting) visible.add(entry.target as HTMLVideoElement)
+        else visible.delete(entry.target as HTMLVideoElement)
+      })
+      sync()
+    }, { threshold: 0.15 })
+    if (gallery) playbackObserver.observe(gallery)
+    otherVideos.forEach(video => playbackObserver.observe(video))
+  } else {
+    videos.forEach(setPoster)
+    galleryVisible = true
+  }
+  document.addEventListener('visibilitychange', sync)
+  window.matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', sync)
+  window.addEventListener('pagehide', () => videos.forEach(video => video.pause()))
 }
 setupDeferredMedia()
 
@@ -425,7 +444,7 @@ const setupDeferredImages = () => {
     const source = image.dataset.src
     if (!source) return
     image.dataset.mediaLoaded = 'true'
-    image.src = source
+    applyResponsiveImage(image, source)
     image.removeAttribute('data-src')
   }
   if (!images.length) return
@@ -440,7 +459,7 @@ const setupDeferredImages = () => {
       loadImage(image)
       imageObserver.unobserve(image)
     })
-  }, { rootMargin: '240px 0px' })
+  }, { rootMargin: '500px 400px' })
   images.forEach((image) => imageObserver.observe(image))
 }
 setupDeferredImages()
@@ -1123,7 +1142,8 @@ const createCompetitionPreview = () => {
       preloadedSources.add(src)
       const image = new Image()
       image.decoding = 'async'
-      image.src = src
+      image.fetchPriority = 'low'
+      image.src = mediaUrl(src)
     })
   }
 
@@ -1139,8 +1159,8 @@ const createCompetitionPreview = () => {
     previewVideo.removeAttribute('poster')
     previewVideo.load()
     if (slide.type === 'video') {
-      previewVideo.src = slide.src
-      previewVideo.poster = slide.poster
+      previewVideo.src = mediaUrl(slide.src)
+      previewVideo.poster = mediaUrl(slide.poster)
       previewVideo.setAttribute('aria-label', slide.alt)
       previewVideo.load()
     } else {
@@ -1183,7 +1203,7 @@ const createCompetitionPreview = () => {
     document.body.classList.add('competition-preview-open')
     smoothScroll.stop()
     isOpen = true
-    window.setTimeout(() => preloadSlides(activeSlides), 0)
+    // Only adjacent slides are preloaded by setSlide().
     closeButton.focus()
   }
 
@@ -1526,7 +1546,7 @@ const toggleCard = () => {
     void createAboutTextReveals()
     const aboutMedia = document.querySelector<HTMLImageElement>('#about-expand-media')
     if (aboutMedia?.dataset.src) {
-      aboutMedia.src = aboutMedia.dataset.src
+      applyResponsiveImage(aboutMedia, aboutMedia.dataset.src, '100vw')
       aboutMedia.removeAttribute('data-src')
     }
     aboutFace.scrollTop = 0
