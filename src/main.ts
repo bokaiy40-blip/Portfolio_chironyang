@@ -968,7 +968,8 @@ const createPracticeWallHover = () => {
       const image = new Image()
       image.decoding = 'async'
       image.loading = 'eager'
-      image.src = source
+      image.fetchPriority = 'low'
+      image.src = mediaUrl(source)
       previewImageCache.set(source, image)
       return image
     }
@@ -995,7 +996,7 @@ const createPracticeWallHover = () => {
       const cachedImage = getPreviewImage(source)
       activePreviewSource = source
       preview.classList.toggle('is-image-loading', !(cachedImage?.complete && cachedImage.naturalWidth > 0))
-      previewImage.src = source
+      previewImage.src = mediaUrl(source)
       previewIndex.textContent = row.dataset.practiceIndex || ''
       if (cachedImage?.complete && cachedImage.naturalWidth > 0) resizePreviewToImage()
       if (clientX !== undefined && clientY !== undefined) place(clientX, clientY)
@@ -1164,7 +1165,7 @@ const createCompetitionPreview = () => {
       previewVideo.setAttribute('aria-label', slide.alt)
       previewVideo.load()
     } else {
-      previewImage.src = slide.src
+      previewImage.src = mediaUrl(slide.src)
       previewImage.alt = slide.alt
     }
     caption.textContent = slide.alt
