@@ -1,25 +1,9 @@
-# Performance release checklist
+# Portfolio builds and media
 
-The branch preserves the current interactive design. Social cards use posters and only the selected visible video plays. Reduced-motion or data-saving users can activate a video manually. Competition previews load adjacent slides only.
+Run `pnpm install --frozen-lockfile` and `pnpm build`. The build includes the versioned media in `public/optimized/` and its matching `src/media-manifest.json`. Vite generates both language editions, project pages, résumés and the sitemap. Edit project copy in `scripts/projects.json`.
 
-## Generate optimized assets before deployment
-Install Python 3.12 and FFmpeg, then run:
-```sh
-python -m pip install -r scripts/requirements-media.txt
-python scripts/optimize-media.py
-pnpm install --frozen-lockfile
-pnpm build
-```
-The CI workflow runs these commands and provides an optimized-media artifact. Download it, place the generated files under public/optimized and src/media-manifest.ts, review their sizes and visual fidelity, and commit both before merging for the normal Vercel build. No source media is overwritten. AVIF variants are generated where supported; the current runtime uses WebP responsive variants. Original files remain available. Do not publish the generated manifest without its matching optimized assets.
+After changing source photos or clips, install FFmpeg and the Python dependencies in `scripts/requirements-media.txt`, then run `python scripts/optimize-media.py`. Commit the new media and updated manifest together. Set `FFMPEG` to an executable path if FFmpeg is outside PATH. Browsers select AVIF or WebP by screen width. The project video retains its audio.
 
-## Optional external CDN
-Upload public/optimized contents preserving the /optimized/ prefix to a configured R2/CDN custom domain. Set VITE_MEDIA_BASE_URL to that domain (no trailing path). Confirm HTTP range support, content types, HTTPS and CORS before enabling. Leave unset to serve locally. Vercel cache headers apply to versioned assets only. No cloud account or DNS changes are made by this branch.
+The production domain uses the Cloudflare Pages project `yang-bokai-pepper-portfolio`. From the repository root, `wrangler pages deploy dist --project-name yang-bokai-pepper-portfolio --branch main` publishes the build and the contact function. Versioned media uses the same CDN as the site. A separate media host can be selected with `VITE_MEDIA_BASE_URL` when the full optimized directory is available there.
 
-## Verify
-- Compare before/after Lighthouse mobile and desktop with identical throttling and cold cache; also test repeat visits.
-- Network: only selected social video starts; adjacent cards show posters; leaving section/background tab pauses videos.
-- Test horizontal hobbies scrolling, photo quality, hero flip, keyboard navigation, slideshow, contact form and 3D badge.
-- Check both PDF downloads and /resume/ on the preview deployment.
-- Aim for LCP <= 2.5s, CLS <= .1 and INP <= 200ms at the 75th percentile. No measured improvements are claimed until testing.
-- Audit original media for EXIF GPS and sensitive material before publishing; generated raster files omit EXIF. Contact API already validates inputs and rate-limits submissions; retain server-side controls.
-- Full bilingual interactive site, individual project case studies, PWA offline service worker and broader JS/CSS refactor are separate changes requiring content/design and browser regression testing.
+The service worker keeps the compact résumés available offline and remembers visited project pages. Contact submissions go directly to the server.

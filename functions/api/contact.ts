@@ -24,12 +24,11 @@ const readText = (value: unknown, maxLength: number) => typeof value === 'string
   : ''
 
 const getClientFingerprint = async (request: Request, databaseUrl: string, env: ContactEnvironment) => {
-  const forwardedFor = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown'
-  const userAgent = request.headers.get('user-agent') || ''
+  const forwardedFor = request.headers.get('CF-Connecting-IP') || 'unknown'
   const salt = env.CONTACT_RATE_LIMIT_SALT || databaseUrl
   const digest = await crypto.subtle.digest(
     'SHA-256',
-    new TextEncoder().encode(`${salt}\n${forwardedFor}\n${userAgent}`),
+    new TextEncoder().encode(`${salt}\n${forwardedFor}`),
   )
   return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, '0')).join('')
 }

@@ -1,46 +1,64 @@
-import { optimizedMedia } from './media-manifest'
+import manifest from './media-manifest.json'
 
-export const mediaUrl = (source: string) => {
-  const url = optimizedMedia[source]?.url || source
-  const base = (import.meta.env.VITE_MEDIA_BASE_URL as string | undefined)?.replace(/\/$/, '')
-  return base && url.startsWith('/optimized/') ? base + url : url
+type MediaVariant = { url: string; width?: number; height?: number; srcSet?: string; avifSrcSet?: string; placeholder?: string }
+const variants: Record<string, MediaVariant> = manifest
+const base = import.meta.env.VITE_MEDIA_BASE_URL?.replace(/\/$/, '') ?? ''
+const withBase = (url: string) => url.startsWith('/optimized/') ? base + url : url
+const srcset = (value?: string) => value?.split(', ').map(withBase).join(', ')
+
+export function mediaUrl(source: string, thumbnail = false) {
+  const entry = variants[source]
+  const url = thumbnail && entry?.srcSet ? entry.srcSet.split(' ')[0] : entry?.url ?? source
+  return withBase(url)
 }
 
-const variantSet = (value?: string) => value?.split(', ').map((entry) => {
-  const [url, width] = entry.split(' ')
-  const base = (import.meta.env.VITE_MEDIA_BASE_URL as string | undefined)?.replace(/\/$/, '')
-  return (base ? base + url : url) + ' ' + width
-}).join(', ')
-
-export const responsiveImageProps = (source: string, sizes = '(max-width: 768px) 90vw, 600px') => {
-  const entry = optimizedMedia[source]
+export function imageSources(source: string) {
+  const variant = variants[source]
   return {
-    src: mediaUrl(source),
-    ...(entry?.srcSet ? { srcSet: variantSet(entry.srcSet), sizes } : {}),
+    avif: srcset(variant?.avifSrcSet),
+    webp: srcset(variant?.srcSet),
+    placeholder: variant?.placeholder,
+    width: variant?.width,
+    height: variant?.height,
   }
 }
 
-export const applyResponsiveImage = (image: HTMLImageElement, source: string, sizes?: string) => {
-  const entry = optimizedMedia[source]
-  const props = responsiveImageProps(source, sizes)
-  if (entry?.placeholder) {
-    image.style.backgroundImage = 'url("' + entry.placeholder + '")'
-    image.style.backgroundSize = 'cover'
-    image.style.backgroundPosition = 'center'
-    const clear = () => { image.style.backgroundImage = ''; image.style.backgroundSize = ''; image.style.backgroundPosition = '' }
-    image.addEventListener('load', clear, { once: true })
-    image.addEventListener('error', clear, { once: true })
+export function applyResponsiveImage(image: HTMLImageElement, source: string, sizes = '(max-width: 768px) 92vw, 600px') {
+  const variant = imageSources(source)
+  if (variant.placeholder) {
+    image.style.background = `center / cover url("${variant.placeholder}")`
+    image.onload = () => image.style.removeProperty('background')
   }
-  if (props.srcSet) {
-    image.sizes = props.sizes || '100vw'
-    image.srcset = props.srcSet
+  const existing = image.parentElement instanceof HTMLPictureElement ? image.parentElement : null
+  if (variant.avif) {
+    const picture = existing ?? document.createElement('picture')
+    const avif = picture.querySelector('source') ?? document.createElement('source')
+    avif.type = 'image/avif'
+    avif.sizes = sizes
+    avif.srcset = variant.avif
+    if (!existing) {
+      image.replaceWith(picture)
+      picture.append(avif, image)
+    }
+  } else {
+    existing?.querySelector('source')?.remove()
+  }
+  if (variant.webp) {
+    image.sizes = sizes
+    image.srcset = variant.webp
   } else {
     image.removeAttribute('srcset')
-    image.removeAttribute('sizes')
   }
-  image.src = props.src
+  image.src = mediaUrl(source)
 }
 
-export const prefersLightMedia = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
-  Boolean((navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection?.saveData) ||
-  ['slow-2g', '2g'].includes((navigator as Navigator & { connection?: { effectiveType?: string } }).connection?.effectiveType || '')
+export function prefersLightMedia() {
+  if (new URLSearchParams(location.search).get('mode') === 'lite') return true
+  const device = navigator as Navigator & {
+    deviceMemory?: number
+    connection?: { saveData?: boolean; effectiveType?: string }
+  }
+  return matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    Boolean(device.connection?.saveData) || ['2g', 'slow-2g'].includes(device.connection?.effectiveType ?? '') ||
+    (device.deviceMemory ?? 8) <= 2 || (device.hardwareConcurrency || 8) <= 2
+}

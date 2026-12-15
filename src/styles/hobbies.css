@@ -1,0 +1,277 @@
+/* Static Norris-inspired hobby canvas. The parent stage and track keep the
+   existing horizontal ScrollTrigger; only the old wheel/gallery presentation
+   is replaced with natural-ratio editorial cards. */
+#hobbies.hobby-section {
+  overflow:hidden;
+  font-family:var(--editorial-font, 'Songti SC'),serif;
+}
+
+#hobbies .hobby-scroll-stage {
+  position:sticky;
+  top:0;
+  display:block;
+  width:100%;
+  max-width:none;
+  height:100vh;
+  min-height:620px;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+}
+
+#hobbies .hobby-editorial-track {
+  position:relative;
+  display:flex;
+  width:max-content;
+  height:100%;
+  min-height:inherit;
+  padding:0 clamp(28px,7vw,110px);
+  align-items:stretch;
+  gap:clamp(42px,5vw,102px);
+  will-change:transform;
+}
+
+#hobbies .hobby-editorial-intro,
+#hobbies .hobby-editorial-travel {
+  display:flex;
+  flex:0 0 clamp(270px,30vw,480px);
+  margin:0;
+  padding:0;
+  flex-direction:column;
+  justify-content:center;
+  align-self:stretch;
+}
+
+#hobbies .hobby-editorial-travel {
+  flex-basis:clamp(280px,24vw,390px);
+}
+
+#hobbies .hobby-editorial-meta,
+#hobbies .hobby-editorial-photo figcaption {
+  margin:0 0 14px;
+  color:var(--ink-muted);
+  font-family:var(--sans);
+  font-size:10px;
+  font-weight:500;
+  letter-spacing:.1em;
+  line-height:1.2;
+  text-transform:uppercase;
+}
+
+#hobbies .hobby-editorial-title {
+  display:flex;
+  margin:0;
+  color:var(--ink-text);
+  flex-direction:column;
+  gap:4px;
+  font-weight:400;
+  line-height:1;
+}
+
+#hobbies .hobby-editorial-cn {
+  display:block;
+  font-family:var(--editorial-font, 'Songti SC'),serif;
+  font-size:clamp(25px,2.6vw,46px);
+  font-weight:400;
+  line-height:calc(1em + 4px);
+}
+
+#hobbies .hobby-editorial-en {
+  display:block;
+  font-family:'Brier','Bodoni MT','Didot',Georgia,serif;
+  font-size:clamp(34px,3.35vw,60px);
+  font-weight:700;
+  letter-spacing:-.055em;
+  line-height:calc(1em + 4px);
+}
+
+#hobbies .hobby-editorial-body {
+  max-width:270px;
+  margin:24px 0 0;
+  color:var(--ink-muted);
+  font-family:var(--editorial-font, 'Songti SC'),serif;
+  font-size:13px;
+  font-weight:400;
+  line-height:calc(1em + 4px);
+}
+
+#hobbies .hobby-editorial-photo {
+  flex:0 0 auto;
+  margin:0;
+  padding:0;
+  align-self:flex-start;
+}
+
+#hobbies .hobby-editorial-photo img {
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:none;
+  object-fit:contain;
+  user-select:none;
+  -webkit-user-drag:none;
+}
+
+#hobbies .hobby-editorial-photo--one {
+  width:clamp(240px,24vw,360px);
+  margin-top:clamp(96px,17vh,180px);
+}
+
+#hobbies .hobby-editorial-photo--two {
+  width:clamp(340px,32vw,520px);
+  margin-top:clamp(112px,21vh,240px);
+}
+
+#hobbies .hobby-editorial-photo--three {
+  width:clamp(170px,15vw,250px);
+  margin-top:clamp(66px,11vh,140px);
+}
+
+#hobbies .hobby-editorial-photo--four {
+  width:clamp(150px,12vw,220px);
+  margin-top:clamp(140px,30vh,320px);
+}
+
+#hobbies .hobby-editorial-photo--five {
+  width:clamp(150px,12vw,210px);
+  margin-top:clamp(88px,14vh,170px);
+}
+
+#hobbies .hobby-editorial-photo figcaption {
+  margin-bottom:12px;
+  font-size:9px;
+  letter-spacing:.08em;
+}
+
+#hobbies .hobby-editorial-footer {
+  position:absolute;
+  right:clamp(28px,7vw,110px);
+  bottom:clamp(24px,5vh,56px);
+  display:flex;
+  margin:0;
+  color:var(--ink-muted);
+  font-family:var(--sans);
+  font-size:9px;
+  font-weight:500;
+  gap:20px;
+  letter-spacing:.14em;
+  line-height:1.2;
+  text-transform:uppercase;
+  white-space:nowrap;
+  pointer-events:none;
+}
+
+#hobbies .hobby-editorial-footer span {
+  color:var(--ink-text);
+}
+
+@media (max-width:900px) {
+  #hobbies .hobby-scroll-stage {
+    position:relative;
+    width:min(calc(100% - 32px),680px);
+    height:auto;
+    min-height:0;
+    margin:0 auto;
+    padding:clamp(88px,14vw,132px) 0 clamp(74px,12vw,112px);
+    overflow:visible;
+  }
+
+  #hobbies .hobby-editorial-track {
+    display:grid;
+    width:auto;
+    height:auto;
+    min-height:0;
+    padding:0;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    align-items:start;
+    gap:clamp(36px,8vw,72px) clamp(18px,5vw,46px);
+  }
+
+  #hobbies .hobby-editorial-intro,
+  #hobbies .hobby-editorial-travel {
+    display:block;
+    width:auto;
+    min-height:0;
+    padding:0;
+    grid-column:1 / -1;
+  }
+
+  #hobbies .hobby-editorial-travel {
+    margin-top:clamp(24px,5vw,52px);
+  }
+
+  #hobbies .hobby-editorial-body {
+    max-width:330px;
+    margin-top:18px;
+  }
+
+  #hobbies .hobby-editorial-photo,
+  #hobbies .hobby-editorial-photo--one,
+  #hobbies .hobby-editorial-photo--two,
+  #hobbies .hobby-editorial-photo--three,
+  #hobbies .hobby-editorial-photo--four,
+  #hobbies .hobby-editorial-photo--five {
+    width:100%;
+    max-width:100%;
+    margin-top:0;
+  }
+
+  #hobbies .hobby-editorial-photo--one,
+  #hobbies .hobby-editorial-photo--two {
+    grid-column:1 / -1;
+    width:min(100%,420px);
+  }
+
+  #hobbies .hobby-editorial-photo--two {
+    justify-self:end;
+  }
+
+  #hobbies .hobby-editorial-photo--three,
+  #hobbies .hobby-editorial-photo--four,
+  #hobbies .hobby-editorial-photo--five {
+    width:min(100%,220px);
+  }
+
+  #hobbies .hobby-editorial-photo--four,
+  #hobbies .hobby-editorial-photo--five {
+    justify-self:end;
+  }
+
+  #hobbies .hobby-editorial-footer {
+    position:static;
+    grid-column:1 / -1;
+    justify-self:stretch;
+    margin-top:10px;
+  }
+}
+
+@media (max-width:520px) {
+  #hobbies .hobby-editorial-en {
+    font-size:clamp(30px,10vw,46px);
+  }
+
+  #hobbies .hobby-editorial-cn {
+    font-size:27px;
+  }
+
+  #hobbies .hobby-editorial-photo--three,
+  #hobbies .hobby-editorial-photo--four,
+  #hobbies .hobby-editorial-photo--five {
+    width:min(100%,160px);
+  }
+
+  #hobbies .hobby-editorial-footer {
+    font-size:8px;
+    gap:12px;
+    letter-spacing:.08em;
+  }
+}
+
+/* Fine-tune only the two hobby subtitles; surrounding layout stays unchanged. */
+#hobbies .hobby-editorial-travel {
+  transform:translateY(-25px);
+}
+
+#hobbies .hobby-editorial-yoyo {
+  transform:translateY(40px);
+}

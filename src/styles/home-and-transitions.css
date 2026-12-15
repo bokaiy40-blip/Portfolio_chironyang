@@ -1,0 +1,1226 @@
+/* Homepage resume download: black/white Uiverse-style button with staggered letter swap. */
+.resume-download-button { position:absolute; bottom:clamp(80px,11vh,124px); left:50%; z-index:4; display:inline-flex; width:max-content; min-width:160px; height:48px; padding:0 20px; align-items:center; justify-content:center; gap:8px; overflow:hidden; color:#f1f1f1; background:rgb(0 0 0 / 82%); border:0; border-radius:999px; box-shadow:0 6px 18px rgb(0 0 0 / 16%); cursor:pointer; font-size:15px; font-weight:700; line-height:1; text-decoration:none; transform:translateX(-50%); transition:background-color .2s ease,box-shadow .2s ease,transform .2s ease; }
+.resume-download-button:hover { background:rgb(0 0 0 / 70%); box-shadow:0 9px 22px rgb(0 0 0 / 22%); transform:translateX(-50%) translateY(-2px); }
+.resume-download-button:active { transform:translateX(-50%) scale(.95); }
+.resume-download-button:focus-visible { outline:2px solid #050505; outline-offset:3px; }
+.resume-download-button > svg { position:relative; z-index:2; display:block; width:21px; height:21px; flex:0 0 21px; }
+.resume-download-button .resume-download-base { transform-origin:center; }
+.resume-download-button .resume-download-arrow { transform-box:fill-box; transform-origin:center; }
+.resume-download-button:hover .resume-download-arrow { animation:resume-arrow-drop .56s cubic-bezier(.22,1,.36,1) both; }
+@keyframes resume-arrow-drop { 0% { transform:translateY(0); } 58% { transform:translateY(3px); } 100% { transform:translateY(0); } }
+.resume-download-label { position:relative; z-index:2; display:block; width:60px; height:1em; overflow:hidden; line-height:1; white-space:nowrap; }
+.resume-download-label .resume-span-mother,.resume-download-label .resume-span-mother2 { display:flex; overflow:hidden; line-height:1; }
+.resume-download-label .resume-span-mother { position:relative; z-index:2; }
+.resume-download-label .resume-span-mother2 { position:absolute; top:0; left:0; z-index:2; }
+.resume-download-label .resume-span-mother span,.resume-download-label .resume-span-mother2 span { display:block; transition:transform .2s ease; }
+.resume-download-label .resume-span-mother span:nth-child(2),.resume-download-label .resume-span-mother2 span:nth-child(2) { transition-duration:.3s; }
+.resume-download-label .resume-span-mother span:nth-child(3),.resume-download-label .resume-span-mother2 span:nth-child(3) { transition-duration:.4s; }
+.resume-download-label .resume-span-mother span:nth-child(4),.resume-download-label .resume-span-mother2 span:nth-child(4) { transition-duration:.5s; }
+.resume-download-label .resume-span-mother2 span { transform:translateY(-1.2em); }
+.resume-download-button:hover .resume-span-mother { position:absolute; top:0; left:0; }
+.resume-download-button:hover .resume-span-mother span { transform:translateY(1.2em); }
+.resume-download-button:hover .resume-span-mother2 span { transform:translateY(0); }
+.resume-download-button.is-lens-active { color:#050505; background:#fff; box-shadow:0 8px 22px rgb(0 0 0 / 20%); }
+.resume-download-button.is-lens-active:hover { color:#050505; background:#fff; }
+.resume-download-menu { position:fixed; top:var(--resume-menu-y,50%); left:var(--resume-menu-x,50%); z-index:110; display:grid; visibility:hidden; width:min(228px,calc(100vw - 32px)); padding:6px; gap:4px; border:1px solid rgb(255 255 255 / 34%); border-radius:18px; background:rgb(5 5 5 / 92%); box-shadow:0 18px 45px rgb(0 0 0 / 24%); opacity:0; pointer-events:none; transform:translate(-50%,calc(-100% + 8px)); transition:opacity .2s ease,visibility .2s ease,transform .2s ease; }
+.resume-download-menu.is-open { visibility:visible; opacity:1; pointer-events:auto; transform:translate(-50%,-100%); }
+.resume-download-menu a { display:flex; min-height:52px; padding:9px 12px; align-items:center; justify-content:space-between; gap:18px; border-radius:12px; color:#f5f5f5; text-decoration:none; transition:color .18s ease,background-color .18s ease; }
+.resume-download-menu a:hover,.resume-download-menu a:focus-visible { color:#050505; background:#d2ff00; outline:none; }
+.resume-download-menu a span { font-size:13px; font-weight:700; }
+.resume-download-menu a small { color:currentColor; font-size:9px; font-weight:500; letter-spacing:.08em; opacity:.7; }
+@media (max-width:600px) { .resume-download-button { bottom:clamp(70px,12vh,100px); min-width:142px; height:42px; padding:0 14px; gap:6px; font-size:13px; } .resume-download-button > svg { width:19px; height:19px; flex-basis:19px; } .resume-download-label { width:52px; } }
+@media (prefers-reduced-motion:reduce) { .resume-download-button,.resume-download-label .resume-span-mother span,.resume-download-label .resume-span-mother2 span,.resume-download-menu { transition:none; } .resume-download-button:hover .resume-download-arrow { animation:none; } }
+/* Keep each competition image at its natural ratio so the media frame has no vertical letterboxing. */
+.competition-grid { align-items:start; }
+.competition-card { min-height:0; align-items:stretch; }
+.competition-media { min-height:0; height:100%; align-self:stretch; }
+.competition-media img { height:100%; min-height:0; object-fit:cover; }
+@media (max-width:600px) { .competition-card { align-items:start; } .competition-media { height:auto; align-self:start; } .competition-media img { height:auto; min-height:0; object-fit:cover; } }
+/* Present the four awards as a full-width vertical sequence. */
+.competition-grid { grid-template-columns:minmax(0,1fr); gap:14px; }
+.competition-card { height:clamp(300px,28vw,360px); min-height:0; grid-template-columns:minmax(0,1fr) minmax(300px,1fr); }
+.competition-info { padding:24px; }
+.competition-info .card-topline { margin-bottom:48px; }
+.competition-award { display:block; width:auto; max-width:none; margin-bottom:20px; padding:0; border:0; color:#050505; background:none; box-shadow:none; font-size:18px; font-weight:600; letter-spacing:normal; line-height:normal; text-shadow:none; }
+.competition-award::after { content:none; }
+.coverflow-gallery-shell { width:100%; min-height:360px; overflow:hidden; border:1px solid rgb(255 255 255 / 24%); background:#0a0a0a; }
+.coverflow-gallery-shell:focus-visible { outline:1px solid #fff; outline-offset:-2px; }
+@media (max-width:600px) { .competition-card { height:auto; min-height:0; grid-template-columns:1fr; } .competition-info { padding:20px; } .competition-award { font-size:18px; } }
+/* Quiet topographic motion replaces the dot field without changing the page layout. */
+#app { position:relative; }
+#topography-background { position:fixed; z-index:0; inset:0; width:100%; height:100%; overflow:hidden; pointer-events:none; opacity:.98; }
+#topography-background .topography-canvas { display:block; width:100%; height:100%; filter:saturate(.25); }
+#topography-background.topography-fallback { background:repeating-radial-gradient(ellipse at 20% 20%,transparent 0 54px,rgb(120 128 138 / 14%) 55px 56px,transparent 57px 104px); }
+main { position:relative; z-index:1; }
+.hero-frame { background-color:rgb(254 254 254 / 88%); background-image:none; }
+.white-section { background-color:rgb(252 252 251 / 88%); background-image:none; }
+.brand-line:first-child { transform:scaleX(1) scaleY(1.2); }
+.brand-line:last-child { transform:scaleX(1) scaleY(1.2); }
+@media (max-width:600px) { .brand-line:first-child,.brand-line:last-child { transform:scaleX(1) scaleY(1.2); } }
+
+/* Vertical editorial competition chapters: the ON THE MOVE rhythm, translated into a scroll-first stack. */
+#competitions.competition-parallax-ready { overflow:hidden; }
+#competitions .competition-grid { display:flex; flex-direction:column; gap:clamp(72px,11vw,156px); }
+#competitions .competition-card { display:grid; min-height:min(78vh,720px); grid-template-columns:minmax(0,1.06fr) minmax(300px,.94fr); gap:clamp(18px,3vw,48px); border:0; background:transparent; opacity:calc(.64 + var(--competition-focus,1) * .36); transition:opacity 500ms ease; will-change:opacity; }
+#competitions .competition-card:nth-child(even) { grid-template-columns:minmax(300px,.94fr) minmax(0,1.06fr); }
+#competitions .competition-media { align-self:center; height:clamp(380px,48vw,600px); min-height:0; border:1px solid var(--line); background:#e8e8e4; box-shadow:0 22px 55px rgb(0 0 0 / 8%); }
+#competitions .competition-media img { height:100%; min-height:0; object-fit:cover; transform:translate3d(0,var(--competition-image-y,0px),0) scale(var(--competition-image-scale,1.06)); will-change:transform; }
+#competitions .competition-info { align-self:center; min-height:clamp(430px,54vw,610px); justify-content:space-between; padding:clamp(28px,4.5vw,64px); border:1px solid var(--line); background:rgb(255 255 255 / 66%); box-shadow:0 22px 55px rgb(0 0 0 / 5%); transform:translate3d(0,var(--competition-copy-y,0px),0); transition:transform 700ms cubic-bezier(.16,1,.3,1); will-change:transform; }
+#competitions .competition-card:nth-child(even) .competition-media { order:2; }
+#competitions .competition-card:nth-child(even) .competition-info { order:1; }
+#competitions .competition-info .card-topline { margin-bottom:clamp(46px,7vw,92px); }
+#competitions .competition-info h3 { max-width:620px; font-size:clamp(30px,4.6vw,66px); line-height:.95; letter-spacing:-.06em; }
+#competitions .competition-award { font-size:clamp(20px,2vw,30px); }
+#competitions .competition-info p { max-width:520px; font-size:clamp(12px,1.1vw,15px); line-height:1.8; }
+#competitions .competition-card:hover { opacity:1; }
+
+@media (max-width:900px) {
+  #competitions .competition-card,#competitions .competition-card:nth-child(even) { min-height:650px; grid-template-columns:minmax(0,1.04fr) minmax(250px,.96fr); gap:18px; }
+  #competitions .competition-media { height:clamp(340px,50vw,500px); }
+  #competitions .competition-info { min-height:500px; padding:30px; }
+}
+
+@media (max-width:600px) {
+  #competitions .competition-grid { gap:72px; }
+  #competitions .competition-card,#competitions .competition-card:nth-child(even) { display:grid; min-height:0; grid-template-columns:1fr; gap:14px; }
+  #competitions .competition-card:nth-child(even) .competition-media,#competitions .competition-card:nth-child(even) .competition-info { order:initial; }
+  #competitions .competition-media { width:100%; height:clamp(280px,78vw,430px); }
+  #competitions .competition-info { min-height:360px; padding:24px 20px; }
+  #competitions .competition-info .card-topline { margin-bottom:32px; }
+  #competitions .competition-info h3 { font-size:clamp(28px,9vw,44px); }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  #competitions .competition-card { opacity:1; }
+  #competitions .competition-media img { transform:scale(1.04); }
+  #competitions .competition-info { transform:none; transition:none; }
+}
+
+/* Keep the full competition photo visible while the media panel carries the parallax movement. */
+#competitions .competition-media { transform:translate3d(0,var(--competition-image-y,0px),0); transition:transform 700ms cubic-bezier(.16,1,.3,1); will-change:transform; }
+#competitions .competition-media img { object-fit:contain; transform:none; }
+#competitions .competition-info { min-height:clamp(360px,42vw,520px); padding:clamp(24px,3.8vw,48px); }
+
+@media (max-width:900px) {
+  #competitions .competition-info { min-height:410px; padding:26px; }
+}
+
+@media (max-width:600px) {
+  #competitions .competition-media { transform:none; }
+  #competitions .competition-info { min-height:320px; padding:22px 20px; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  #competitions .competition-media { transform:none; transition:none; }
+  #competitions .competition-media img { transform:none; }
+}
+
+/* Compact vertical rhythm: full-bleed photos and two-to-three award chapters per desktop viewport. */
+#competitions .competition-grid { gap:clamp(28px,4vw,58px); }
+#competitions .competition-card,#competitions .competition-card:nth-child(even) { min-height:0; height:clamp(280px,34vh,390px); }
+#competitions .competition-media { height:100%; }
+#competitions .competition-media img { object-fit:cover; transform:none; }
+#competitions .competition-info { min-height:0; height:100%; padding:clamp(20px,2.8vw,38px); }
+#competitions .competition-info .card-topline { margin-bottom:clamp(20px,3vw,42px); }
+#competitions .competition-info h3 { font-size:clamp(24px,3.2vw,46px); }
+#competitions .competition-award { margin-bottom:12px; font-size:clamp(18px,1.6vw,25px); }
+#competitions .competition-info p { font-size:clamp(11px,1vw,13px); line-height:1.65; }
+
+@media (max-width:600px) {
+  #competitions .competition-card,#competitions .competition-card:nth-child(even) { height:auto; }
+  #competitions .competition-media { height:clamp(230px,58vw,330px); }
+  #competitions .competition-info { height:auto; min-height:280px; }
+}
+
+/* Use each source image's natural ratio so the complete photo remains visible without letterboxing. */
+#competitions .competition-card,#competitions .competition-card:nth-child(even) { height:auto; min-height:0; grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr); }
+#competitions .competition-media { height:auto; aspect-ratio:var(--competition-image-ratio,1.32 / 1); align-self:center; }
+#competitions .competition-media img { object-fit:contain; }
+#competitions .competition-info { min-height:0; height:100%; align-self:stretch; }
+#competitions .competition-info h3 { overflow:visible; font-size:clamp(18px,1.75vw,32px); letter-spacing:-.055em; white-space:nowrap; }
+
+@media (max-width:900px) {
+  #competitions .competition-card,#competitions .competition-card:nth-child(even) { height:auto; min-height:0; grid-template-columns:minmax(0,.74fr) minmax(0,1.26fr); }
+  #competitions .competition-media { height:auto; }
+}
+
+@media (max-width:600px) {
+  #competitions .competition-card,#competitions .competition-card:nth-child(even) { grid-template-columns:1fr; }
+  #competitions .competition-media { width:100%; height:auto; }
+  #competitions .competition-info { height:auto; min-height:280px; }
+  #competitions .competition-info h3 { font-size:clamp(18px,5.6vw,28px); }
+}
+
+@media (min-width:601px) {
+  #competitions .competition-card,#competitions .competition-card:nth-child(even) { grid-template-columns:minmax(280px,clamp(300px,32vw,460px)) minmax(0,1fr); }
+}
+
+/* Equalize both alternating sides so every image frame and text frame has the same footprint. */
+@media (min-width:601px) {
+  #competitions .competition-card,#competitions .competition-card:nth-child(even) { height:clamp(280px,34vh,390px); grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+  #competitions .competition-media { width:100%; height:100%; aspect-ratio:auto; }
+  #competitions .competition-info { width:100%; height:100%; }
+  #competitions .competition-info h3 { font-size:clamp(18px,1.55vw,28px); }
+}
+
+@media (max-width:600px) {
+  #competitions .competition-info h3 { font-size:clamp(18px,5.2vw,27px); }
+}
+
+@media (min-width:901px) {
+  #hobbies .hobby-wheel-layout { grid-template-columns:minmax(360px,.75fr) minmax(0,1.25fr); }
+  #hobbies .option-wheel { --ow-inset:22px; }
+}
+
+/* Click the header contact button to release the interactive ID badge below it. */
+.contact-badge-popover {
+  position:absolute;
+  top:calc(100% + 10px);
+  right:clamp(10px,1.2vw,24px);
+  z-index:30;
+  width:clamp(250px,24vw,360px);
+  height:clamp(390px,58vh,560px);
+  overflow:hidden;
+  visibility:hidden;
+  pointer-events:none;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  opacity:0;
+  transform:translate3d(0,-30px,0) scale(.94);
+  transform-origin:top center;
+  transition:visibility 0s linear 460ms,opacity 360ms ease,transform 460ms cubic-bezier(.16,1,.3,1);
+}
+.contact-badge-popover.is-open {
+  visibility:visible;
+  pointer-events:auto;
+  opacity:1;
+  transform:translate3d(0,0,0) scale(1);
+  transition-delay:0s;
+}
+.contact-badge-popover > div { width:100%; height:100%; }
+.contact-badge-popover canvas { touch-action:none; }
+.contact-button.is-open { color:#050505; background:#fff; box-shadow:0 8px 24px rgb(0 0 0 / 16%); }
+@media (max-width:600px) {
+  .contact-badge-popover {
+    right:-4px;
+    width:min(260px,calc(100vw - 28px));
+    height:min(440px,58vh);
+  }
+}
+
+/* Norris-inspired section handoff: the light surface and dark-green chapters share one scroll blend. */
+#practice.ink-section,
+#hobbies.ink-section {
+  --ink-bg:var(--paper);
+  --ink-text:var(--ink);
+  --ink-muted:rgb(5 5 5 / 58%);
+  --ink-line:rgb(5 5 5 / 24%);
+  color:var(--ink-text);
+  background:var(--ink-bg);
+  transition:background-color 80ms linear,color 80ms linear;
+}
+#practice .section-heading h2,
+#practice .timeline-content h3,
+#hobbies .section-heading h2,
+#hobbies .hobby-wheel-pane h3,
+#hobbies .hobby-detail h3,
+#practice .timeline-date,
+#practice .item-kicker,
+#practice .timeline-content>p:last-child,
+#hobbies .hobby-wheel-hint,
+#hobbies .hobby-detail-copy>p:last-child,
+#hobbies .hobby-detail-footer,
+#practice .section-heading .eyebrow,
+#practice .section-heading .section-note,
+#hobbies .section-heading .eyebrow,
+#hobbies .section-heading .section-note {
+  color:var(--ink-text);
+  transition:color 80ms linear;
+}
+#practice .section-heading .eyebrow,
+#practice .section-heading .section-note,
+#practice .timeline-date,
+#practice .item-kicker,
+#practice .timeline-content>p:last-child,
+#hobbies .section-heading .eyebrow,
+#hobbies .section-heading .section-note,
+#hobbies .hobby-wheel-hint,
+#hobbies .hobby-detail-copy>p:last-child,
+#hobbies .hobby-detail-footer {
+  color:var(--ink-muted);
+}
+#practice .timeline,
+#practice .timeline-item,
+#hobbies .hobby-detail-footer {
+  border-color:var(--ink-line);
+  transition:border-color 80ms linear;
+}
+#hobbies .option-wheel {
+  --ow-text-color:var(--ink-muted);
+  --ow-active-color:var(--ink-text);
+}
+#hobbies .hobby-wheel-pane,
+#hobbies .hobby-detail {
+  border:0;
+  box-shadow:none;
+}
+
+/* The home card should sit flush with the viewport without a focus outline becoming a black edge. */
+#home.hero-frame,
+#home.hero-frame:focus,
+#home.hero-frame:focus-visible {
+  border:0;
+  outline:0;
+  box-shadow:none;
+}
+
+/* TiltedCard capability grid. The source artwork is the visual surface; copy stays readable below it. */
+#skills .skill-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(24px,3vw,42px); }
+#skills .skill-card {
+  min-height:0;
+  padding:0;
+  overflow:visible;
+  border:0;
+  background:transparent;
+  transition:transform 260ms ease;
+}
+#skills .skill-card:hover { border:0; background:transparent; transform:none; }
+#skills .skill-card-tilt { width:100%; height:clamp(270px,28vw,350px); }
+#skills .skill-card-copy { padding:22px 2px 0; }
+#skills .skill-card-copy .card-topline { margin-bottom:20px; }
+#skills .skill-card-copy h3 { margin-bottom:12px; font-size:clamp(24px,2.4vw,34px); }
+#skills .skill-card-copy p { min-height:0; margin-bottom:18px; }
+#skills .tilted-skill-overlay { display:flex; width:100%; height:100%; padding:28px; flex-direction:column; justify-content:space-between; color:#f7f6ec; pointer-events:none; }
+#skills .tilted-skill-index { color:#d9ff00; font-size:12px; font-weight:700; letter-spacing:.2em; }
+#skills .tilted-skill-title { max-width:80%; color:#f7f6ec; font-size:clamp(22px,2.8vw,40px); line-height:1; text-shadow:0 2px 18px rgb(0 0 0 / 25%); }
+#skills .tilted-card-caption { color:#f7f6ec; background:#253022; }
+@media (max-width:900px) {
+  #skills .skill-grid { grid-template-columns:1fr; justify-items:start; }
+  #skills .skill-card { justify-content:flex-start; }
+  #skills .skill-card-tilt { height:clamp(260px,54vw,360px); margin-right:0; margin-left:0; }
+}
+@media (max-width:640px) {
+  #skills .skill-card-tilt { width:min(100%,520px); max-width:520px; height:270px; }
+  #skills .tilted-skill-overlay { padding:22px; }
+}
+
+/* Fill the side gutters with a softened version of the same photo without cropping the complete foreground image. */
+#competitions .competition-media { background:#111; isolation:isolate; }
+#competitions .competition-media::before { position:absolute; z-index:-1; inset:-18px; background-image:var(--competition-image-url); background-position:center; background-size:cover; content:''; filter:blur(16px); opacity:.62; transform:scale(1.08); }
+#competitions .competition-media img { position:relative; z-index:1; object-fit:contain; }
+#competitions .competition-media::after { z-index:2; background:linear-gradient(180deg,transparent 42%,rgb(0 0 0 / 18%)); }
+
+/* Let the four capability cards share the full content width, with every
+   description and skill tag living on the TiltedCard surface itself. */
+#skills { overflow:visible; }
+#skills .section-inner,
+#skills .skill-grid { overflow:visible; }
+#skills .skill-grid {
+  width:100%;
+  max-width:none;
+  margin:0 auto;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  justify-content:center;
+  justify-items:center;
+  align-items:stretch;
+  gap:clamp(24px,3vw,42px);
+}
+#skills .skill-card { display:flex; width:100%; min-width:0; justify-content:center; }
+#skills .skill-card-tilt { width:min(100%,520px); max-width:520px; height:clamp(300px,30vw,390px); margin:0 auto; overflow:visible; }
+#skills .skill-card-copy { display:none; }
+#skills .tilted-skill-overlay {
+  display:flex;
+  width:100%;
+  height:100%;
+  padding:clamp(22px,2.5vw,34px);
+  flex-direction:column;
+  justify-content:space-between;
+  color:#f7f6ec;
+  pointer-events:none;
+}
+#skills .tilted-skill-top { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+#skills .tilted-skill-index,
+#skills .tilted-skill-label { color:#d9ff00; font-size:11px; font-weight:700; letter-spacing:.18em; }
+#skills .tilted-skill-copy { display:flex; max-width:94%; flex:1; flex-direction:column; justify-content:center; gap:12px; }
+#skills .tilted-skill-title { display:block; max-width:100%; color:#f7f6ec; font-size:clamp(24px,3vw,42px); line-height:1; text-shadow:0 2px 18px rgb(0 0 0 / 25%); }
+#skills .tilted-skill-body { max-width:620px; margin:0; color:rgb(247 246 236 / 88%); font-size:clamp(12px,1.15vw,16px); line-height:1.65; text-shadow:0 1px 10px rgb(0 0 0 / 30%); }
+#skills .tilted-skill-tags { display:flex; flex-wrap:wrap; gap:6px; }
+#skills .tilted-skill-tags span { padding:5px 8px; border:1px solid rgb(247 246 236 / 52%); border-radius:999px; color:#f7f6ec; font-size:10px; line-height:1.1; }
+
+@media (max-width:1100px) {
+  #skills .skill-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:640px) {
+  #skills .skill-grid { grid-template-columns:1fr; }
+  #skills .skill-card-tilt { width:min(100%,520px); max-width:520px; height:300px; }
+  #skills .tilted-skill-overlay { padding:22px; }
+}
+
+/* On narrow layouts the full card must stay inside the readable content edge.
+   Keep the single-column cards left-aligned so the right side cannot be cropped. */
+@media (max-width:900px) {
+  #skills .skill-grid { grid-template-columns:1fr; justify-items:start; }
+  #skills .skill-card { justify-content:flex-start; }
+  #skills .skill-card-tilt { width:min(100%,520px); max-width:520px; margin-right:0; margin-left:0; }
+}
+
+/* The photography stage inherits the same animated green surface instead of
+   introducing a separate black frame behind the coverflow. */
+#hobbies.ink-section { --gallery-surface:var(--ink-bg); --gallery-dim:rgb(20 30 20 / 78%); --gallery-overlay:rgb(48 58 45 / 72%); }
+#hobbies .coverflow-gallery-shell { border:0; background:transparent; }
+#hobbies .coverflow-gallery-shell > div { background:transparent !important; }
+
+/* The competition chapter uses one shared row height on both alternating sides.
+   The complete source image stays visible with a quiet paper fill—no blurred copy. */
+#competitions .competition-card,
+#competitions .competition-card:nth-child(even) {
+  height:clamp(320px,34vw,470px);
+  min-height:0;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  align-items:stretch;
+}
+#competitions .competition-media,
+#competitions .competition-card:nth-child(even) .competition-media {
+  order:initial;
+  width:100%;
+  height:100%;
+  min-height:0;
+  align-self:stretch;
+  border:1px solid var(--line);
+  background:var(--paper);
+  box-shadow:none;
+  transform:none !important;
+}
+#competitions .competition-card:nth-child(even) .competition-media { order:2; }
+#competitions .competition-card:nth-child(even) .competition-info { order:1; }
+#competitions .competition-media::before,
+#competitions .competition-media::after { display:none; }
+#competitions .competition-media img {
+  position:relative;
+  z-index:1;
+  width:100%;
+  height:100%;
+  min-height:0;
+  object-fit:contain;
+  transform:none !important;
+  filter:grayscale(.35) contrast(1.04);
+}
+#competitions .competition-info,
+#competitions .competition-card:nth-child(even) .competition-info {
+  width:100%;
+  height:100%;
+  min-height:0;
+  align-self:stretch;
+  border:1px solid var(--line);
+  background:rgb(255 255 255 / 66%);
+  box-shadow:none;
+  transform:none !important;
+}
+#competitions .competition-info h3 { white-space:nowrap; overflow:visible; font-size:clamp(18px,1.55vw,28px); }
+#competitions.competition-parallax-ready { overflow:visible; }
+
+/* The two brand rows use the same left and right anchors: C/Y share the start,
+   while N/G share the end. Individual glyphs let the shorter YANG row breathe
+   without making either line look compressed. */
+.brand { width:124px; height:64px; align-items:stretch; font-size:38px; }
+.brand-line {
+  display:flex;
+  width:100%;
+  align-items:flex-start;
+  justify-content:flex-start;
+  gap:0;
+  letter-spacing:0;
+  transform:none !important;
+  transform-origin:left top;
+}
+.brand-line > span { display:block; flex:0 0 auto; }
+.brand-line > span:last-child { margin-left:0; }
+.brand-line:first-child { font-family:Georgia,'Times New Roman',serif; font-size:.72em; font-weight:400; }
+.brand-line:last-child { font-size:1.08em; font-weight:700; transform:scaleY(1.08) !important; }
+@media (max-width:600px) {
+  .brand { width:92px; height:48px; font-size:28px; }
+  .brand-line:last-child { transform:scaleY(.9) !important; transform-origin:left top; }
+}
+
+/* The same topography becomes a crisp white contour when either dark chapter
+   is in the reading position, so it remains visible through the translucent
+   green surface. */
+#topography-background .topography-canvas {
+  opacity:var(--hobby-topography-opacity,.94);
+}
+html.is-on-dark-section #topography-background .topography-canvas {
+  filter:var(--hobby-topography-filter,grayscale(1) brightness(2.45) contrast(1.28));
+  transition:filter 280ms ease;
+}
+
+/* Scroll-driven hobby chapter: the title is the first panel, then the existing
+   hobby selector and photography gallery slide in from the right. */
+#hobbies.hobby-section {
+  overflow:hidden;
+}
+#hobbies .hobby-scroll-stage {
+  position:sticky;
+  top:0;
+  display:block;
+  width:100%;
+  max-width:none;
+  height:100vh;
+  min-height:620px;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+}
+#hobbies .hobby-scroll-track {
+  display:flex;
+  width:max-content;
+  height:100%;
+  min-height:inherit;
+  padding:0 clamp(28px,7vw,110px);
+  align-items:stretch;
+  gap:clamp(34px,7vw,120px);
+  will-change:transform;
+}
+#hobbies .hobby-scroll-track > .section-heading {
+  display:flex;
+  width:min(66vw,960px);
+  height:100%;
+  min-height:inherit;
+  margin:0;
+  padding:clamp(90px,12vh,156px) 0 clamp(64px,8vh,110px);
+  align-items:flex-start;
+  justify-content:center;
+  flex:0 0 min(66vw,960px);
+  flex-direction:column;
+}
+#hobbies .hobby-scroll-track > .section-heading .section-note {
+  max-width:330px;
+  margin:28px 0 0;
+  text-align:left;
+}
+#hobbies .hobby-scroll-track > .hobby-wheel-layout {
+  width:min(94vw,1260px);
+  height:min(70vh,650px);
+  min-height:0;
+  margin:auto 0;
+  flex:0 0 min(94vw,1260px);
+}
+#hobbies .hobby-scroll-track .hobby-wheel-pane,
+#hobbies .hobby-scroll-track .hobby-detail {
+  min-height:0;
+}
+
+@media (max-width:900px) {
+  #hobbies .hobby-scroll-stage {
+    position:relative;
+    width:min(calc(100% - 32px),1180px);
+    max-width:1180px;
+    height:auto;
+    min-height:0;
+    margin:0 auto;
+    padding:clamp(78px,12vw,156px) 0;
+    overflow:visible;
+  }
+  #hobbies .hobby-scroll-track {
+    display:block;
+    width:auto;
+    height:auto;
+    min-height:0;
+    padding:0;
+  }
+  #hobbies .hobby-scroll-track > .section-heading {
+    display:flex;
+    width:auto;
+    height:auto;
+    min-height:0;
+    margin:0 0 clamp(30px,5vw,48px);
+    padding:0;
+    align-items:flex-start;
+    justify-content:space-between;
+    flex:none;
+    flex-direction:column;
+  }
+  #hobbies .hobby-scroll-track > .section-heading .section-note {
+    margin:0;
+    text-align:left;
+  }
+  #hobbies .hobby-scroll-track > .hobby-wheel-layout {
+    width:100%;
+    height:auto;
+    margin:0;
+  }
+}
+
+/* Scroll-driven chapter handoff: the practice surface enters over the previous
+   chapter while its background is already blending from paper into green. */
+#competitions,
+#practice { position:relative; will-change:transform,opacity; }
+#competitions { z-index:2; }
+#practice { z-index:3; }
+
+@media (max-width:600px) {
+  #competitions .competition-card,
+  #competitions .competition-card:nth-child(even) {
+    height:auto;
+    grid-template-columns:1fr;
+  }
+  #competitions .competition-card:nth-child(even) .competition-media,
+  #competitions .competition-card:nth-child(even) .competition-info { order:initial; }
+  #competitions .competition-media { height:clamp(230px,58vw,330px); }
+  #competitions .competition-info { height:auto; min-height:280px; }
+  #competitions .competition-info h3 { white-space:normal; font-size:clamp(18px,5.2vw,27px); }
+}
+
+/* About page text is rendered by the supplied Block Text Reveal component.
+   These host rules mirror the former type scale and spacing exactly. */
+.about-title-reveal {
+  margin:0;
+  color:#fff;
+  font-size:clamp(52px,8vw,112px);
+  line-height:.88;
+  letter-spacing:-.07em;
+}
+.about-copy-reveal { max-width:650px; margin:0 0 18px; color:rgb(255 255 255 / 88%); font-size:clamp(14px,1.4vw,20px); line-height:1.72; }
+.about-facts .about-fact-label,
+.about-facts .about-fact-value,
+.about-facts .about-fact-label > div,
+.about-facts .about-fact-value > div {
+  display:block;
+  min-width:0;
+  min-height:0;
+  margin:0;
+  padding:0;
+  border:0;
+  background:transparent;
+}
+.about-facts .about-fact-label,
+.about-facts .about-fact-value { width:auto; flex:0 1 auto; font-size:clamp(13px,1.3vw,18px); }
+.about-facts .about-fact-label { color:rgb(255 255 255 / 58%); }
+.about-facts .about-fact-value { color:#fff; font-weight:500; text-align:right; }
+.about-facts .about-fact-label p,
+.about-facts .about-fact-value p { margin:0; }
+
+/* Uiverse-style sweep for the homepage contact button, scoped so the rest of
+   the site's buttons keep their existing appearance. */
+.contact-button {
+  position:relative;
+  overflow:hidden;
+  border:0;
+  border-radius:500px;
+  background:#66ff66;
+  color:ghostwhite;
+  font-weight:700;
+  letter-spacing:.05rem;
+  box-shadow:0 5px 16px rgb(0 0 0 / 10%);
+}
+.contact-button > span { position:relative; z-index:10; transition:color .4s ease; }
+.contact-button:hover > span { color:#000; }
+.contact-button::before,
+.contact-button::after { position:absolute; z-index:0; top:0; left:0; width:100%; height:100%; pointer-events:none; }
+.contact-button::before { content:''; width:120%; left:-10%; background:#000; transform:skew(30deg); transition:transform .4s cubic-bezier(.3,1,.8,1); }
+.contact-button:hover::before { transform:translate3d(100%,0,0) skew(30deg); }
+.is-card-flipped .contact-button,
+.is-on-dark-section .contact-button { background:#66ff66; color:ghostwhite; }
+.contact-button.is-open { background:#66ff66; color:ghostwhite; box-shadow:0 8px 24px rgb(0 0 0 / 16%); }
+
+/* Larger competition copy with image frames sized to their natural ratios.
+   Contain is no longer needed, so the source photos do not create white bars. */
+#competitions .competition-card,
+#competitions .competition-card:nth-child(even) {
+  height:auto;
+  min-height:0;
+  align-items:stretch;
+}
+#competitions .competition-media,
+#competitions .competition-card:nth-child(even) .competition-media {
+  height:auto;
+  aspect-ratio:var(--competition-image-ratio,1.32 / 1);
+  align-self:start;
+  background:transparent;
+}
+#competitions .competition-media img { object-fit:cover; }
+#competitions .competition-info,
+#competitions .competition-card:nth-child(even) .competition-info {
+  height:100%;
+  min-height:0;
+  align-self:stretch;
+}
+#competitions .competition-info h3 { font-size:clamp(23px,2.15vw,40px); }
+#competitions .competition-info p { max-width:620px; font-size:clamp(14px,1.2vw,17px); line-height:1.72; }
+#competitions .competition-award { font-size:clamp(20px,1.75vw,30px); }
+
+/* Gradient tooltip contact control with social links. */
+.contact-tooltip {
+  position:relative;
+  display:inline-block;
+  overflow:visible;
+  pointer-events:auto;
+  font-family:var(--sans);
+}
+.contact-tooltip .button-content {
+  position:relative;
+  z-index:10;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width:120px;
+  height:50px;
+  padding:14px 20px;
+  overflow:hidden;
+  border:0;
+  border-radius:50px;
+  background:linear-gradient(135deg,#6e8efb,#a777e3);
+  color:#fff;
+  cursor:pointer;
+  box-shadow:0 8px 15px rgb(0 0 0 / 10%);
+  transition:background .4s cubic-bezier(.25,.8,.25,1),transform .3s ease,box-shadow .4s ease;
+}
+.contact-tooltip .button-content::before {
+  content:'';
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  border-radius:inherit;
+  background:linear-gradient(135deg,rgb(110 142 251 / 40%),rgb(167 119 227 / 40%));
+  filter:blur(15px);
+  opacity:0;
+  transition:opacity .5s ease;
+}
+.contact-tooltip .button-content::after {
+  content:'';
+  position:absolute;
+  z-index:-1;
+  top:-50%;
+  left:-50%;
+  width:200%;
+  height:200%;
+  border-radius:50%;
+  background:radial-gradient(circle,rgb(255 255 255 / 30%) 0%,transparent 70%);
+  transform:scale(0);
+  transition:transform .6s ease-out;
+}
+.contact-tooltip .button-content:hover::before { opacity:1; }
+.contact-tooltip .button-content:hover::after { transform:scale(1); }
+.contact-tooltip .button-content:hover {
+  background:linear-gradient(135deg,#a777e3,#6e8efb);
+  box-shadow:0 12px 24px rgb(0 0 0 / 20%);
+  transform:translateY(-4px) scale(1.03);
+}
+.contact-tooltip .button-content:active { transform:translateY(-2px) scale(.98); }
+.contact-tooltip .text {
+  position:relative;
+  z-index:10;
+  margin-right:12px;
+  color:#fff;
+  font-size:14px;
+  font-weight:600;
+  white-space:nowrap;
+  text-shadow:0 1px 2px rgb(0 0 0 / 10%);
+  transition:letter-spacing .3s ease;
+}
+.contact-tooltip .button-content:hover .text { color:#fff; letter-spacing:1px; }
+.contact-tooltip .share-icon {
+  position:relative;
+  z-index:10;
+  fill:#fff;
+  filter:drop-shadow(0 1px 2px rgb(0 0 0 / 10%));
+  transition:transform .4s cubic-bezier(.68,-.55,.265,1.55),fill .3s ease;
+}
+.contact-tooltip .button-content:hover .share-icon { transform:rotate(180deg) scale(1.1); fill:#fff; }
+.contact-tooltip .tooltip-content {
+  position:absolute;
+  z-index:100;
+  top:102%;
+  left:50%;
+  width:max-content;
+  min-width:190px;
+  padding:18px;
+  border-radius:15px;
+  background:rgb(255 255 255 / 92%);
+  box-shadow:0 15px 30px rgb(0 0 0 / 20%);
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  backdrop-filter:blur(10px);
+  transform:translateX(-50%) scale(.8);
+  transition:opacity .5s cubic-bezier(.68,-.55,.265,1.55),transform .5s cubic-bezier(.68,-.55,.265,1.55),visibility .5s ease;
+}
+.contact-tooltip:hover .tooltip-content,
+.contact-tooltip:focus-within .tooltip-content {
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+  transform:translateX(-50%) scale(1);
+}
+.contact-tooltip .tooltip-content::before {
+  content:'';
+  position:absolute;
+  top:-10px;
+  left:50%;
+  border-style:solid;
+  border-width:0 10px 10px;
+  border-color:transparent transparent rgb(255 255 255 / 92%);
+  filter:drop-shadow(0 -3px 3px rgb(0 0 0 / 10%));
+  transform:translateX(-50%);
+}
+.contact-tooltip .social-icons { display:flex; justify-content:space-between; gap:12px; }
+.contact-tooltip .social-icon {
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:48px;
+  height:48px;
+  overflow:hidden;
+  border-radius:50%;
+  background:#f0f0f0;
+  color:#333;
+  box-shadow:0 4px 8px rgb(0 0 0 / 10%);
+  transition:transform .4s cubic-bezier(.68,-.55,.265,1.55),background .3s ease,box-shadow .4s ease,color .3s ease;
+}
+.contact-tooltip .social-icon::before {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at center,rgb(255 255 255 / 80%) 0%,transparent 70%);
+  opacity:0;
+  transition:opacity .3s ease;
+}
+.contact-tooltip .social-icon:hover::before { opacity:1; }
+.contact-tooltip .social-icon svg {
+  position:relative;
+  z-index:1;
+  width:24px;
+  height:24px;
+  fill:currentColor;
+  color:currentColor;
+  transition:transform .4s cubic-bezier(.68,-.55,.265,1.55),color .3s ease,fill .3s ease;
+}
+.contact-tooltip .social-icon:hover {
+  color:#fff;
+  box-shadow:0 10px 20px rgb(0 0 0 / 15%);
+  transform:translateY(-5px) scale(1.1);
+}
+.contact-tooltip .social-icon:hover svg { transform:scale(1.2); }
+.contact-tooltip .bilibili:hover { background:#00aeec; }
+.contact-tooltip .douyin:hover { background:linear-gradient(135deg,#25f4ee,#fe2c55); }
+.contact-tooltip .xiaohongshu:hover { background:#ff2442; }
+
+@media (max-width:600px) {
+  .contact-tooltip .button-content { min-width:104px; height:44px; padding:11px 15px; }
+  .contact-tooltip .text { margin-right:8px; font-size:12px; }
+  .contact-tooltip .tooltip-content {
+    right:0;
+    left:auto;
+    min-width:172px;
+    padding:14px;
+    transform:translateX(0) scale(.8);
+    transform-origin:top right;
+  }
+  .contact-tooltip:hover .tooltip-content,
+  .contact-tooltip:focus-within .tooltip-content { transform:translateX(0) scale(1); }
+  .contact-tooltip .tooltip-content::before { right:18px; left:auto; transform:none; }
+  .contact-tooltip .social-icon { width:42px; height:42px; }
+  .contact-tooltip .social-icon svg { width:21px; height:21px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .contact-tooltip .button-content,
+  .contact-tooltip .share-icon,
+  .contact-tooltip .social-icon,
+  .contact-tooltip .tooltip-content { transition:none; }
+}
+
+/* Keep the wordmark flush with the viewport's upper-left corner while the
+   other header controls retain their safe inset. */
+.site-header .brand {
+  position:relative;
+  top:5px;
+  left:0;
+}
+.site-header .contact-tooltip { transform:translateX(-1.5px); }
+@media (min-width:901px) {
+  .nav-pill {
+    width:58px;
+    height:58px;
+  }
+  .nav-pill.is-mobile-open { width:max-content; height:58px; }
+  .nav-pill .pill-nav-items {
+    position:absolute;
+    top:0;
+    right:0;
+    z-index:2;
+  }
+  .nav-pill.is-mobile-open .pill-nav-items {
+    position:relative;
+    top:auto;
+    right:auto;
+  }
+  .nav-pill .pill-mobile-toggle {
+    position:relative;
+    z-index:3;
+    display:flex;
+    width:58px;
+    height:58px;
+    padding:0;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    gap:6px;
+    border:0;
+    border-radius:50%;
+    background:#050505;
+    cursor:pointer;
+  }
+  .nav-pill .pill-mobile-toggle .hamburger-line { width:22px; height:3px; border-radius:2px; background:#fff; }
+  .nav-pill .pill-mobile-menu { display:none !important; }
+}
+.contact-tooltip .contact-link-button {
+  width:132px;
+  height:50px;
+  padding:14px 20px;
+  font-size:15px;
+}
+.contact-tooltip .contact-link-button .contact-link-label { width:58px; flex-basis:58px; }
+.contact-tooltip .contact-link-button > .share-icon {
+  width:20px;
+  height:20px;
+  flex:0 0 20px;
+  margin-left:12px;
+  fill:currentColor;
+  transition:transform .4s cubic-bezier(.68,-.55,.265,1.55),fill .3s ease;
+}
+.contact-tooltip .contact-link-button:hover > .share-icon {
+  transform:rotate(180deg) scale(1.1);
+  fill:currentColor;
+}
+@media (max-width:600px) {
+  .contact-tooltip .contact-link-button { width:104px; height:44px; padding:11px 15px; font-size:12px; }
+  .contact-tooltip .contact-link-button .contact-link-label { width:50px; flex-basis:50px; }
+  .contact-tooltip .contact-link-button > .share-icon { width:20px; height:20px; flex-basis:20px; margin-left:10px; }
+}
+.header-actions {
+  display:flex;
+  margin-right:clamp(94px,5vw,110px);
+  align-items:center;
+  gap:10px;
+  pointer-events:auto;
+}
+.contact-link-button {
+  position:relative;
+  display:flex;
+  width:132px;
+  height:43px;
+  padding:10px 20px;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  border:1px solid transparent;
+  border-radius:10px;
+  color:#050505;
+  background:#d2ff00;
+  cursor:pointer;
+  font-size:15px;
+  font-weight:700;
+  transition:all .2s ease;
+}
+.contact-link-button:hover { background:#c4e201; }
+.contact-link-button:active { transform:scale(.95); }
+.contact-link-button:focus-visible { outline:2px solid #111; outline-offset:3px; }
+.contact-link-button .contact-link-label {
+  position:relative;
+  z-index:2;
+  display:block;
+  width:58px;
+  height:1em;
+  flex:0 0 58px;
+  overflow:hidden;
+  color:#050505;
+  font-weight:800;
+  white-space:nowrap;
+}
+.contact-link-button > svg {
+  position:relative;
+  z-index:2;
+  width:34px;
+  flex:0 0 34px;
+  margin-left:2px;
+  color:#050505;
+  transition:transform .3s ease-in-out;
+}
+.contact-link-button:hover > svg { transform:translateX(5px); }
+.contact-link-button .span-mother,
+.contact-link-button .span-mother2 {
+  display:flex;
+  overflow:hidden;
+  line-height:1;
+}
+.contact-link-button .span-mother { position:relative; z-index:2; }
+.contact-link-button .span-mother2 { position:absolute; z-index:2; top:0; left:0; }
+.contact-link-button .span-mother span,
+.contact-link-button .span-mother2 span {
+  display:block;
+  transition:transform .2s ease;
+}
+.contact-link-button .span-mother span:nth-child(2),
+.contact-link-button .span-mother2 span:nth-child(2) { transition-duration:.3s; }
+.contact-link-button .span-mother span:nth-child(3),
+.contact-link-button .span-mother2 span:nth-child(3) { transition-duration:.4s; }
+.contact-link-button .span-mother span:nth-child(4),
+.contact-link-button .span-mother2 span:nth-child(4) { transition-duration:.5s; }
+.contact-link-button .span-mother span:nth-child(5),
+.contact-link-button .span-mother2 span:nth-child(5) { transition-duration:.6s; }
+.contact-link-button .span-mother span:nth-child(6),
+.contact-link-button .span-mother2 span:nth-child(6) { transition-duration:.7s; }
+.contact-link-button .span-mother2 span { transform:translateY(-1.2em); }
+.contact-link-button:hover .span-mother { position:absolute; top:0; left:0; }
+.contact-link-button:hover .span-mother span { transform:translateY(1.2em); }
+.contact-link-button:hover .span-mother2 span { transform:translateY(0); }
+@media (max-width:600px) {
+  .header-actions { gap:7px; margin-right:104px; }
+  .contact-link-button { width:104px; height:38px; padding:8px 12px; font-size:12px; }
+  .contact-link-button .contact-link-label { width:50px; flex-basis:50px; }
+  .contact-link-button > svg { width:24px; flex-basis:24px; margin-left:2px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .contact-link-button,
+  .contact-link-button > svg,
+  .contact-link-button .span-mother span,
+  .contact-link-button .span-mother2 span { transition:none; }
+}
+
+/* Scroll-triggered bounce reveal for every competition chapter element. */
+@keyframes competition-bounce-in {
+  0% { opacity:0; translate:0 30px; }
+  54% { opacity:1; translate:0 -7px; }
+  78% { translate:0 2px; }
+  100% { opacity:1; translate:0 0; }
+}
+@keyframes competition-copy-bounce-in {
+  0% { opacity:0; translate:0 20px; }
+  58% { opacity:1; translate:0 -4px; }
+  82% { translate:0 1px; }
+  100% { opacity:1; translate:0 0; }
+}
+#competitions .section-heading.is-visible {
+  animation:competition-bounce-in 820ms cubic-bezier(.16,1,.3,1) both;
+}
+#competitions .competition-card.is-visible {
+  animation:competition-bounce-in 900ms cubic-bezier(.16,1,.3,1) both;
+}
+#competitions .competition-card.is-visible .competition-media,
+#competitions .competition-card.is-visible .competition-info {
+  animation:competition-bounce-in 760ms cubic-bezier(.16,1,.3,1) 110ms both;
+}
+#competitions .competition-card.is-visible .competition-index {
+  animation:competition-copy-bounce-in 560ms cubic-bezier(.16,1,.3,1) 220ms both;
+}
+#competitions .competition-card.is-visible .competition-info > * {
+  animation:competition-copy-bounce-in 620ms cubic-bezier(.16,1,.3,1) both;
+}
+#competitions .competition-card.is-visible .competition-info > :nth-child(1) { animation-delay:180ms; }
+#competitions .competition-card.is-visible .competition-info > :nth-child(2) { animation-delay:250ms; }
+#competitions .competition-card.is-visible .competition-info > :nth-child(3) { animation-delay:320ms; }
+#competitions .competition-card.is-visible .competition-info > :nth-child(4) { animation-delay:390ms; }
+@media (prefers-reduced-motion:reduce) {
+  #competitions .section-heading.is-visible,
+  #competitions .competition-card.is-visible,
+  #competitions .competition-card.is-visible .competition-media,
+  #competitions .competition-card.is-visible .competition-info,
+  #competitions .competition-card.is-visible .competition-index,
+  #competitions .competition-card.is-visible .competition-info > * {
+    animation:none;
+    opacity:1;
+    translate:none;
+  }
+}
+
+/* Image previews wrap tightly around the photo instead of showing a large
+   empty white panel. The caption remains as a compact title box underneath. */
+.competition-preview-panel {
+  display:inline-flex;
+  width:max-content;
+  max-width:calc(100vw - 48px);
+  max-height:92vh;
+  padding:0;
+  gap:0;
+  background:transparent;
+  box-shadow:none;
+}
+.competition-preview-media {
+  position:relative;
+  display:flex;
+  max-width:100%;
+  align-items:center;
+  justify-content:center;
+}
+.competition-preview-image {
+  width:auto;
+  max-width:calc(100vw - 48px);
+  max-height:78vh;
+  background:transparent;
+  pointer-events:none;
+}
+.competition-preview-video {
+  display:block;
+  width:min(860px,calc(100vw - 96px));
+  max-height:70vh;
+  background:#050505;
+  object-fit:cover;
+}
+.competition-preview-image[hidden], .competition-preview-video[hidden] { display:none; }
+.competition-preview-nav {
+  position:absolute;
+  top:50%;
+  z-index:3;
+  display:flex;
+  width:48px;
+  height:64px;
+  padding:0 0 5px;
+  align-items:center;
+  justify-content:center;
+  border:1px solid rgb(255 255 255 / 68%);
+  border-radius:999px;
+  color:#050505;
+  background:rgb(255 255 255 / 92%);
+  box-shadow:0 10px 28px rgb(0 0 0 / 18%);
+  cursor:pointer;
+  font-family:Arial,sans-serif;
+  font-size:42px;
+  font-weight:300;
+  line-height:1;
+  touch-action:manipulation;
+  transform:translateY(-50%);
+  transition:background-color 180ms ease,transform 180ms ease;
+}
+.competition-preview-nav:hover { background:#d2ff00; }
+.competition-preview-nav:active { transform:translateY(-50%) scale(.94); }
+.competition-preview-nav:focus-visible { outline:2px solid #d2ff00; outline-offset:3px; }
+.competition-preview-prev { left:clamp(10px,2vw,26px); }
+.competition-preview-next { right:clamp(10px,2vw,26px); }
+.competition-preview-meta {
+  display:flex;
+  width:100%;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+.competition-preview-caption {
+  width:auto;
+  max-width:100%;
+  margin:0;
+  padding:9px 16px;
+  overflow:hidden;
+  border:1px solid rgb(255 255 255 / 36%);
+  color:#111;
+  background:#fff;
+  font-size:12px;
+  line-height:1.4;
+  text-align:center;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.competition-preview-counter {
+  flex:0 0 auto;
+  padding:9px 12px;
+  border:1px solid rgb(255 255 255 / 36%);
+  color:#111;
+  background:#fff;
+  font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+  font-size:11px;
+  line-height:1.4;
+}
+.competition-preview-close {
+  top:12px;
+  right:12px;
+  z-index:2;
+  display:flex;
+  width:95px;
+  height:43px;
+  padding:0;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  border:0;
+  border-radius:2rem;
+  color:#050505;
+  background:#fff;
+  font-size:14px;
+  font-weight:700;
+}
+.competition-preview-close .span-mother,
+.competition-preview-close .span-mother2 {
+  display:flex;
+  overflow:hidden;
+  line-height:1;
+}
+.competition-preview-close .span-mother2 {
+  position:absolute;
+}
+.competition-preview-close .span-mother span,
+.competition-preview-close .span-mother2 span {
+  display:block;
+  transition:transform .2s ease;
+}
+.competition-preview-close .span-mother span:nth-child(2),
+.competition-preview-close .span-mother2 span:nth-child(2) { transition-duration:.3s; }
+.competition-preview-close .span-mother2 span { transform:translateY(-1.2em); }
+.competition-preview-close:hover .span-mother { position:absolute; }
+.competition-preview-close:hover .span-mother span { transform:translateY(1.2em); }
+.competition-preview-close:hover .span-mother2 span { transform:translateY(0); }
+.competition-preview-close:focus-visible { outline:2px solid #050505; outline-offset:3px; }
+@media (prefers-reduced-motion:reduce) {
+  .competition-preview-close .span-mother span,
+  .competition-preview-close .span-mother2 span,
+  .competition-preview-video-poster,
+  .competition-preview-video-play { transition:none; transform:none; }
+  .competition-preview-video-play { transform:translate(-50%,-50%); }
+}
+@media (max-width:600px) {
+  .competition-preview-panel {
+    width:max-content;
+    max-width:calc(100vw - 24px);
+    padding-top:0;
+  }
+  .competition-preview-image { max-width:calc(100vw - 24px); max-height:76vh; }
+  .competition-preview-video { width:calc(100vw - 48px); max-height:70vh; }
+  .competition-preview-caption { padding:8px 10px; font-size:11px; }
+  .competition-preview-nav { width:40px; height:54px; padding-bottom:4px; font-size:34px; }
+  .competition-preview-meta { gap:8px; }
+  .competition-preview-counter { padding:8px 9px; font-size:10px; }
+  .competition-preview-close { top:8px; right:8px; width:90px; height:41px; }
+}
+
+/* Match the download button's lens contrast treatment for the page menu. */
+.sm-toggle.is-lens-active { color:#050505 !important; background:#fff; box-shadow:0 8px 22px rgb(0 0 0 / 18%); }
+.sm-toggle.is-lens-active:hover { background:#fff; }
+
+/* Let the hamburger float as one unit so the open-state rotation on its two
+   lines remains intact. This mirrors the small vertical swap used elsewhere
+   in the header without changing the icon's size or the button's layout. */
+@keyframes hamburger-icon-float {
+  0% { transform:translate3d(0,0,0); }
+  35% { transform:translate3d(0,7px,0); }
+  62% { transform:translate3d(0,-6px,0); }
+  82% { transform:translate3d(0,2px,0); }
+  100% { transform:translate3d(0,0,0); }
+}
+.nav-pill .pill-mobile-toggle {
+  gap:0;
+}
+.nav-pill .pill-mobile-toggle .hamburger-icon {
+  display:flex;
+  align-items:center;
+  flex-direction:column;
+  gap:6px;
+  will-change:transform;
+}
+.nav-pill .pill-mobile-toggle:hover .hamburger-icon,
+.nav-pill .pill-mobile-toggle:focus-visible .hamburger-icon {
+  animation:hamburger-icon-float .72s cubic-bezier(.22,1,.36,1) both;
+}
+@media (max-width:900px) {
+  .nav-pill .pill-mobile-toggle .hamburger-icon { gap:4px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .nav-pill .pill-mobile-toggle .hamburger-icon { animation:none; }
+}

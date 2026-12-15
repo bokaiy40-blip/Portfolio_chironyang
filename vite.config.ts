@@ -1,3 +1,4 @@
+import portfolioPages from './scripts/portfolio-pages.mjs'
 import { defineConfig } from 'vite'
 
 const removeStylesheetCrossorigin = {
@@ -13,5 +14,5 @@ const removeStylesheetCrossorigin = {
 
 export default defineConfig({
   assetsInclude: ['**/*.glb'],
-  plugins: [removeStylesheetCrossorigin],
+  plugins: [removeStylesheetCrossorigin, portfolioPages()],
 })

@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "CHIRON YANG · Portfolio",
+  "short_name": "CHIRON",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fcfcfb",
+  "theme_color": "#d2ff00",
+  "icons": [
+    {
+      "src": "/chiron-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/chiron-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

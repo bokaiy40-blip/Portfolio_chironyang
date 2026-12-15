@@ -1,0 +1,666 @@
+/* A calm, continuous brand wall directly following the campus roles. The
+   second group is an exact visual copy so the track can loop without a jump. */
+.logo-wall {
+  margin:0;
+  padding:clamp(16px,2vw,28px) 0 clamp(20px,3vw,36px);
+  overflow:hidden;
+  background-color:rgb(252 252 251 / 88%);
+}
+.logo-marquee {
+  position:relative;
+  margin:0 -6vw;
+  overflow:hidden;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);
+  mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);
+}
+.logo-marquee-track {
+  display:flex;
+  width:max-content;
+  transform:translate3d(0,0,0);
+  will-change:transform;
+}
+.logo-wall-group {
+  display:flex;
+  flex:0 0 auto;
+  align-items:center;
+  gap:clamp(46px,7vw,112px);
+  padding-right:clamp(46px,7vw,112px);
+}
+.brand-logo {
+  display:inline-flex;
+  min-width:max-content;
+  align-items:center;
+  justify-content:center;
+  opacity:.78;
+  line-height:1;
+  user-select:none;
+}
+.brand-logo-image {
+  display:block;
+  width:auto;
+  height:clamp(20px,2.64vw,35px);
+  max-width:clamp(58px,8.4vw,114px);
+  object-fit:contain;
+}
+.logo-cetc .brand-logo-image { max-width:clamp(55px,7.2vw,102px); }
+.logo-corporate-symbol .brand-logo-image { height:clamp(23px,2.88vw,38px); max-width:clamp(26px,3.3vw,46px); }
+.logo-bambu .brand-logo-image { max-width:clamp(66px,9vw,123px); }
+.logo-dji .brand-logo-image { max-width:clamp(46px,6vw,79px); }
+.logo-yoyo .brand-logo-image { max-width:clamp(72px,10.2vw,135px); }
+.logo-yonex .brand-logo-image { max-width:clamp(66px,9vw,114px); }
+@media (max-width:600px) {
+  .logo-wall { padding:16px 0 26px; }
+  .logo-wall-group { gap:36px; padding-right:36px; }
+  .brand-logo-image { height:clamp(17px,4.8vw,25px); }
+  .logo-corporate-symbol .brand-logo-image { height:clamp(19px,5.4vw,29px); }
+}
+
+/* The logo wall is a bridge between the campus roles and the competition archive.
+   Reduce the section gutters around it so it reads as one continuous handoff. */
+#background .section-inner { padding-bottom:clamp(28px,3vw,44px); }
+#competitions .section-inner { padding-top:clamp(42px,5vw,76px); }
+
+/* Scroll-drawn competition timeline: the rail stays quiet until the reader
+   reaches the chapter, then GSAP reveals each branch in sequence. */
+#competitions .competition-timeline { position:relative; width:100%; }
+#competitions .competition-timeline-intro { max-width:620px; margin:0 0 clamp(42px,6vw,82px); }
+#competitions .competition-timeline-intro .section-note { max-width:560px; }
+#competitions .competition-timeline-body { position:relative; width:100%; }
+#competitions .competition-rail { position:absolute; z-index:0; inset:0; display:block; width:100%; height:100%; overflow:visible; pointer-events:none; }
+#competitions .competition-rail path { fill:none; stroke:rgb(130 130 130 / 72%); stroke-width:1.25; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1; vector-effect:non-scaling-stroke; }
+#competitions .competition-rail-main { stroke:rgb(110 110 110 / 78%); stroke-width:1.5; }
+#competitions .competition-rail-branch { stroke:rgb(150 150 150 / 72%); }
+#competitions .competition-grid { position:relative; z-index:1; display:grid !important; grid-template-columns:minmax(0,1fr) clamp(76px,10vw,142px) minmax(0,1fr) !important; grid-template-rows:repeat(4,minmax(210px,auto)); grid-auto-flow:row; column-gap:clamp(24px,4vw,72px); row-gap:clamp(68px,8vw,126px) !important; align-items:center; margin:0; padding:0; }
+#competitions .competition-card,
+#competitions .competition-card:nth-child(even) { display:grid; width:100%; height:clamp(214px,23vw,316px); min-height:0; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-column:auto; grid-row:auto; align-self:center; opacity:1; }
+#competitions .competition-card:nth-child(1) { grid-column:3; grid-row:1; }
+#competitions .competition-card:nth-child(2) { grid-column:1; grid-row:2; }
+#competitions .competition-card:nth-child(3) { grid-column:3; grid-row:3; }
+#competitions .competition-card:nth-child(4) { grid-column:1; grid-row:4; }
+#competitions .competition-card:nth-child(even) .competition-media,
+#competitions .competition-card:nth-child(even) .competition-info { order:initial !important; }
+#competitions .competition-media,
+#competitions .competition-card:nth-child(even) .competition-media { width:100%; height:100%; min-height:0; aspect-ratio:auto; align-self:stretch; border:1px solid var(--line); background:rgb(255 255 255 / 74%); }
+#competitions .competition-media img { width:100%; height:100%; min-height:0; object-fit:cover; filter:grayscale(.18) contrast(1.04); }
+#competitions .competition-info,
+#competitions .competition-card:nth-child(even) .competition-info { width:100%; height:100%; min-height:0; padding:clamp(18px,2.4vw,34px); align-self:stretch; border:1px solid var(--line); background:rgb(255 255 255 / 72%); }
+#competitions .competition-info .card-topline { margin-bottom:clamp(18px,3.2vw,46px); }
+#competitions .competition-info h3 { max-width:none; overflow:visible; font-size:clamp(17px,1.55vw,28px); line-height:1.02; white-space:nowrap; }
+#competitions .competition-award { margin-bottom:clamp(10px,1.3vw,20px); font-size:clamp(17px,1.4vw,25px); }
+#competitions .competition-info p { max-width:620px; font-size:clamp(11px,1vw,14px); line-height:1.65; }
+#competitions .competition-nodes { position:absolute; z-index:3; inset:0; pointer-events:none; }
+#competitions .competition-node { position:absolute; left:50%; display:block; width:14px; height:14px; border:3px solid var(--paper); border-radius:50%; background:#cfee00; box-shadow:0 0 0 1px rgb(110 110 110 / 30%),0 3px 10px rgb(0 0 0 / 12%); opacity:0; visibility:hidden; transform:translate(-50%,-50%) scale(.35); transform-origin:center; }
+#competitions .competition-node-label { position:absolute; top:50%; display:grid; width:44px; height:44px; align-items:center; justify-items:center; border:1px solid rgb(100 100 100 / 30%); border-radius:50%; color:#050505; background:rgb(255 255 255 / 92%); font-size:15px; font-weight:700; line-height:1; transform:translateY(-50%); }
+#competitions .competition-node.is-right .competition-node-label { right:23px; }
+#competitions .competition-node.is-left .competition-node-label { left:23px; }
+
+@media (max-width:900px) and (min-width:701px) {
+  #competitions .competition-grid { grid-template-columns:minmax(0,1fr) 72px minmax(0,1fr) !important; column-gap:20px; }
+  #competitions .competition-card,
+  #competitions .competition-card:nth-child(even) { height:clamp(196px,25vw,260px); }
+  #competitions .competition-info { padding:18px; }
+  #competitions .competition-info .card-topline { margin-bottom:22px; }
+  #competitions .competition-info h3 { font-size:clamp(16px,2.2vw,22px); }
+  #competitions .competition-info p { font-size:11px; }
+}
+
+@media (max-width:700px) {
+  #competitions .competition-rail,
+  #competitions .competition-nodes { display:none; }
+  #competitions .competition-timeline-intro { margin-bottom:32px; }
+  #competitions .competition-grid { display:flex !important; flex-direction:column; gap:28px !important; }
+  #competitions .competition-card,
+  #competitions .competition-card:nth-child(even) { display:grid; width:100%; height:auto; min-height:0; grid-template-columns:1fr; grid-column:auto; grid-row:auto; gap:12px; opacity:1; transform:none !important; }
+  #competitions .competition-media,
+  #competitions .competition-card:nth-child(even) .competition-media { height:clamp(230px,58vw,330px); }
+  #competitions .competition-info,
+  #competitions .competition-card:nth-child(even) .competition-info { height:auto; min-height:280px; padding:22px 20px; }
+  #competitions .competition-info h3 { font-size:clamp(18px,5.2vw,27px); white-space:normal; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  #competitions .competition-rail path { stroke-dashoffset:0; }
+  #competitions .competition-node { opacity:1; visibility:visible; transform:translate(-50%,-50%) scale(1); }
+}
+
+/* Match the reference composition: the heading shares the first row with the
+   first right-hand card, while the rail occupies the full four-card sequence. */
+#competitions .section-inner { width:calc(100% - clamp(40px,6.6vw,168px)); max-width:2440px; }
+#competitions .competition-timeline-intro {
+  position:absolute;
+  top:0;
+  left:0;
+  z-index:2;
+  display:flex;
+  width:min(calc(50% - clamp(54px,7vw,104px)),620px);
+  max-width:none;
+  margin:0;
+  align-items:flex-start;
+  flex-direction:column;
+  gap:0;
+}
+#competitions .competition-timeline-intro .eyebrow { margin-bottom:18px; font-size:14px; letter-spacing:.2em; }
+#competitions .competition-timeline-intro h2 { font-size:clamp(64px,5.1vw,112px); line-height:.9; letter-spacing:-.06em; }
+#competitions .competition-timeline-intro h2::after { display:block; width:54px; height:3px; margin-top:28px; background:#cfee00; content:''; }
+#competitions .competition-timeline-intro .section-note { max-width:500px; margin:30px 0 0; color:var(--muted); font-size:16px; line-height:1.7; text-align:left; }
+#competitions .competition-rail-main { display:none; }
+#competitions .competition-grid { grid-template-columns:minmax(0,1fr) clamp(88px,5vw,110px) minmax(0,1fr) !important; column-gap:clamp(54px,4vw,88px); row-gap:clamp(30px,2.6vw,66px) !important; }
+#competitions .competition-card,
+#competitions .competition-card:nth-child(even) { height:clamp(230px,11.6vw,300px); overflow:hidden; border:1px solid var(--line); border-radius:10px; background:rgb(255 255 255 / 72%); }
+#competitions .competition-media,
+#competitions .competition-card:nth-child(even) .competition-media { border:0; border-right:1px solid var(--line); border-radius:0; background:rgb(255 255 255 / 74%); }
+#competitions .competition-index { display:none; }
+#competitions .competition-info,
+#competitions .competition-card:nth-child(even) .competition-info { padding:clamp(20px,1.8vw,34px); border:0; border-radius:0; background:transparent; }
+#competitions .competition-info .card-topline { margin-bottom:clamp(28px,2.8vw,54px); color:rgb(5 5 5 / 58%); font-size:12px; letter-spacing:.16em; }
+#competitions .competition-info h3 { font-size:clamp(21px,1.35vw,30px); line-height:1.08; letter-spacing:-.055em; white-space:normal; }
+#competitions .competition-award { margin-bottom:0; font-size:clamp(19px,1.4vw,28px); }
+#competitions .competition-info > p { display:none; }
+
+@media (max-width:900px) and (min-width:701px) {
+  #competitions .section-inner { width:calc(100% - 56px); }
+  #competitions .competition-timeline-intro { width:calc(50% - 54px); }
+  #competitions .competition-timeline-intro h2 { font-size:clamp(58px,5.6vw,82px); }
+  #competitions .competition-timeline-intro .section-note { font-size:13px; }
+  #competitions .competition-grid { grid-template-columns:minmax(0,1fr) 72px minmax(0,1fr) !important; column-gap:20px; }
+  #competitions .competition-card,
+  #competitions .competition-card:nth-child(even) { height:clamp(196px,25vw,260px); }
+}
+
+@media (max-width:700px) {
+  #competitions .section-inner { width:min(calc(100% - 32px),680px); }
+  #competitions .competition-timeline { padding-top:0; }
+  #competitions .competition-timeline-intro { position:static; width:100%; max-width:none; margin:0 0 32px; }
+  #competitions .competition-timeline-intro .eyebrow { font-size:10px; }
+  #competitions .competition-timeline-intro h2 { font-size:52px; }
+  #competitions .competition-timeline-intro h2::after { margin-top:20px; }
+  #competitions .competition-timeline-intro .section-note { margin-top:22px; font-size:13px; }
+  #competitions .competition-info > p { display:block; }
+}
+
+/* Competition detail action: adapted from the supplied Uiverse animated button. */
+#competitions .competition-more-button {
+  position:relative;
+  display:inline-flex;
+  width:clamp(126px,7.4vw,154px);
+  height:clamp(42px,3.1vw,58px);
+  margin-top:auto;
+  padding:0 clamp(4px,.6vw,10px);
+  align-items:center;
+  justify-content:center;
+  gap:clamp(8px,.8vw,12px);
+  overflow:hidden;
+  align-self:flex-end;
+  border:4px solid transparent;
+  border-radius:100px;
+  color:#d2ff00;
+  background:inherit;
+  box-shadow:0 0 0 2px #d2ff00;
+  cursor:pointer;
+  font-size:clamp(11px,.9vw,14px);
+  font-weight:600;
+  line-height:1;
+  transition:all .6s cubic-bezier(.23,1,.32,1);
+}
+#competitions .competition-more-button .competition-more-arrow {
+  position:absolute;
+  z-index:9;
+  width:clamp(19px,1.45vw,24px);
+  height:clamp(19px,1.45vw,24px);
+  fill:currentColor;
+  transition:all .8s cubic-bezier(.23,1,.32,1);
+}
+#competitions .competition-more-button .arr-1 { right:clamp(12px,1vw,16px); }
+#competitions .competition-more-button .arr-2 { left:-25%; }
+#competitions .competition-more-button .competition-more-circle {
+  position:absolute;
+  top:50%;
+  left:50%;
+  z-index:0;
+  width:20px;
+  height:20px;
+  background:#d2ff00;
+  border-radius:50%;
+  opacity:0;
+  transform:translate(-50%,-50%);
+  transition:all .8s cubic-bezier(.23,1,.32,1);
+}
+#competitions .competition-more-button .competition-more-text {
+  position:relative;
+  z-index:1;
+  transform:translateX(-12px);
+  transition:all .8s cubic-bezier(.23,1,.32,1);
+}
+#competitions .competition-more-button:hover {
+  box-shadow:0 0 0 12px transparent;
+  color:#212121;
+  border-radius:12px;
+}
+#competitions .competition-more-button:hover .arr-1 { right:-25%; }
+#competitions .competition-more-button:hover .arr-2 { left:16px; }
+#competitions .competition-more-button:hover .competition-more-text { transform:translateX(12px); }
+#competitions .competition-more-button:hover .competition-more-arrow { fill:#212121; }
+#competitions .competition-more-button:hover .competition-more-circle {
+  width:220px;
+  height:220px;
+  opacity:1;
+}
+#competitions .competition-more-button:active {
+  transform:scale(.95);
+  box-shadow:0 0 0 4px #d2ff00;
+}
+#competitions .competition-more-button:focus-visible { outline:2px solid #050505; outline-offset:3px; }
+
+@media (max-width:700px) {
+  #competitions .competition-more-button { width:128px; height:42px; }
+  #competitions .competition-more-button .competition-more-arrow { width:19px; height:19px; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  #competitions .competition-more-button,
+  #competitions .competition-more-button .competition-more-arrow,
+  #competitions .competition-more-button .competition-more-circle,
+  #competitions .competition-more-button .competition-more-text { transition:none; }
+  #competitions .competition-more-button .arr-1 { right:clamp(12px,1vw,16px); }
+  #competitions .competition-more-button .arr-2 { left:-25%; }
+  #competitions .competition-more-button .competition-more-text { transform:translateX(-12px); }
+}
+
+/* Competition reference calibration: the rail is a broad S-curve and the
+   cards use the large horizontal proportions from the supplied reference. */
+#competitions .competition-rail path {
+  stroke-dashoffset:0 !important;
+}
+#competitions .competition-rail-main {
+  display:block;
+  stroke-dashoffset:0 !important;
+}
+#competitions .competition-grid {
+  --competition-card-step:clamp(338px,22.1vw,403px);
+  display:block !important;
+  position:relative;
+  width:100%;
+  height:calc(var(--competition-card-step) * 3 + clamp(300px,14vw,330px));
+}
+#competitions .competition-timeline-body {
+  margin-top:0;
+  padding-top:clamp(54px,5vw,76px);
+}
+#competitions .competition-timeline-intro {
+  transform:none;
+}
+#competitions .section-inner {
+  width:min(calc(100% - clamp(64px,7.1vw,120px)),1552px);
+  max-width:1552px;
+  margin-left:clamp(32px,3.9vw,65px);
+  margin-right:0;
+  padding-bottom:clamp(36px,3.5vw,56px);
+}
+#competitions .competition-card,
+#competitions .competition-card:nth-child(even) {
+  position:absolute;
+  width:43.6%;
+  height:auto;
+  aspect-ratio:30 / 13;
+  min-height:0;
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:rgb(255 255 255 / 72%);
+}
+#competitions .competition-card:nth-child(1) {
+  top:0;
+  right:0;
+  left:auto;
+  grid-column:auto;
+  grid-row:auto;
+}
+#competitions .competition-card:nth-child(2) {
+  top:var(--competition-card-step);
+  right:auto;
+  left:0;
+  grid-column:auto;
+  grid-row:auto;
+}
+#competitions .competition-card:nth-child(3) {
+  top:calc(var(--competition-card-step) * 2);
+  right:0;
+  left:auto;
+  grid-column:auto;
+  grid-row:auto;
+}
+#competitions .competition-card:nth-child(4) {
+  top:calc(var(--competition-card-step) * 3);
+  right:auto;
+  left:0;
+  grid-column:auto;
+  grid-row:auto;
+}
+#competitions .competition-card,
+#competitions .competition-card:nth-child(even) {
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:0 !important;
+}
+#competitions .competition-media,
+#competitions .competition-card:nth-child(even) .competition-media {
+  width:100%;
+  height:100%;
+  min-height:0;
+  border:0;
+  border-right:1px solid var(--line);
+  border-radius:0;
+  background:var(--paper);
+}
+#competitions .competition-card:nth-child(even) .competition-media {
+  order:2;
+  border-right:0;
+  border-left:1px solid var(--line);
+}
+#competitions .competition-media img {
+  width:100%;
+  height:100%;
+  min-height:0;
+  object-fit:cover;
+  transform:none !important;
+}
+#competitions .competition-info,
+#competitions .competition-card:nth-child(even) .competition-info {
+  width:100%;
+  height:100%;
+  min-height:0;
+  padding:clamp(20px,1.45vw,34px);
+  border:0;
+  border-radius:0;
+  background:transparent;
+}
+#competitions .competition-info .card-topline {
+  margin-bottom:clamp(24px,2.8vw,48px);
+  white-space:nowrap;
+}
+#competitions .competition-info h3 {
+  max-width:none;
+  margin-bottom:clamp(12px,1.25vw,22px);
+  overflow:visible;
+  font-size:clamp(17px,1.05vw,28px);
+  line-height:1;
+  letter-spacing:-.08em;
+  white-space:nowrap;
+}
+#competitions .competition-award {
+  margin-bottom:0;
+  font-size:clamp(18px,1.35vw,28px);
+  line-height:1.1;
+  white-space:nowrap;
+}
+#competitions .competition-info > p { display:none; }
+#competitions .competition-timeline-intro,
+#competitions .competition-card,
+#competitions .competition-card .competition-media,
+#competitions .competition-card .competition-info,
+#competitions .competition-card .competition-index,
+#competitions .competition-card .competition-info > * {
+  animation:none !important;
+  opacity:1 !important;
+  transform:none !important;
+  translate:none !important;
+}
+#competitions .competition-card {
+  transform:scale(1.15) !important;
+  transform-origin:center center;
+}
+
+/* Keep every chapter subtitle aligned with the competition subtitle style. */
+.section-heading .eyebrow,
+.contact-inner > .eyebrow,
+#competitions .competition-timeline-intro .eyebrow {
+  font-family:inherit;
+  font-size:14px !important;
+  font-weight:600;
+  letter-spacing:.2em;
+  line-height:1.2;
+  margin-bottom:18px;
+}
+#competitions .competition-node {
+  opacity:1 !important;
+  visibility:visible !important;
+  transform:translate(-50%,-50%) scale(1) !important;
+}
+
+@media (max-width:900px) and (min-width:701px) {
+  #competitions .competition-card:nth-child(1),
+  #competitions .competition-card:nth-child(2),
+  #competitions .competition-card:nth-child(3),
+  #competitions .competition-card:nth-child(4) {
+    top:auto;
+    right:auto;
+    left:auto;
+  }
+  #competitions .competition-grid {
+    display:grid !important;
+    height:auto;
+    grid-template-columns:minmax(0,1fr) 76px minmax(0,1fr) !important;
+    column-gap:22px;
+    row-gap:34px !important;
+  }
+  #competitions .competition-card,
+  #competitions .competition-card:nth-child(even) {
+    position:relative;
+    top:auto;
+    right:auto;
+    left:auto;
+    width:100%;
+    height:clamp(255px,32.5vw,338px);
+    aspect-ratio:auto;
+  }
+  #competitions .competition-card { transform:scale(1.15) !important; }
+  #competitions .competition-info { padding:20px; }
+  #competitions .competition-info h3 { font-size:clamp(15px,1.15vw,22px); }
+}
+
+@media (max-width:700px) {
+  #competitions .competition-timeline-body { margin-top:0; padding-top:0; }
+  #competitions .competition-timeline-intro { transform:none; }
+  #competitions .competition-rail-main { display:none; }
+  #competitions .competition-grid {
+    display:grid !important;
+    height:auto;
+    grid-template-columns:1fr !important;
+  }
+  #competitions .competition-card,
+  #competitions .competition-card:nth-child(even) {
+    position:relative;
+    top:auto;
+    right:auto;
+    left:auto;
+    width:100%;
+    height:auto;
+    aspect-ratio:auto;
+    grid-template-columns:1fr;
+  }
+  #competitions .competition-card { transform:none !important; }
+  #competitions .competition-card:nth-child(1),
+  #competitions .competition-card:nth-child(2),
+  #competitions .competition-card:nth-child(3),
+  #competitions .competition-card:nth-child(4) {
+    top:auto;
+    right:auto;
+    left:auto;
+  }
+  #competitions .competition-media,
+  #competitions .competition-card:nth-child(even) .competition-media {
+    height:clamp(230px,58vw,330px);
+    border:0;
+  }
+  #competitions .competition-info { height:auto; min-height:280px; }
+  #competitions .competition-info h3 {
+    font-size:clamp(18px,5.2vw,27px);
+    letter-spacing:-.055em;
+    white-space:normal;
+  }
+  #competitions .competition-award { white-space:normal; }
+}
+
+/* Use the competition title as the shared chapter-subtitle treatment. */
+#skills .section-heading h2,
+#practice .section-heading h2,
+#background .section-heading h2,
+#competitions .section-heading h2,
+#hobbies .section-heading h2 {
+  font-family:inherit;
+  font-size:clamp(64px,5.1vw,112px) !important;
+  font-weight:700;
+  line-height:.9;
+  letter-spacing:-.06em;
+}
+
+#skills .section-heading h2::after,
+#practice .section-heading h2::after,
+#background .section-heading h2::after,
+#competitions .section-heading h2::after,
+#hobbies .section-heading h2::after {
+  display:block;
+  width:54px;
+  height:3px;
+  margin-top:28px;
+  background:#cfee00;
+  content:'';
+}
+
+@media (max-width:900px) and (min-width:701px) {
+  #skills .section-heading h2,
+  #practice .section-heading h2,
+  #background .section-heading h2,
+  #competitions .section-heading h2,
+  #hobbies .section-heading h2 {
+    font-size:clamp(58px,5.6vw,82px) !important;
+  }
+}
+
+@media (max-width:700px) {
+  #skills .section-heading h2,
+  #practice .section-heading h2,
+  #background .section-heading h2,
+  #competitions .section-heading h2,
+  #hobbies .section-heading h2 {
+    font-size:52px !important;
+  }
+
+  #skills .section-heading h2::after,
+  #practice .section-heading h2::after,
+  #background .section-heading h2::after,
+  #competitions .section-heading h2::after,
+  #hobbies .section-heading h2::after {
+    margin-top:20px;
+  }
+}
+
+/* Lower the competition branch structure without moving its heading. */
+#competitions .competition-timeline-body {
+  margin-top:clamp(150px,11vw,220px);
+}
+
+#competitions .competition-timeline {
+  display:flow-root;
+}
+
+@media (max-width:700px) {
+  #competitions .competition-timeline-body {
+    margin-top:0;
+  }
+}
+
+/* Match the supplied card composition: photo on the left, compact copy on
+   the right, with every text block kept inside the card. */
+#competitions .competition-card,
+#competitions .competition-card:nth-child(even) {
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:0 !important;
+}
+
+#competitions .competition-card:nth-child(even) .competition-media {
+  order:initial;
+  border-right:1px solid var(--line);
+  border-left:0;
+}
+
+#competitions .competition-card:nth-child(even) .competition-info {
+  order:initial;
+}
+
+#competitions .competition-info,
+#competitions .competition-card:nth-child(even) .competition-info {
+  justify-content:flex-start;
+  padding:clamp(16px,1vw,22px) clamp(12px,1vw,20px);
+}
+
+#competitions .competition-info .card-topline {
+  margin-bottom:clamp(18px,1.6vw,30px);
+}
+
+#competitions .competition-info h3 {
+  margin-bottom:clamp(10px,1vw,18px);
+  font-size:clamp(18px,1.15vw,26px);
+  line-height:1.08;
+  white-space:nowrap;
+}
+
+#competitions .competition-award {
+  margin-bottom:0;
+  font-size:clamp(17px,1.2vw,24px);
+  line-height:1.1;
+  white-space:nowrap;
+}
+
+#competitions .competition-info > p {
+  display:block;
+  margin:clamp(14px,1.3vw,22px) 0 0;
+  font-size:clamp(11px,.9vw,14px);
+  line-height:1.55;
+}
+
+#competitions .competition-info .competition-more-button {
+  width:clamp(126px,7.4vw,154px);
+  height:clamp(42px,3.1vw,58px);
+  margin-top:clamp(14px,1.3vw,22px);
+  padding:0 clamp(4px,.6vw,10px);
+  gap:clamp(8px,.8vw,12px);
+  font-size:clamp(11px,.9vw,14px);
+}
+
+#competitions .competition-card:nth-child(4) .competition-info {
+  min-width:0;
+}
+
+#competitions .competition-card:nth-child(4) .competition-info h3 {
+  max-width:100%;
+  min-width:0;
+  line-height:1.15;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  word-break:break-all;
+}
+
+@media (min-width:901px) {
+  #competitions .competition-grid {
+    --competition-last-card-height:clamp(280px,13vw,320px);
+    height:calc(var(--competition-card-step) * 3 + var(--competition-last-card-height));
+  }
+
+  #competitions .competition-card:nth-child(4) {
+    height:var(--competition-last-card-height);
+    aspect-ratio:auto;
+  }
+}
+
+@media (max-width:700px) {
+  #competitions .competition-info > p {
+    margin-top:14px;
+  }
+
+  #competitions .competition-info .competition-more-button {
+    width:128px;
+    height:42px;
+    margin-top:16px;
+    font-size:12px;
+  }
+}

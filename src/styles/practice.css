@@ -1,0 +1,305 @@
+/* Practice wall: a dark WALL OF FAME-style archive with oversized Chinese
+   titles and a quiet cursor-following image preview. */
+#practice.practice-wall-section {
+  --practice-wall-acid:#caff00;
+  --practice-wall-paper:var(--ink-text);
+  min-height:100vh;
+  overflow:visible;
+  color:var(--practice-wall-paper);
+  background:var(--ink-bg);
+}
+
+#practice .practice-wall-inner {
+  width:min(calc(100% - clamp(64px,8vw,144px)),1700px);
+  max-width:1700px;
+  padding:clamp(42px,5vw,76px) 0 clamp(84px,9vw,148px);
+}
+
+#practice .practice-wall-heading {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(220px,.3fr);
+  gap:clamp(48px,8vw,150px);
+  align-items:end;
+}
+
+#practice .practice-wall-heading .eyebrow {
+  margin:0 0 18px;
+  color:var(--ink-muted);
+}
+
+/* The practice chapter uses the exact same subtitle treatment as the
+   competition chapter shown in the reference. */
+.chapter-eyebrow {
+  font-family:var(--sans) !important;
+  font-size:14px !important;
+  font-weight:600 !important;
+  letter-spacing:.2em !important;
+  line-height:1.2 !important;
+  margin:0 0 18px !important;
+}
+
+#practice .practice-wall-heading h2 {
+  margin:0;
+  color:var(--practice-wall-paper);
+  font-family:inherit;
+  font-size:clamp(64px,5.1vw,112px) !important;
+  font-weight:700;
+  letter-spacing:-.06em;
+  line-height:.9;
+  white-space:nowrap;
+}
+
+#practice .practice-wall-heading h2::after {
+  display:block;
+  width:54px;
+  height:3px;
+  margin-top:28px;
+  background:var(--practice-wall-acid);
+  content:'';
+}
+
+#practice .practice-wall-heading .section-note {
+  max-width:250px;
+  margin:0 0 8px;
+  color:var(--ink-muted);
+  font-size:clamp(12px,.85vw,15px);
+  line-height:1.65;
+  text-align:left;
+}
+
+#practice .practice-wall-list {
+  margin-top:clamp(110px,13vw,220px);
+  border-top:1px solid var(--ink-line);
+}
+
+#practice .practice-wall-row {
+  display:grid;
+  min-height:clamp(150px,10.5vw,196px);
+  padding:clamp(28px,2.4vw,42px) 0;
+  grid-template-columns:9% minmax(0,1fr) 28px;
+  gap:clamp(14px,2vw,34px);
+  align-items:center;
+  border:0;
+  border-bottom:1px solid var(--ink-line);
+  color:var(--practice-wall-paper);
+  background:transparent;
+  cursor:pointer;
+  text-align:left;
+  transition:color .28s ease,padding .28s ease;
+}
+
+#practice .practice-wall-row:hover,
+#practice .practice-wall-row:focus-visible,
+#practice .practice-wall-row.is-active {
+  padding-left:clamp(8px,1.1vw,18px);
+  color:var(--practice-wall-acid);
+  outline:0;
+}
+
+#practice .practice-wall-number {
+  align-self:start;
+  padding-top:clamp(7px,1vw,14px);
+  color:var(--ink-muted);
+  font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+  font-size:clamp(10px,.75vw,13px);
+  font-weight:600;
+  letter-spacing:.06em;
+}
+
+#practice .practice-wall-row:hover .practice-wall-number,
+#practice .practice-wall-row:focus-visible .practice-wall-number,
+#practice .practice-wall-row.is-active .practice-wall-number {
+  color:var(--practice-wall-acid);
+}
+
+#practice .practice-wall-copy {
+  min-width:0;
+}
+
+#practice .practice-wall-kicker {
+  display:block;
+  margin-bottom:clamp(12px,1vw,18px);
+  color:var(--ink-muted);
+  font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+  font-size:11px;
+  letter-spacing:.12em;
+  line-height:1.2;
+}
+
+#practice .practice-wall-row:hover .practice-wall-kicker,
+#practice .practice-wall-row:focus-visible .practice-wall-kicker,
+#practice .practice-wall-row.is-active .practice-wall-kicker {
+  color:rgb(202 255 0 / 76%);
+}
+
+#practice .practice-wall-copy h3 {
+  margin:0;
+  color:inherit;
+  font-family:var(--editorial-font, 'Songti SC'),'Noto Serif SC','Songti SC',serif;
+  font-size:clamp(30px,4.15vw,72px);
+  font-weight:800;
+  letter-spacing:-.025em;
+  line-height:1;
+  white-space:nowrap;
+}
+
+#practice .practice-wall-copy p {
+  margin:clamp(12px,1vw,18px) 0 0;
+  color:var(--ink-muted);
+  font-size:clamp(11px,.78vw,14px);
+  line-height:1.4;
+}
+
+#practice .practice-wall-row:hover .practice-wall-copy p,
+#practice .practice-wall-row:focus-visible .practice-wall-copy p,
+#practice .practice-wall-row.is-active .practice-wall-copy p {
+  color:var(--practice-wall-paper);
+}
+
+#practice .practice-wall-arrow {
+  justify-self:end;
+  color:inherit;
+  font-family:Arial,sans-serif;
+  font-size:clamp(23px,1.9vw,34px);
+  font-weight:300;
+  line-height:1;
+  transform:translate(-3px,3px);
+  transition:transform .28s ease;
+}
+
+#practice .practice-wall-row:hover .practice-wall-arrow,
+#practice .practice-wall-row:focus-visible .practice-wall-arrow,
+#practice .practice-wall-row.is-active .practice-wall-arrow {
+  transform:translate(0,0);
+}
+
+.practice-wall-preview {
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:50;
+  display:block;
+  width:clamp(220px,23vw,340px);
+  height:clamp(165px,17.25vw,255px);
+  aspect-ratio:4 / 3;
+  overflow:hidden;
+  visibility:hidden;
+  pointer-events:none;
+  border:1px solid var(--ink-line);
+  background:#151910;
+  box-shadow:18px 22px 55px rgb(0 0 0 / 25%);
+  opacity:0;
+  transform:translate3d(-500px,-500px,0) rotate(-2deg) scale(.94);
+  transform-origin:center center;
+}
+
+.practice-wall-preview::after {
+  position:absolute;
+  inset:0;
+  background:linear-gradient(145deg,rgb(202 255 0 / 16%),transparent 42%,rgb(0 0 0 / 16%));
+  content:'';
+}
+
+.practice-wall-preview img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  background:#151910;
+  filter:saturate(.82) contrast(1.04);
+}
+
+.practice-wall-preview.is-image-loading img {
+  opacity:0;
+}
+
+.practice-wall-preview-label {
+  position:absolute;
+  top:14px;
+  right:15px;
+  z-index:1;
+  color:#caff00;
+  font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:.1em;
+}
+
+@media (max-width:900px) and (min-width:721px) {
+  #practice .practice-wall-inner {
+    width:calc(100% - 56px);
+  }
+
+  #practice .practice-wall-heading {
+    grid-template-columns:minmax(0,1fr) 220px;
+  }
+
+  #practice .practice-wall-copy h3 {
+    font-size:clamp(27px,4.1vw,46px);
+  }
+}
+
+@media (max-width:720px) {
+  #practice .practice-wall-inner {
+    width:calc(100% - 36px);
+    padding:42px 0 72px;
+  }
+
+  #practice .practice-wall-heading {
+    display:block;
+  }
+
+  #practice .practice-wall-heading h2 {
+    font-size:52px !important;
+  }
+
+  #practice .practice-wall-heading .section-note {
+    max-width:230px;
+    margin:48px 0 0 28vw;
+    font-size:12px;
+  }
+
+  #practice .practice-wall-list {
+    margin-top:92px;
+  }
+
+  #practice .practice-wall-row {
+    min-height:0;
+    padding:25px 0 28px;
+    grid-template-columns:12% minmax(0,1fr) 19px;
+    gap:9px;
+  }
+
+  #practice .practice-wall-copy h3 {
+    font-size:clamp(25px,7.3vw,43px);
+    line-height:1;
+    white-space:normal;
+  }
+
+  #practice .practice-wall-kicker {
+    max-width:190px;
+    margin-bottom:13px;
+    font-size:8px;
+    line-height:1.45;
+  }
+
+  #practice .practice-wall-copy p {
+    margin-top:12px;
+    font-size:10px;
+  }
+
+  #practice .practice-wall-arrow {
+    font-size:24px;
+  }
+
+  .practice-wall-preview {
+    display:none;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  #practice .practice-wall-row,
+  #practice .practice-wall-arrow {
+    transition:none;
+  }
+}

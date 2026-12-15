@@ -1,0 +1,498 @@
+{
+  "/competitions/3d-design.webp": {
+    "url": "/optimized/9cac5d9a67ce13e4a44b.webp",
+    "srcSet": "/optimized/3da92e1a65545d130d5a.webp 480w, /optimized/50a6155183d064078360.webp 960w, /optimized/9cac5d9a67ce13e4a44b.webp 1280w",
+    "avifSrcSet": "/optimized/adb3c644c3a937568db5.avif 480w, /optimized/899e1f7a5d855566e850.avif 960w, /optimized/eaa0980b67cee36dc92a.avif 1280w",
+    "placeholder": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAABQBgCdASogABUAPv10slOrJqSiqAgBYB+JbACdMoR/dwQ9ulgAMWMl8bJfEuyAraOPHq9gd43VvtV4cAD+qN5qPjWOsjVaPpSLU+I2YjXhjXQolvfxjptMk9SJTbmYTlT1pAvQ3qpf2/ibOuuw2QWolDwM93IoSauOYXIRHHUbgTAGbIqkXpHnD6QoEaBd11FMPxlxFarxKPUd4+1tFKQmT5vFUFtIWYdPHpABdZ7tzyzJDOyja6bO5YeWc6tW2ExdFUChDx/mdQFITk6c6j/hy2Yp669cQKGw97SiyMmYg1utCwabJ+G5RcpHCaWQ7/xzeANmUakQcgAA",
+    "width": 1280,
+    "height": 853
+  },
+  "/competitions/ai-robotics.webp": {
+    "url": "/optimized/d1d86ef6c80739da5f59.webp",
+    "srcSet": "/optimized/99c5d188f6591c1e7965.webp 480w, /optimized/748f87c81c8ea5469124.webp 960w, /optimized/d1d86ef6c80739da5f59.webp 1920w",
+    "avifSrcSet": "/optimized/c580f87f5116620993f3.avif 480w, /optimized/fc86d8355130a1461a40.avif 960w, /optimized/1903284820e7b22f3e8a.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAABQBwCdASogABkAPv1mqU6rJSOiMAgBYB+JbACdM2iCv6y4Deb7hjegDsAGwMJBjV80x++dQ0AxeiLL1+NsU6fJpMKAAPfFZcpmTiSJi2Fz1ThH2UVKk+rHunA8yuXQmH6r9voCqeenF4czAu2rTqVhJptzzEHAB5FxMmEOGQnV6ec7L5gvuBr2wNihStk0y8NMneBA/4HDzJQlrv3G/u1Fx3dFltThh5Z+L8S2OxbDQh4yPsmQ2K3RD74Ut1pN50B7MLNuMIVTw4dULCE+nhE4/+YHuMg9XbMXV91DkyqsvJE1Bjwkrn4E+WhSp07HR4HgQMSj1VKyOJCV2MVMfi4Mh3WgHUaHnkeejiFHSahq0oF5XmDx0WR6J1zO5AAA",
+    "width": 1920,
+    "height": 1479
+  },
+  "/competitions/embedded-onsite.jpg": {
+    "url": "/optimized/d2277cfea1620f1c60d4.webp",
+    "srcSet": "/optimized/ba8d4b0401c41993b54f.webp 480w, /optimized/3e8d572afa33b2cb2fa9.webp 960w, /optimized/d2277cfea1620f1c60d4.webp 1702w",
+    "avifSrcSet": "/optimized/2f84634593529570b149.avif 480w, /optimized/f16e5ea8a659d41ebc43.avif 960w, /optimized/4b2ba704b345aed327cb.avif 1702w",
+    "placeholder": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAAAwBgCdASogABgAPv1wrFErJiQiqA1RYB+JQBdiP/xvSOHc3/xzw/rpSyWcmF3yuvUafmtJr6E7s0IAAM1ywYAQrxKf2LgDzdmLJ1uADn2P1grW/ep2edrCIz/SxBKlqDvK4UmY0pL7WfT70JCC+sv1W7UinWXbZPpt5wXEkb91/Mfvzjpfq4Cor6GhFm6Bc3j88stpky+mMcEjRnPzPk+xFuFqZGad6irC8zmDpf81ozLQBqsPCRmDNBA+DkqDuRZc7m6ZUyH+sbYP2F1vjsn1fPiVkofhVM8s0YOSHBrsTO0Ej2bpXdH0ihrNnlsA1MnJj7oIggluwk51z+h7MAAA",
+    "width": 1702,
+    "height": 1276
+  },
+  "/competitions/embedded.webp": {
+    "url": "/optimized/c756f4231b061e5f7cb2.webp",
+    "srcSet": "/optimized/ea37a5305265eb09d1af.webp 480w, /optimized/66d5420cfd9380be8948.webp 960w, /optimized/c756f4231b061e5f7cb2.webp 1920w",
+    "avifSrcSet": "/optimized/2301c12ed1b2e964e55a.avif 480w, /optimized/2b8e722178b073e227c1.avif 960w, /optimized/e067a294e7d4bce46ef7.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAADQBQCdASogABgAPvFkqE6ppaOiMAwBMB4JZACsAdzt3AJogp13JKeBofTzLhlS3iGMjmkHBucAAMtLIp06ShAAke6UaWFzJX2/QWf9ejMhN8M6Bv9duCZWy6cYVgZnyM7vwEnkv+mXET71+BLkmLFASnLQkuMMSCprDVbGLDy8ejA+9et1psnNB5WKYEbgHQqy4WzBkHZkfr/PBto/HGmnPU20O9WgrrjZZkOy0qZngkmdU0jFJKDdQt69p9Gzs98enlDm2K9ygSbomocOCRG+YDDujSiTcYRroFp2BKDXGgFIEJmjApEy3w1mIB3wV257WoxpbsIGFExM2FBkwwkBXB4AAA==",
+    "width": 1920,
+    "height": 1440
+  },
+  "/competitions/iot-brochure-01.png": {
+    "url": "/optimized/7507aff7f3033d529990.webp",
+    "srcSet": "/optimized/97083483d42fba6fd16b.webp 480w, /optimized/dd856827eec743903d21.webp 960w, /optimized/7507aff7f3033d529990.webp 2063w",
+    "avifSrcSet": "/optimized/729adc74d8d9ff7924a6.avif 480w, /optimized/1664d4fa97a34eede899.avif 960w, /optimized/6d148e9695caf7395d20.avif 2063w",
+    "placeholder": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAACwBQCdASogABgAPv1oq06rJiOiMAgBYB+JaAC1CP8DM/yu5fzz1wsrwbMNPbW89h7QtMzlfwAA/udTE0EZvopjr9YmMHUCIiEDk3Fk+nFbtAssaSbbJOPf/p8qLgA3VQ4pzvPOUogxFQiN4IqpxTiQN9VNpHZiT4vjkGQ1sjQ9KL5Av494Jv4tYGN0mx+Spb1jMRqowVpqzzCKcwfpCE2Bfu/I6IZQxwGzKhfKd2pRa/7ecLjoTK0eYhnmReYVZ9vP0+ch9Tp6eNrAf90vVRw/pfDRaRMmb4dcf0AA",
+    "width": 2063,
+    "height": 1531
+  },
+  "/competitions/iot-brochure-02.png": {
+    "url": "/optimized/9cf8c010fd16707a8d9c.webp",
+    "srcSet": "/optimized/d1b3da6509bf71bcecb6.webp 480w, /optimized/fe81af2e00bcb1d9e586.webp 960w, /optimized/9cf8c010fd16707a8d9c.webp 2063w",
+    "avifSrcSet": "/optimized/803bff69125d00dcd11f.avif 480w, /optimized/8e90d77c37ca1ba66593.avif 960w, /optimized/e17690e68c271e68a0f2.avif 2063w",
+    "placeholder": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAABwBQCdASogABgAPv1qrk+rJaQiKA1RYB+JZQDA3EYfvMu6LTVY14/hFAl0PThc4OEd83YAAP7yLtQKJnOdbZdqzptUqjAVFo01bzdeqerNqHF6gx2lworB1NwNuJgD2yPZgjpqKySOJuJZwfLLLb/hm/h5t/9uQbxtfh3t5EX9WD4W58I0uUBZUM/LVlPbN5+l4eY3g9atMtwxQ8jxNc8YcFKrhtyzUHAZHArQstiFJNlamPABVV0qqMD7xgKEYi648dNTpZgdwAAA",
+    "width": 2063,
+    "height": 1531
+  },
+  "/competitions/iot-design.webp": {
+    "url": "/optimized/81944969a18bc5dc9aff.webp",
+    "srcSet": "/optimized/9f8713891c5e27e1871c.webp 480w, /optimized/3b4867c7979db39e9002.webp 960w, /optimized/81944969a18bc5dc9aff.webp 1920w",
+    "avifSrcSet": "/optimized/69a669de0737a2ac8f98.avif 480w, /optimized/6a558452374e4d81c27f.avif 960w, /optimized/862477b12f0d16f69672.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAAAQBgCdASogABUAPv1yrlArJyQisBgIAWAfiUAWcO8DvB79MYAGq6KhEWND+OIpg2Jjtefte3W+IYAA+Ik8suxNTJSk+LD75YO2K0OvuRECLVHM0WpW7dENM8pegDthNCLal9GGB8DKX6MdQ1tZu6nGrinTBXywuyWHPnX4wGT0MkuLtDl2czVWPcSscNksvctqI2zIDRYduYOZz3ofkFSK7r5xd9j0D0H7Xc1wV+AY310r7t5MIPe0mfJMOg7PdxQ9WkVclIYcJkWdeHNLqW/37E+6J+hPJE722N0DrHu2QWg8dY7uaryDxpA5U6utZsSkK0bIAAA=",
+    "width": 1920,
+    "height": 1280
+  },
+  "/competitions/robotics-01.png": {
+    "url": "/optimized/10d5e300a025f9790312.webp",
+    "srcSet": "/optimized/e1598583e9a4b4657e3b.webp 480w, /optimized/da0d2cdb80ae0cf9b7a6.webp 960w, /optimized/10d5e300a025f9790312.webp 1920w",
+    "avifSrcSet": "/optimized/b765daf9fd103e1c593f.avif 480w, /optimized/ab6ad8bbdf19949da509.avif 960w, /optimized/02135f7d0e0ca9cd187b.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASogABIAPv1mq06rJaOpsAgBYB+JZgDA7f/gPCtrj/JtR+zvjAZgAP7qexK5KkNR3A0ADVUEqU4BexLy5lCcyU2Q7wLtv1ejwmki+3r/cJwqpoKLRrGeeLEPVJ5dqMyu8tCp5wyPRo+Wq0NGXN16cY6BPYdxL7p8zoAAAA==",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-02.png": {
+    "url": "/optimized/e5947ca9d5718b4e0ac9.webp",
+    "srcSet": "/optimized/894a861beec6bd1142b6.webp 480w, /optimized/d5fb4a4f905d90487312.webp 960w, /optimized/e5947ca9d5718b4e0ac9.webp 1920w",
+    "avifSrcSet": "/optimized/82ab892eb6bc1a25b019.avif 480w, /optimized/fff7c80f093d878d4a01.avif 960w, /optimized/b35a6e670c09101ca55c.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBACdASogABIAPv1wr1IrJiQiqAqpYB+JaAAAIfzCGbAtBpSbO26y6p3gNAAA/nGrqgLzTLWFkLeVGpTeFRMeB/OFnJsvZahlrHp54Mv/kxzQ8qG21B3/38AJ/Ve3xuZqPGYHApRq2sCyttIahoDaFpMk+Zfpa5X60N8TGKy5oHqLafUI0CssAAA=",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-03.png": {
+    "url": "/optimized/3713e4b80839ab5d32ed.webp",
+    "srcSet": "/optimized/b091ced3c539c4714b11.webp 480w, /optimized/61436e4d6ec9dfe6e247.webp 960w, /optimized/3713e4b80839ab5d32ed.webp 1920w",
+    "avifSrcSet": "/optimized/f45ac183749e6b6f18f1.avif 480w, /optimized/603204bfccf082016078.avif 960w, /optimized/554dd661fecc48c67baa.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBACdASogABIAPv1yrlArJyQmsBgIAWAfiUAZQGWAHP+aG0L9wA0tnvex7FQAAPfe8z/mfHduukHmUbdRNtWIXUpGrlN9IzbAIUQEQ1Q8AcaAqdPUDyPMLjVZoyEZdXvJnTlplqWOYk/r+Scrog+2/knPAn/WDbOivLU9fYLlRG1mQJ1OCsUe6h9CaEwZyhvwZhV+wuVX23UykgAAAA==",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-04.png": {
+    "url": "/optimized/798cb21bccc1cb71ef2c.webp",
+    "srcSet": "/optimized/5f4008dc51563a37a788.webp 480w, /optimized/1774ba3328b3af2ac431.webp 960w, /optimized/798cb21bccc1cb71ef2c.webp 1920w",
+    "avifSrcSet": "/optimized/c28e91fc39aece6b2276.avif 480w, /optimized/a617f79f7da16298224d.avif 960w, /optimized/2f3fea373450aea76267.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABwBQCdASogABIAPv1orlErJSQisBgIAWAfiWYAwAzn+oBngBy/7v41cyp9Kl2htAbTtc6oAPfe81wUW1n79LNdoC/UEy9UNTM97/A5FyRrNDJK8LPaGWoQpfFOgR0pXBI5Vl6WKoGQS7Z83eEfSDIifHZL9jnAxxijvf2ufBpvxMVo6IaRvyzKrXFGBxjyD8cN6enBehybi0OQkrb1efFxi4YHzH1nCaNvNL5tx6dCcnkJJT6zYXJj4AA=",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-05.png": {
+    "url": "/optimized/4d6b78781b4c7c25257e.webp",
+    "srcSet": "/optimized/dbd1f69d147617484481.webp 480w, /optimized/ff88d9c9589edee0cac9.webp 960w, /optimized/4d6b78781b4c7c25257e.webp 1920w",
+    "avifSrcSet": "/optimized/a280ac5c0d185ccc7077.avif 480w, /optimized/e32a7a82f55f1f368b3d.avif 960w, /optimized/7941225f0c4cbaabe384.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABwBACdASogABIAPv1qrE6rJiQpsAgBYB+JQBbbP/wG9VCAPjRkrVEEGhx8YAD+4KiIJn8p0C7X0PDZZwbkvTAxynlw1AtrvMYsKZDHG0G8ogsZBPREeoRL/mjf6fZseTT9OclCfwmL2z1hrbVtIwanS/aSOVSL6a5SwBT2aLhpLi536yUAAA==",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-06.png": {
+    "url": "/optimized/f9537f39f43981f40e8c.webp",
+    "srcSet": "/optimized/a05d9e8ea538c3c376ba.webp 480w, /optimized/1e3c24c4401cbc897675.webp 960w, /optimized/f9537f39f43981f40e8c.webp 1920w",
+    "avifSrcSet": "/optimized/a8fda55b8b344d144e0b.avif 480w, /optimized/9cff62d93a3a00387e81.avif 960w, /optimized/7c6479dd3a2d79b45590.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQBACdASogABIAPv1sqE8rJiOiMBgMAWAfiWUAx0H/4BwPvZQHexPn7blITZjhSAD+4KCKASMVNMv862FSDrKqXQm0U3C1wRKRAV8F61XaY1GIySh4raM+IgltItgVC9RZ/YotOG25WAVKvPwMBDOCPIzfIcNF44nRDDQVMAA=",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-07.png": {
+    "url": "/optimized/75cfebd1fb9f05e18510.webp",
+    "srcSet": "/optimized/79c5f2617162f63bfded.webp 480w, /optimized/34fa754c6d8f012b5be1.webp 960w, /optimized/75cfebd1fb9f05e18510.webp 1920w",
+    "avifSrcSet": "/optimized/3b5f7781851296e788f4.avif 480w, /optimized/d405869eba2c46ba34e3.avif 960w, /optimized/162945ed07ea2a21c0cb.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABQBACdASogABIAPv1qr1CrJaQisBgIAWAfiUAY3oaQJaqX5urTzdEfIssAAP7rJm9aC0M3Bp1dZbGPeF2mPSMMJkwVydydb+uwZw7z4qKi8S/Lxa6jQ0AF6YqNyd20DdL0hjyVw8XoroiTwg4LdscAsRQNyAXnBDSvpeo6mk1TXL3OhemArOcL/5oBoAAFf9toIag1d9FDwKK3eGSM4zZBLesj0dChF+/Hm+QvpqeL84AA",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-08.png": {
+    "url": "/optimized/c0444dca824b73f26054.webp",
+    "srcSet": "/optimized/43cdc366644f34d9f848.webp 480w, /optimized/98970c02951facf8b0cb.webp 960w, /optimized/c0444dca824b73f26054.webp 1920w",
+    "avifSrcSet": "/optimized/d7eb390b8768cbfcf583.avif 480w, /optimized/e3a4637741535c75542a.avif 960w, /optimized/0eec309083368dfe9a6d.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBQCdASogABIAPv1qrE6rJiQiMAgBYB+JYwDH5CHgVTOKzXDFCu9Q9Z6G5pjx1AnsAAD+335dPEKoqiNMcur4DwSCPysd0O5CpgKofdwHZf17RUWbZ1eFLzNRj5gHPmkh4OEnLr6n1f5qdo/p7BUSVQGvJ1vKU0oq5ECNKJPzxHmgiQbe2GkAAAA=",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-09.png": {
+    "url": "/optimized/e62404c93f4a6bdc8a9d.webp",
+    "srcSet": "/optimized/461d8fc8ee6b4d8fc32c.webp 480w, /optimized/f93b53faad40d3391e07.webp 960w, /optimized/e62404c93f4a6bdc8a9d.webp 1920w",
+    "avifSrcSet": "/optimized/4370ea36124af3f73a6e.avif 480w, /optimized/bc20a43ea3f28109df69.avif 960w, /optimized/c15ca5b2e1cefc85c6d2.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASogABIAPv1yrlArJyQqMBgIAWAfiWMAzNd4AE2sUyOybKugtfksQAD+4KCJP6KNjs1ZKvPwlLpKO6d4Iow2f0ePuC+gBUB/RXVdAc9w+WYvj5Va35DFP1hZBoVbFzANuisX9XJ1HFbfWvoq3FzGIRqoGV/3Ha3MT1VLGM0tgHdkMv59kKs92OJy+xAhGgAA",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-10.png": {
+    "url": "/optimized/2358daf67f144f5c84b7.webp",
+    "srcSet": "/optimized/ae2f54e2a7ce1af55aa5.webp 480w, /optimized/2de855bec2ca23acd570.webp 960w, /optimized/2358daf67f144f5c84b7.webp 1920w",
+    "avifSrcSet": "/optimized/7fc133574034f9ad2b26.avif 480w, /optimized/826c743373ac8437f576.avif 960w, /optimized/7a91d211d1501c0192e8.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABwBACdASogABIAPv1qq06rJiOpsAgBYB+JYgDE2CHKC/yVePiQY6ard2ngAAD+4KCLPRSUIrlK8ImP8waVNC3f/+HXb07mafjpINOmDhX/X9RJIV9KzwSl1CF8CZEEYxnqJaiyhq4qNVRz5+hTdMo+Kcon+PunLIh5HVhRd+dIKQ64hI8Wa1KYn3+c4AAA",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-11.png": {
+    "url": "/optimized/9af2d5f9cf83490905af.webp",
+    "srcSet": "/optimized/febe1119d5a97708b5a5.webp 480w, /optimized/7686098f18c4d4199098.webp 960w, /optimized/9af2d5f9cf83490905af.webp 1920w",
+    "avifSrcSet": "/optimized/43f3a0ba45b5d2f89b23.avif 480w, /optimized/15102630f3652b1bb057.avif 960w, /optimized/5dca26971a6b8a51f6b0.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBACdASogABIAPv1us1ErJiUiqAqpYB+JZgC7ABEPDYH132mviMzUmqAA/uCgic4IUAVDEDREFv02a7lN3a2DX6DdMZqWYRqvxKBg7qZxBOBwpBUMeVIbAhBlRqYAQo7jXMJOZL3207xc+fbQZquKw/C5l4+n2T24LIxIYqUBursNgGUm0ZSQEUVFnMcjpnc5JbkRAvcLw9ccYd+zWoshWu5Fbux4+jk9Z5UA3zb4jNOAAAA=",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-12.png": {
+    "url": "/optimized/bd710c33f747dc8525c0.webp",
+    "srcSet": "/optimized/fc1f28f8b203eae5eba0.webp 480w, /optimized/f6450da81a30929d1b33.webp 960w, /optimized/bd710c33f747dc8525c0.webp 1920w",
+    "avifSrcSet": "/optimized/c5038030457df86babf5.avif 480w, /optimized/2d636e93a604be86962f.avif 960w, /optimized/692e3b92eb28812b44e4.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACQBACdASogABIAPv1urFArJqQisBgIAWAfiWIAAI93/tE7qCJsL6UgYw329yAA/u3NXgM7f1BJ7dsRcZb/FCyPcUUHX+03DYRt8b3W95olQWX9rSU5jPwDON7Fiz1N/ARjyczFK6uMywFgjq/4X0G2BKPIEeD43TwMCRwHCbZkAAAA",
+    "width": 1920,
+    "height": 1080
+  },
+  "/competitions/robotics-13.png": {
+    "url": "/optimized/c34cd520b987d6d5e051.webp",
+    "srcSet": "/optimized/a814a95fcd1f380aaa5c.webp 480w, /optimized/d78caec6886e9c302743.webp 960w, /optimized/c34cd520b987d6d5e051.webp 1920w",
+    "avifSrcSet": "/optimized/6d647317c724c502c397.avif 480w, /optimized/b5b9593eaaee017a58c9.avif 960w, /optimized/b253e93b2cbc58954b0f.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASogABIAPv1qrE6rJiQpsAgBYB+JYgC7Ef/gPJ90GOZORDZ3BgAA/up7JMc9VQ+QubaPA5D+4ytEauJ7Zb0GwLuEjWT9f9hojJNR/lxqBJ8bvNUsCDZSzuTkPUaZWAGWuxg7R+xmaj+cJ3iWx8STzmyCiqfWmqSQAAA=",
+    "width": 1920,
+    "height": 1080
+  },
+  "/hobbies/photography/01-苏州.webp": {
+    "url": "/optimized/7a094523d47ee948b496.webp",
+    "srcSet": "/optimized/3fb1b0d4425edf239bcb.webp 480w, /optimized/a00c4f836b7ba80945fa.webp 960w, /optimized/7a094523d47ee948b496.webp 1179w",
+    "avifSrcSet": "/optimized/75cf5af56f2b86bd3d72.avif 480w, /optimized/b5c772eac6ae41ac8df9.avif 960w, /optimized/7236d9a236bb91edef76.avif 1179w",
+    "placeholder": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAABQBgCdASoVACAAPv1srE6rJiQiMAgBYB+JYwDA4rcPlt0CyBNFCKC3zKfyjY0kwLEHo/4x5wG0dqhcgAD+xrU1uxwhvujHpFxbsNLsxUNJbRq2Tp98ipuq/LwDj9PjttTN0bjyK+77JAvggm1ppI5P343VXP5+D+0lcj/ux7+ZrlYTe2clfw+tXvTRD/tLQn9vdkteqcN7Q0+V9RgOXiRDDwSPORTkQuyw2fxg3g7bTNL0gnNv4yoD4BtNLPxrvUi8+yDZhVRS8boCtuIT9oake3+ELIZMrqjkGjnQHn9QBM9KT5syglbvr+VN5/25X+kf+aGhDgAAAA==",
+    "width": 1179,
+    "height": 1758
+  },
+  "/hobbies/photography/02-东京塔.webp": {
+    "url": "/optimized/4ba07ecc5a67b5de5009.webp",
+    "srcSet": "/optimized/35481877b2fc54cbbf92.webp 480w, /optimized/7fd5df71d2da5ca5733a.webp 960w, /optimized/4ba07ecc5a67b5de5009.webp 1178w",
+    "avifSrcSet": "/optimized/1ad74d685106b48d81f8.avif 480w, /optimized/aa9d6324c8528b0e7198.avif 960w, /optimized/8b7d4f23be8d13078b11.avif 1178w",
+    "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACwBACdASoVACAAPv1uslGrJiSiqAqpYB+JYwAAgELRAIgLtbhKWBbirl3ETekAAPewiWkOMfLdCsjEyZ6NoJzO/rsd6Mr7kQAHfQ0JCyNEz1CfbDJTwC1o9xEzh/x2cwthIf+3RBrwR4+cdxNBF8yNpdHPl0QRO5AmvNZw5sdK1aDqThy6BgkgSBNkXTWhrF4AAA==",
+    "width": 1178,
+    "height": 1767
+  },
+  "/hobbies/photography/03-街头.webp": {
+    "url": "/optimized/db3ea901fa15245d5d67.webp",
+    "srcSet": "/optimized/02c847a986ddcafda95e.webp 480w, /optimized/d52c02be090f74fcdd3e.webp 960w, /optimized/db3ea901fa15245d5d67.webp 990w",
+    "avifSrcSet": "/optimized/90efee12c0466a20bd4d.avif 480w, /optimized/9675ff9ab477598197ac.avif 960w, /optimized/0bfa6237358ae785964b.avif 990w",
+    "placeholder": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAAAwBQCdASoUACAAPv10slOrJqSiqAgBYB+JZwAD5aVIL9tVE1Xk0rTGyIHWTaooJ6yWwAD+9qkIOYGf8syi97fQm8+1yDZ1nRq9kB9YLSWClvXoGrtsg4UlgMaDZFpQb5SAp1z36nxLUVuRR/trpiznAzORfVJG1UCAAOozh6xdWavLZuxJIdxlmvQYk3pA+l/D9h6QmkLwyz/9j88SLiqFw+hH/jXlCFnOJmjUXqSpPHEFDjmkfQTBiFfhnG0cklKRZXKiHkIhQocAAAA=",
+    "width": 990,
+    "height": 1549
+  },
+  "/hobbies/photography/04-富士山.webp": {
+    "url": "/optimized/79b3df4937b1a0e2850a.webp",
+    "srcSet": "/optimized/c2ecf1adccaff926d40d.webp 480w, /optimized/79b3df4937b1a0e2850a.webp 960w",
+    "avifSrcSet": "/optimized/988fc3df49db5f2aebc0.avif 480w, /optimized/9ae3c31f3bb19bd04042.avif 960w",
+    "placeholder": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACQBACdASoVACAAPv1irk6rJSSiMBgMAWAfiUAToAUKYSdq5TiwdGoRJggYscAA9wQMUN2GtEgDQ/BmPMFRATB3kx3gFoO7av+LKWy2C7B+Hl3sErJmypFAD4rXjlcuvYyoo6jCryOO68J9blSxLS9j+FEsBEgAAAA=",
+    "width": 960,
+    "height": 1440
+  },
+  "/hobbies/photography/05-草地.webp": {
+    "url": "/optimized/905dd3686ce5bb31d951.webp",
+    "srcSet": "/optimized/4a8295c77a1cae4ca64e.webp 480w, /optimized/f11d0aef489be904cf15.webp 960w, /optimized/905dd3686ce5bb31d951.webp 1352w",
+    "avifSrcSet": "/optimized/d96292e309a4f7af0cae.avif 480w, /optimized/b73bd72069d8f214c0f1.avif 960w, /optimized/8a644b5d19866e1328f1.avif 1352w",
+    "placeholder": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADQBACdASoSACAAPv1ws1ErJiSiqAqpYB+JQBAboIX5zDSb5xfEh+sDpsEY11ZfwADie8uVz01wmkHwniOtaBFFNd+dJMobFVWs1ZKlLXFhP2cC8BhFXu/6uyo4aATE0WrcDdV2bHENAAweg+P730PKEgfQMo4N1JvRELKi/3tMuJFakrThwwynA7XvB29B6kh4yDc5up3Q/jYNgLqgAA==",
+    "width": 1352,
+    "height": 2404
+  },
+  "/hobbies/photography/06-银杏.webp": {
+    "url": "/optimized/6468f57143f66c61a090.webp",
+    "srcSet": "/optimized/8da7b8582a4329592b09.webp 480w, /optimized/51d1d0d8500ef2f2e5ad.webp 960w, /optimized/6468f57143f66c61a090.webp 1280w",
+    "avifSrcSet": "/optimized/287f50105834baaf63fd.avif 480w, /optimized/2b46b61ac8afcb8afbce.avif 960w, /optimized/66a782b256e89f603c91.avif 1280w",
+    "placeholder": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAAAwBgCdASoVACAAPv1or1ErJaQisBgIAWAfiWwAnTLewq3/4F7pyUggyVaJdJDSXEOEFcVPLLb6UYo8AP699TtD3rRHk5sGiNwBtMqd/RPJaD4p3NfJzdyTfUVi3P29sict7jqT6vH7Ol6dw3OCyQwX8QHeuwZs9pnKAUA2QVjNhhmiHnPMvQ9ZhsCpEcbW8U3TpSMlxQN7YEwPYShKBYd/ko81M4eAD5hfOxaleksh5/KKWoDMriM231CuM+7zGxip9YgUvMfzpSzuNxF0BHsrI5/Q9ID7DlEHwYP8AAA=",
+    "width": 1280,
+    "height": 1920
+  },
+  "/hobbies/photography/07-海湾.webp": {
+    "url": "/optimized/f10e36c56624923f25f3.webp",
+    "srcSet": "/optimized/42628119ddc18f3618c2.webp 480w, /optimized/f10e36c56624923f25f3.webp 960w",
+    "avifSrcSet": "/optimized/68366bbb71ce75a820af.avif 480w, /optimized/9f0ddb9a0fa1cc2db74f.avif 960w",
+    "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoTACAAPulgpk6pJaOiN/qoASAdCWYArAAOqTqV0RIcGjEc0vfAAOgVdkUdyZLuCL/7U+wjfhPv6fCJOrZrD+Y67ZuJTO4agW0JOTQ1uvChjZHCuR0jDUyQa5s6rPxDyU5Q7EAA",
+    "width": 960,
+    "height": 1602
+  },
+  "/hobbies/photography/08-飞行表演.webp": {
+    "url": "/optimized/540ef5d72c0cc39f7b1c.webp",
+    "srcSet": "/optimized/9eb10d6b9226970a16ba.webp 480w, /optimized/fbcc8de4d2d74cf05a02.webp 960w, /optimized/540ef5d72c0cc39f7b1c.webp 1280w",
+    "avifSrcSet": "/optimized/bba67b3a31970688d00c.avif 480w, /optimized/8296dbd52e7f123048fe.avif 960w, /optimized/af777262f488575979bc.avif 1280w",
+    "placeholder": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADQBQCdASoVACAAPv1wrlIrJiQiqAqpYB+JaACdMsvFIrYA91kvrYou5f2Ceu0ShodIgygOoCQAAP5WqvQEWLyWS4V+xWyKzC5/gS8MGq8i0466wNp3Q7JMHFVwVjf47sBQemC4sLTIcJpozqbhSKhf9yeWgCMe+gDbxk/u6IcJ8huYJuP03pJcNVRhq/GEfIi4B5+pIWJpv9tAyPyP86ySCJyIMIm9CDwBsaaXiF8WIAAA",
+    "width": 1280,
+    "height": 1920
+  },
+  "/hobbies/photography/09-香港.webp": {
+    "url": "/optimized/cb10b906a32194d0066b.webp",
+    "srcSet": "/optimized/4b1c0c2f863fbbd37d8c.webp 480w, /optimized/e730b426f44c0af24e46.webp 960w, /optimized/cb10b906a32194d0066b.webp 1920w",
+    "avifSrcSet": "/optimized/da6174d8a0698a2575fb.avif 480w, /optimized/b0b8ed301ddfaf462fe8.avif 960w, /optimized/1f57465bedd79194c55c.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACwBQCdASogABQAPv1urlArJiQisBgIAWAfiWIAsR8Rskwl3yr7QEggwa6m+ykirGQm3TbbvgAA9HTrxswfJjKUiw4HDpDWIidAKgm3MZZ6PI4fxgCMifenKrrAPy4j9TS68mdSaX1UARPyk3Y4iCScrfVk+uwwI9fi3SElKGhCLnGZJ1jAF+asqK2kYVY5+SvNDbvgqs4kuZ0kjfiAw2XQ0AA=",
+    "width": 1920,
+    "height": 1220
+  },
+  "/hobbies/photography/10-大连夜景.webp": {
+    "url": "/optimized/fcc48a1070db2cd68f89.webp",
+    "srcSet": "/optimized/27a4d76d01967a92307b.webp 480w, /optimized/29b4089f7b92b42f12eb.webp 960w, /optimized/fcc48a1070db2cd68f89.webp 1280w",
+    "avifSrcSet": "/optimized/7f1f4309fb066253ad1c.avif 480w, /optimized/91947ab5cca6e700aa12.avif 960w, /optimized/1db838b274f62f655a35.avif 1280w",
+    "placeholder": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASoUACAAPv1qrk+rJaQiKA1RYB+JYgDImBEcW0k9pFxoN69X7DYX3gN21LQPEAD+4uT5HzwGaPp2iazX2sCzGjlbFq/XlJr33UN0WlCIatZlolDN+ewKM2gAD2qcxJPOgoLVIeEZqcd0eNVs69G4T6bZsykwXbQFHVYPpgAA",
+    "width": 1280,
+    "height": 2019
+  },
+  "/hobbies/photography/photo-wall/11-seaside-triptych.webp": {
+    "url": "/optimized/d61dc6dae310a09d6085.webp",
+    "srcSet": "/optimized/51b46b2af82b9cbd5c02.webp 480w, /optimized/9460c934dfabb736a614.webp 960w, /optimized/d61dc6dae310a09d6085.webp 1920w",
+    "avifSrcSet": "/optimized/1313807a3efe129826ed.avif 480w, /optimized/29cd6cb1b01a2a878184.avif 960w, /optimized/14a166cf57d529a69c8d.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAADQBQCdASoSACAAPv1qrE6rJiQiMAgBYB+JYgC1CKtJ/ngAHCtmxnh6tpo5F5Ae/474LqEhDCMAAP4I3Xl0olqGR82e6L4MkxMRKCaKaswnxI3BhJJoTle6Oia7MKvC1ihHNgqJpga02pD2/MKOKh9mpS5fFeeoyFeLPY63w8myHKj9Xe0jLJxBhpIRGGpnFrXoU2cv/SasyttjKqLKJcTaI+qSlDmKxIuYs27+WEg+JN4CznzirAaAMYZsfCbYJvzYAAAA",
+    "width": 1920,
+    "height": 3414
+  },
+  "/hobbies/photography/photo-wall/12-mount-fuji.webp": {
+    "url": "/optimized/8bd447a12bbaa1031cda.webp",
+    "srcSet": "/optimized/fb9b1cbd694d3100dac8.webp 480w, /optimized/a2038fd62e4c2c182e89.webp 960w, /optimized/8bd447a12bbaa1031cda.webp 1023w",
+    "avifSrcSet": "/optimized/9367f9c32a00008c2322.avif 480w, /optimized/7bb950616a450c68a30c.avif 960w, /optimized/5135d9d5d3c1f2841947.avif 1023w",
+    "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQBACdASoVACAAPv1or08rJaSiKA1RYB+JQBWEJmiQQbDvovqt7bU4b25kcbhfAAD92Qt0KVxnj3GtXa2iCmVxkkGS27wOQFWe+NMBbCBVNn6YeSA76ieJ81SaKBd8oRitwUNtyFN7fKFwkXkjMMLD7/Gh4dG0/iMmjvLxHkohcgzp5NqoQAAA",
+    "width": 1023,
+    "height": 1537
+  },
+  "/hobbies/photography/photo-wall/13-tokyo-tower-visit.webp": {
+    "url": "/optimized/733d536ead6716d6195f.webp",
+    "srcSet": "/optimized/1abfb83960c2a82e3094.webp 480w, /optimized/fa6717ebe2bcff0e1981.webp 960w, /optimized/733d536ead6716d6195f.webp 1023w",
+    "avifSrcSet": "/optimized/fcd241061c1302f22215.avif 480w, /optimized/61bce04db51496f12c2c.avif 960w, /optimized/891e9fc558a59190b870.avif 1023w",
+    "placeholder": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoVACAAPv1urFErJikjqA1RYB+JYwCo9FTtFp/PWdGsT0/Y8dpAAP7v82dHr1t+a/M7kZzqGmWDWzK30hGJIXw0QmCxLAKtnQ4ZB3TZB2EAFWlertW7b/rYRgX5gPktl8meE+smYCxBNKi7xmaflgLymgA=",
+    "width": 1023,
+    "height": 1537
+  },
+  "/hobbies/photography/photo-wall/14-grass-and-footsteps.webp": {
+    "url": "/optimized/49b62bb154fa7a946c45.webp",
+    "srcSet": "/optimized/ac6b6ec4a5c65bfedc0d.webp 480w, /optimized/769e8535932bb6a9f32b.webp 960w, /optimized/49b62bb154fa7a946c45.webp 1352w",
+    "avifSrcSet": "/optimized/931ea876426e07829ede.avif 480w, /optimized/ba750d5fb8b289062289.avif 960w, /optimized/8fdbeafe802f76a0296b.avif 1352w",
+    "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoSACAAPv1wslErJiSiqAqpYB+JQBjk2hgy/apcu9A3L/V9a+GRG0/gAADie8uW0Lk9ANGYAI8rehAztWeX8X5++ypA4BX7OGWfVa2Be1670pfKuIncb6ZWa5TOHsHM03ieTOBtQBv/eo+Fn8I2qH6pj7SCZJ4XcS1p4C8S2251/csFOB2vemD/Ek+Fs3Kgj2AvhiyFE4Nz9Fh+p1VV3BKAAAA=",
+    "width": 1352,
+    "height": 2404
+  },
+  "/hobbies/photography/photo-wall/15-ginkgo-autumn.webp": {
+    "url": "/optimized/9e237dd5d10a6171aac3.webp",
+    "srcSet": "/optimized/1b8c95c91a12b2ca2612.webp 480w, /optimized/7522124a5d80fc2e2ccd.webp 960w, /optimized/9e237dd5d10a6171aac3.webp 1802w",
+    "avifSrcSet": "/optimized/35f74b3a721d7857bb17.avif 480w, /optimized/7d097b3c0f6296eaea5c.avif 960w, /optimized/a377c4af850668a55a9e.avif 1802w",
+    "placeholder": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAACQBgCdASoVACAAPv1srlCrJaQisBgIAWAfiWwAnTKDLSJ/2aC2AFCUN4lvvN7BsfEfqwbK7vPUrZN2vSWAAP698uyGzgR5I523aCfllvT3OOYvSKG/dZwUuXSCcTLQ+3B2xkjMpwMVIKvoXleZYdQlLbxfuypgKx0NIVNHok90tFtPeEPgDTryCCRJuf1EinnursFPYOkrCG2SKtSnAeVhLhMc1mphUL2A2r93qxXv7nz3xRWMw0qEtF4DDNRJMZ4qyrywYR8A5jwOSorhL6DfywxTxcGRaQAAAA==",
+    "width": 1802,
+    "height": 2703
+  },
+  "/hobbies/photography/photo-wall/16-air-show.webp": {
+    "url": "/optimized/9588fc6695cfd58f67d8.webp",
+    "srcSet": "/optimized/3991d72a4227802db796.webp 480w, /optimized/2b4caa8f13020f3167d0.webp 960w, /optimized/9588fc6695cfd58f67d8.webp 1761w",
+    "avifSrcSet": "/optimized/55570874396aace35868.avif 480w, /optimized/ee26d388165420ce1075.avif 960w, /optimized/151b30aaec5eeae8e04c.avif 1761w",
+    "placeholder": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACwBQCdASoVACAAPv1wr1IrJiQiqAqpYB+JaACdMs7T9BYrbIyDF1ALY2R7rGgG2XVOIRVkJgAA/laq9ARYvJZLhXCCt5vwJwtPVORGa8jj9W9ac96xDV3FUuxQA4oSbSUZwS7abSFP/yYFpoW0BOFPPEon2Ke7YLNo3dDhPkNzBNx+m9JLhqqMNCAKMuQXfo6wBCLhRbTnZqNJF4zXHGwpckl/kv1dWgUT7PE3cAA=",
+    "width": 1761,
+    "height": 2642
+  },
+  "/hobbies/photography/photo-wall/17-kyoto-backstreet.webp": {
+    "url": "/optimized/5b88971c57552d111041.webp",
+    "srcSet": "/optimized/f3386e32f625a1fa8200.webp 480w, /optimized/ddb40af3a65566b6e293.webp 960w, /optimized/5b88971c57552d111041.webp 1080w",
+    "avifSrcSet": "/optimized/4100f04b8510090152fb.avif 480w, /optimized/d16bcc0a3d586db52de5.avif 960w, /optimized/59afc81b480377af5c18.avif 1080w",
+    "placeholder": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAADQBQCdASoVACAAPv1qrlCrJaQisBgIAWAfiWMAwN8sE5+GJPnixey6EVT78mXRj6Lj/YsGEpGAAPyx0jolAy6L1IXwxp5jNRMYtJnvr+iNBusTEJI6ToNNbpKJwsqBANviXuGmPUlzM4cISM0T9LwqhzJ5N/W1WLHCH4CDtMLHn1mDJw3tlf17xfDmEcj6Pbi+fzfGWdDNc5JS7PncL50I6bPTCYaHg0CvRx+fTg2Ae6eYp9qIXvQjAT6THEkcb3ZSBYfGGzx+veDgNrV5pfM32DGyEO9fQAA=",
+    "width": 1080,
+    "height": 1620
+  },
+  "/hobbies/photography/photo-wall/18-tea-and-light.webp": {
+    "url": "/optimized/bc794061da3b50cc457e.webp",
+    "srcSet": "/optimized/9a9ef2a488ba29a9dad0.webp 480w, /optimized/9c7e190d3f7f8ddc3a3f.webp 960w, /optimized/bc794061da3b50cc457e.webp 1920w",
+    "avifSrcSet": "/optimized/a756423324c9f8463d79.avif 480w, /optimized/4069b8b61e0e263154bc.avif 960w, /optimized/31c14a9458cb94f890b5.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoVACAAPv1krE8rJSQiMBgMAWAfiUAZGor97VjzBV6iOAMeIF6wjHqbiQAA/vkUhSKxyVs6Oku4jRBBvZPXlwAO4A9MGbejg4PVdeWWekdCuE0HiHdxlxOys2H1tg6DcWzL5xl9hRPqb+/t0uuq633dlUq3waXTcZSyLTMCA+582wRxd0Lt1VU8dBgAAA==",
+    "width": 1920,
+    "height": 2880
+  },
+  "/hobbies/yo-yo/01-desk-yoyo.webp": {
+    "url": "/optimized/5052fa019fc8498cee25.webp",
+    "srcSet": "/optimized/b04b2f52daddb06f89ae.webp 480w, /optimized/d56ca9c16cdb9b6c839e.webp 960w, /optimized/5052fa019fc8498cee25.webp 1920w",
+    "avifSrcSet": "/optimized/fe192b4bd5e6e8d8dd17.avif 480w, /optimized/261d8d753afcff78ee66.avif 960w, /optimized/e5474a336570e51cde22.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAAAQBgCdASoYACAAPv1wq1ErJiOiqA1RYB+JYgC+SzJrd/hhh0PwIdLN5Ac00WS8ZaFj/mKGo4hyJQAA/u6eiTmlk1d0Ho4pxUMHB1taCwZfNNsw355lOAUgDkCv6Uurg414oiUViu0PF7oT49yDiP1NvIWfRiY7H3chsqBByVZTsIrW4oC2kGXrUQWUvlNTEl/JaqK9dNC5F5V+SxSll63LEmeRmlFbUSE0hNI/XLP4H7N8nCrd0YTtMnt6NNRSSdQoJkxk41+9c4RWbv+dLPH/NZaKSU+6dINhfPZ8ABuUUPgGAAA=",
+    "width": 1920,
+    "height": 2560
+  },
+  "/hobbies/yo-yo/02-suspended-yoyo.webp": {
+    "url": "/optimized/537ed65e2e68dfabe039.webp",
+    "srcSet": "/optimized/bf2614c9cacf6151bf3b.webp 480w, /optimized/713950b364828f79ccc6.webp 960w, /optimized/537ed65e2e68dfabe039.webp 1179w",
+    "avifSrcSet": "/optimized/3f91da9a2a391ab5ad7c.avif 480w, /optimized/ed439521654e770a4286.avif 960w, /optimized/1303440d0595ad5432f9.avif 1179w",
+    "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABQBQCdASoaACAAPv1kr08rJSSiMBgMAWAfiWcAzFgR+Agnk30veizTnqxwvjoh8KHXFIgA/ukGQLmbLYcjNPbt/gn9gkrstIlM4cQ5xO9zHgN4GMlXLiOoeptxHUxg2Tkm+GjORMpLZajzj8Vc840wy2S1TrcY4F+5KsqnMW2DGDb1dDkG8HYGvDEzYs2n1A6lgRAi1ai+iDaWCOahccYM4xnhGAAA",
+    "width": 1179,
+    "height": 1458
+  },
+  "/hobbies/yo-yo/03-yoyo-meetup.webp": {
+    "url": "/optimized/3a10c27029374dfe12d2.webp",
+    "srcSet": "/optimized/67d2e65d424e394e39d0.webp 480w, /optimized/916f33d6d5ca3cecedf8.webp 960w, /optimized/3a10c27029374dfe12d2.webp 1920w",
+    "avifSrcSet": "/optimized/2c4f2aa00e3d71909780.avif 480w, /optimized/538e52e8920170c48877.avif 960w, /optimized/82f514ceb3cfcb645627.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAACQBQCdASogABgAPv1yrlArJyQisBgIAWAfiUAW9zu0j0Pu3p2atXZpr9QEjM8PQs7KEzKWAAD+uSf9FEM8MFV20rtmCPxQRxl3YfZz0xIY70/pKHqXAeNr5KVmlW5rI3NKls15OTWbYEKsAgpwv9j2Y61+hS5J1g9z8ExTNtF9lDtjZhsluf22f97UMhfOKT97Wag57z4Ekg+bHOEyYD2fdSBUabqDFBNO7QsaIvCZWVDPOmsjhaIcavwzP/Hk5BBZVkVCPDMKDjQ7I8YSuSINyDFQAdkAAAA=",
+    "width": 1920,
+    "height": 1440
+  },
+  "/hobbies/yo-yo/video-01-poster.webp": {
+    "url": "/optimized/cb7883a7fdb1db75541f.webp",
+    "srcSet": "/optimized/3913cc2642e60643ef9f.webp 480w, /optimized/cb7883a7fdb1db75541f.webp 720w",
+    "avifSrcSet": "/optimized/3c2bbf83838634b58364.avif 480w, /optimized/90400fed8a76a981edc6.avif 720w",
+    "placeholder": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAwBQCdASogABYAPv1sqU6rJiOiMBgMAWAfiWMAw3W0QmHW+6ZMcgrU0i/G8Z1d97lEAAD+jTe2PmMF2/7bEPgswz+GeH6w9247IHJSB9Ar8fvtFDjb5PBWA+LDmoQqHwGHmeU09FjqrgnA+nw8C0nGhxgKHWePe1YXo8eBQ+2SugdMVvWtzoMwxpnBsYl4sxmw2BF09pwmEsFrIOfuwzBQqLpWMvB5dTvtk4JQIaVM7rg7jXRDTHAzTqtRo1nPxwqHQf4fgAAAAA==",
+    "width": 720,
+    "height": 486
+  },
+  "/hobbies/yo-yo/video-01.mp4": {
+    "url": "/optimized/c170b0ff664f3e5189f2.mp4"
+  },
+  "/hobbies/yo-yo/video-02-poster.webp": {
+    "url": "/optimized/01c0bdfce195069a83c3.webp",
+    "srcSet": "/optimized/eee36920d8e683bba249.webp 480w, /optimized/01c0bdfce195069a83c3.webp 720w",
+    "avifSrcSet": "/optimized/9db064477a96181a455e.avif 480w, /optimized/2cb783195ff6ed92386d.avif 720w",
+    "placeholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASogABIAPv1orlErJaQisBgIAWAfiWcAygAM+KM/eEPfaVcpAAD+8rTM2RO6+6MS8sjGCkU4qNhFYBy1im+fs8SlW3nP2Swu9MmIJLzJHDjtMzZ97+TxsPbwcUlW7Tc47R+SZf6aCeo0/TVAAAA=",
+    "width": 720,
+    "height": 408
+  },
+  "/hobbies/yo-yo/video-02.mp4": {
+    "url": "/optimized/e5fec46e56741fe3c165.mp4"
+  },
+  "/socials/icons/social-icon-01.webp": {
+    "url": "/optimized/4f3a6e3339e973a1bce6.webp",
+    "srcSet": "/optimized/4f3a6e3339e973a1bce6.webp 73w",
+    "avifSrcSet": "/optimized/835c52f7563e649e0a44.avif 73w",
+    "placeholder": "data:image/webp;base64,UklGRhQDAABXRUJQVlA4WAoAAAAQAAAAGgAAHwAAQUxQSCACAAABkChJsmlbc23r2bZt49q2bdu2bdu2bdu28Xj0CRExAYCcgPTHY0JcwOQ7p574hODqYoPzaJ21H2l11L51V9ens10NjW8r46p0gJDcuimRApXPzaGUAGAVCxbvtV4L/XbARvZ8wBUX4Bi3WK14rX2oEYHIER8SiuwCPADsz+1PkiKZxhX84kF/kRaRyMgnAG4vXNX+D/UeCtUqjp+ObXMhwPYLxXvi/KldmCQ7jCvHJi8gvhYKUhFczZcCxhYFj+p7HN3GVsMvezlNj4UMIGA8eIwlaj+u7F4D8kcafn5e6ZNPmLoRfP/9ArK9tEd4Wj3BYPXHQorFD3xmRIyrD55bVDpztfO0+5AEh5slxtcDC6ITBWqm5V9LVGL9JLuM3jUEBhuLAmMPAuymHFAOCZriz4uwy2BUKQ3wKQCnTgSguUdiOnRp10676kVW0WBY/HFyyLZFdGzZnlCy2tpuQrk3NjpNGAAg3RARSP9+hS0qFylsGc6z9B3gpIVqjgkSCFySAWbTr1EK5aIAZ5uaBkskkBHKz1T9AIDz2hQnneYmuHszHiADeJu73mXFRgEgN5JyleVgUQMVgHPypVvDWd6KxcOD+9nqmqgBwMl7ul4tdW2rusfupRGgg/CYYZPijaQMeYwAEFp2P8ZrvokZABNpM18ffAzR1mvjF/jhYgbu5vu8SuHFEBjEiqf2PscQVu1K56/XGIL3s6vigPGzlwEAVlA4IM4AAACwBQCdASobACAAPv10slOrJqSiqAgBYB+JZwAD43PXf1uBbRWogVjYixZyvUNw9dvd1vS6AAAA/FKuHK9Q33Kqx6a9CD+wpSKTW5qEQ83341TyrFjnnKAhH2SLvKiARSiYOYoAxuV/SE2kZxDbLuU3DLzhqpC19xNnEWVS4aSnzaftEvK2+PUsZ8MDHuDB033sz25TAQn/fqyo3/0Ne1gaMU/hdO2WzrdqnToacpOYR9weDLXPgtm1Po0Qj+SD8d9uw+kfBJEEGUUXgAAAAA==",
+    "width": 73,
+    "height": 87
+  },
+  "/socials/icons/social-icon-02.webp": {
+    "url": "/optimized/2879ac82860040c50b07.webp",
+    "srcSet": "/optimized/2879ac82860040c50b07.webp 85w",
+    "avifSrcSet": "/optimized/df68df75c2debd9aeffd.avif 85w",
+    "placeholder": "data:image/webp;base64,UklGRgADAABXRUJQVlA4WAoAAAAQAAAAHwAAFAAAQUxQSA8CAAABkHXb1rG3wnds27Zt27aT2nZj2zbefGZt27bt9qpXsSJiAjBbMzTMUUgmNnHuBD0xQfuwUE3Mn/NncvLpg2sd+fl7d2zdm19xkPv4y8Tkz5x53M7WOwU9/dUEwGl5nhLAt//fl4jk/LMec/CzDe17Qm/fqgfQdfphAoDGm9fTz5erDAjOMqGadl5osnZ5IQCZj484KoDAC2f7OFajNdt41rqes5zKMwfTnxmBb/36ZAFA+0b2eKGI9+OvKwHwjQafPrPu3PmI6wWqqjKycqpqmhe/rhpdZRZ4vYErBVj0Q7bncq30zjMEfYxEIpHGL41xqoV8jo/K8I7aAjtTAXdmiMvb0ySWEgA4naGzf3lZHt0OpOwET1UAAF6Zd/313aydAMSJqsrWk/+1+AAEVPEI0yUAoOzIkdJ4Rh0AaS5DuppxkMIDQIImJMIUAeDZa3iaTowkmPXUCHW300gkQ2o0AOGjygF1vIDgaWeh9EvUdZBYuxy6ZRff5ws4nhIAeNpj48sARBZb0zt6ieUmKrKyat57npN7KAZEEoDS2NhygKfZZcQGkMvuJZFIJCJIHohlOzIAlMcmVAAG/fZsLJpjN+AAlMXZHBbAxpT8kMUFV2XXAzVhgixRjFmMSC1O4qjtKQFhujjPjgzT6o07sYTb1/R4pO0E5JovDNI1lkL//KlzzXIAoBZrjSV1iFYDAABWUDggygAAADAFAJ0BKiAAFQA+/WisTqslpCIwCAFgH4lpAA5824LIEzAFUxbqtM0oBh2wuAWimqaoAPe2tbraPycgNrF5ZKQyBXB6+0aKtgcxYUMTCB3gchsq/GDUm8+D27j+9geNwFJ2ufKTBdpIy1IM310agG/1hmz7jo2yF+UrzxKfeTlyR6U0TkLxuJFIbh1ZhsTrSBneV2vKTDMNxrJAsx1Cz3329matoBM4N7hbkT6MBjPpl9f8hrmwE4EMqAOWxDj0OnBt1Xtb+YHgAAA=",
+    "width": 85,
+    "height": 57
+  },
+  "/socials/icons/social-icon-03.webp": {
+    "url": "/optimized/6dd8994676d1e18786ac.webp",
+    "srcSet": "/optimized/6dd8994676d1e18786ac.webp 82w",
+    "avifSrcSet": "/optimized/99a05b1aba7fe403de0d.avif 82w",
+    "placeholder": "data:image/webp;base64,UklGRpwCAABXRUJQVlA4WAoAAAAQAAAAHwAAEQAAQUxQSNgBAAABkLRt25m5K7rHtu2pbSPq9+arbbtdGWNPkuGb1LZt23Z3trvzu0iORMQEAEglhHA8IaQH17lz524OIvLEMhnmmec0VXl4h9KaVfcZYy+X0hPXqaaqmnFyAIABDw4sX6af7gj47dXGv31haBi4AC27dGmOmGdD4b+JG9q06YB77YAJy9Dr+cu8E4lDsr3eHD7y3Cfk6H4/h4FGbq7QuwLHc+ErCG5r6w/Oxiyqz0CTparDWZH04MwRLO0KGGeKC7MWKYfDBi3JK8jPLyw7SxSnrHDnD+61qPOTMbZKbo7hJRtXnd6y/tSZLoosqwOvrCjAsq5wfP10++arv1OA4UXbBpRVD1ySJyqyXOuG+M5Y1sX9xJ16CAjZ/SsTgw6sGbP5wMRVhRYwL2vbis0KWbGtRRs2B4MOlVdPXpU9NN9eR9aNZzV6zE+KQYdUbeTqrD722tf/SzFsbkifr/0tRq3O6mtyVnrOag4s64rV/xdER0s/nkTZEcp7SRukk9tiTV6bGGPsXnfYkY1WPmdH7anxNMGtd1bW7EDY6L2g8gDQ8EC/cMBoC7u995eUDl4+d5R2rz6A+vq+JfTRHmr36Is7d04+uXSzui4sPboTTiJ2xe48J3JCJAAAVlA4IJ4AAADwBACdASogABIAPv1qrE6rJiQiMAgBYB+JaQAIEC6SmO35zp4YOpTU17QpbY23hAAA4UR9vmHVSfLlvO8esc0br+t2jhDItz4PxB1sdhlBa4jdRTNiSwmF4trek2nQiB6Y/Yn0K1Eo5xg5RJa9EJ6ncwISmdTlCne7P3+MjpWyMb0R6gsjRsY0p89QN+7cQs7Mo30LVXlANlZa2oQAAA==",
+    "width": 82,
+    "height": 46
+  },
+  "/socials/icons/social-icon-04.webp": {
+    "url": "/optimized/7f194d1c5b9bac7fe3ed.webp",
+    "srcSet": "/optimized/7f194d1c5b9bac7fe3ed.webp 72w",
+    "avifSrcSet": "/optimized/40665c0aeb03919df9a5.avif 72w",
+    "placeholder": "data:image/webp;base64,UklGRhYDAABXRUJQVlA4WAoAAAAQAAAAGQAAHwAAQUxQSBMCAAABkC1Jtmlb49i2z5vNa9vmsW3btm3btm3bNq59N9YnRMQEAHoilnsURIAg7ouo2fjsrDG/C1gJxi/XB8kKvfHrGQ8hxkzu0+hHEvifQKW1nheTF+MexABQo/xY55mqxHEpMbpb87YAIHrLOSuozi6R5tyJExq6xmwcADCqkex92pqk2Uv16IwflcasFICJFUFyvlLr63ZH9zfEC1Yo8OPDce47vho+zzNgFZyQVOm1QRbYT/ifQM17kBuUyy1hdWz9uPOk2sxC2OSI/L/n3/kJVaPm35fHQVmNdqVN2bQazzLFf09+CxG12Yb0v956yfxDsb05/Cm1AKrnB7y3XAYMretU19+8azGoDFmhQcNRpxaa86pOrd3Yt1skvyza3hqPHxX+WDq4xGQPvevxyvKRaSqwnyRX3ST7D2S/smvnquw5t+SoVJVVy3JTgF8ODgqiqQp40foowd9xrDDzDgAtg2cioJY41iTgSI7SydGukAcQyy7PQQeuv8NAlEf2eV06ANPqyEKpMjoyi61yKQC4L4NvNHT8obfkETqAp52HXaZX8EBocPAi38FuKCaAI2TbfzKUr5AxPbc/ruyHEQDgcN116Gka2/EXpq2mwwIlqUKHO19UsS0SAHhy84+g+RIiAIo2+gnRpMgQFoYQZqURIgIs5dG3U5SQAdmKjwXjl5GB/M9Dv68jJLJ4rIWDELDwAgAAVlA4INwAAAAwBQCdASoaACAAPv12slOrJySiqAgBYB+JZwALACJR3e4LaWx8g+t6pP/PJLVN2YYEAAD8Wm1m3wGwn1O9/tPappjq8TS8q/XsLalLki2pFnqLWha+VhyRF+cV3ImV/uZHrty3Ty7m3W0abEujeojpw/eiLZTmv3PcEqrYll6YDkXe/nebHoathxKKq4vnJ2G6fLrsnnySTyi5fQMnDYs+ifBUqL81yP71yMnxEBrNzQT93yFEAZKEEQq02yX8J8i240hZ/uJdxXt5pbOr7tyGPsestyUhmxh+IQAA",
+    "width": 72,
+    "height": 87
+  },
+  "/socials/social-01-poster.webp": {
+    "url": "/optimized/e78602e8c83c2ac8ee09.webp",
+    "srcSet": "/optimized/e78602e8c83c2ac8ee09.webp 480w",
+    "avifSrcSet": "/optimized/59085996c29c9b834944.avif 480w",
+    "placeholder": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoPACAAPv1orE6rJiQiMAgBYB+JZwABHuqwT4pWizApem/AAP7+R7a7Mv/3FdVM3MhCjMyI4tjljUp4Uqmhi0fP8+kAQbbuek0ej7rB2mn5bGnpaN2QrOb2GQhjs6hZaA805J3vV7qWEAAA",
+    "width": 480,
+    "height": 1028
+  },
+  "/socials/social-01.mp4": {
+    "url": "/optimized/537810c3328d1b6784f1.mp4"
+  },
+  "/socials/social-02-poster.webp": {
+    "url": "/optimized/dc8b98db5f5a67a5c9e8.webp",
+    "srcSet": "/optimized/dc8b98db5f5a67a5c9e8.webp 480w",
+    "avifSrcSet": "/optimized/fa520e1980a59c19a82f.avif 480w",
+    "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoPACAAPv1orE6rJiQiMAgBYB+JZwC06GMketOXcy6/0hkcAAD+/K0t64tUTbM7rUxX9fpt/M05CxuPVCabXXl5aQYps5fuCQE94J9G9QoOsdJH0hy1XmVJqF+nmN4IEOGEbfZ2iSDU+LFwdS4PgWHC5TGIB6k78cV/t8WEC21N1YzM+GfXFwBAq2xAAA==",
+    "width": 480,
+    "height": 1038
+  },
+  "/socials/social-02.mp4": {
+    "url": "/optimized/702ad73874341573d630.mp4"
+  },
+  "/socials/social-03-poster.webp": {
+    "url": "/optimized/cec21416ee8d8dcad61b.webp",
+    "srcSet": "/optimized/cec21416ee8d8dcad61b.webp 480w",
+    "avifSrcSet": "/optimized/27f165e1f0c04ba160cb.avif 480w",
+    "placeholder": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADQAwCdASoPACAAPv1orE6rJiQiMAgBYB+JaQDKAGkYb464SK5L4EAA/kWfW1USQE4DnZdz9XSvDhdn26xeugfZa4q2i2TLkPp4tj21FkUnc5ru8tZ0/8tPR0xzF+D4es/WUGfr9dclPzujoIOX9CkIj2NSePhirOVjSxEW/sZmVTTrT3Jygr8lwCQNEvoVs4/VXBFPFoJLAAAA",
+    "width": 480,
+    "height": 1042
+  },
+  "/socials/social-03.mp4": {
+    "url": "/optimized/d28817ad75f14c9a71c7.mp4"
+  },
+  "/socials/social-04-poster.webp": {
+    "url": "/optimized/d684e511487505b186ff.webp",
+    "srcSet": "/optimized/d684e511487505b186ff.webp 480w",
+    "avifSrcSet": "/optimized/71b16e9e33bdd22e396e.avif 480w",
+    "placeholder": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBQCdASoSACAAPv1ysVGrJqSiqAqpYB+JZQDKADX24HwaV2YX6JbHJXIcQhFiEOXAAP71j5qUrgyMdpBm5Mj+HAhatGypqxPTQbHMmFAvcZvNDEU0uiwdHfUHp/ijqF2UpTLWmMtGbxslTWB+5kG5da+AAA==",
+    "width": 480,
+    "height": 854
+  },
+  "/socials/social-04.mp4": {
+    "url": "/optimized/dcb4aa3b90f08f2600c4.mp4"
+  },
+  "/socials/social-05-poster.webp": {
+    "url": "/optimized/bf43ca1a93a0fb857363.webp",
+    "srcSet": "/optimized/bf43ca1a93a0fb857363.webp 480w",
+    "avifSrcSet": "/optimized/a57ce56dc80ceeb04447.avif 480w",
+    "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADQBACdASoSACAAPv1ysFOrJqQiqAgBYB+JYwDGBBDN6eYX3ZyCmKbjPphGxrxWAAD+6+OQK7VwrrjLMXMzs49T+IrIfvfVw39DrmNbPpCqEUWOdZbOXJ071DSv3sQdzoV037Ets0c3MDQfjILIvY0lt51TRRnoQk0ufT1Y9An5GZctBVe6/VoxXRQ56ezDAAA=",
+    "width": 480,
+    "height": 854
+  },
+  "/socials/social-05.mp4": {
+    "url": "/optimized/51f13c7598345d6dd450.mp4"
+  },
+  "/practice/handwriting-recognition.webp": {
+    "url": "/optimized/764ff13e0c6738016460.webp",
+    "srcSet": "/optimized/a09b1b71646b781001fd.webp 480w, /optimized/a349ef7cd0acd2b9f6ae.webp 960w, /optimized/764ff13e0c6738016460.webp 1920w",
+    "avifSrcSet": "/optimized/51d1e27e9bbdef4d0419.avif 480w, /optimized/d1ffa30d918ed2988014.avif 960w, /optimized/745ecb73e0283c13d569.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACQBQCdASogABgAPv1orE8rJiQiMAgBYB+JagC1G4T7MSbytXiefRnTs/8xcdfZoT8SWCe1gAD8vIv57HBAUaTdLwGTD+b/b0oywfeFb22sLUoPdCvB//FodGHSu5OxLvxQNZg7b5f2++p2VfJkePgXtwHqCWqGAaqt+yTBZn568HW3Q2MovVXuNCEktsm36+6G/mELBXd8NVMusHMlW3puw0Rgw4wStD2+g5cxk1eYIT1MiTszQYN3iDGMuvIwDwE3XxUsJXu1e88ncbB32OUjgJAAAA==",
+    "width": 1920,
+    "height": 1440
+  },
+  "/practice/patent-notice.webp": {
+    "url": "/optimized/382f7ddac11f97834a70.webp",
+    "srcSet": "/optimized/b5a0883bbf0e8517d194.webp 480w, /optimized/382f7ddac11f97834a70.webp 866w",
+    "avifSrcSet": "/optimized/6159cf4403d6c027741b.avif 480w, /optimized/2ad29719f2e7ab417b3a.avif 866w",
+    "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoXACAAPv1srk+rJiQiKA1RYB+JZwAMKSBsHUXAXK9Jk0wkWYgA/u3Q3MogRUA5LA0Bkpd+qRwJeVGQ2++OZHniVxHUrfHPoIzdts0Z7c0sB4j8KqeL4jSQUar8o9KwFjxj8AAA",
+    "width": 866,
+    "height": 1226
+  },
+  "/practice/research-institute.webp": {
+    "url": "/optimized/1821f7b5644c6573550e.webp",
+    "srcSet": "/optimized/e43ec7afef37ebddf87f.webp 480w, /optimized/1099c24d30dd5f9eb164.webp 960w, /optimized/1821f7b5644c6573550e.webp 1336w",
+    "avifSrcSet": "/optimized/10a5482666e63a7d56f8.avif 480w, /optimized/28e5092c47c36ed1069e.avif 960w, /optimized/30bdb9ba36b4bbb59422.avif 1336w",
+    "placeholder": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAACwBQCdASogABIAPv1srlCrJaQisBgIAWAfiWwAtuj/AXDDeue9M+D6MIfQ6dtJc0kBHSVvwwgA/XjXROJkESyX3k/KUSnK+Bex5aNEDxJjZyON8rX5babyK4gbQw06AiLVGMn0eLaz1dafEd5rTk/hwvbyGTglbNA//vVoq8pOMZd5HPx73e/qKfpvwbUA3PYusTKGDm2mIrUNyl9Ffk9Pexr2oN9VmFLH0vA3IP3SXtbD0H1EiLNeUSXvxCtPTSU982fXTCf3YjyHuQSq0YAA",
+    "width": 1336,
+    "height": 760
+  },
+  "/practice/robotics-project.webp": {
+    "url": "/optimized/5c0a5119e145adf71282.webp",
+    "srcSet": "/optimized/b903f549106da1878a1b.webp 480w, /optimized/5c0a5119e145adf71282.webp 513w",
+    "avifSrcSet": "/optimized/4ad4c14c84e412b057ee.avif 480w, /optimized/e5e72087a4b0cf3825ce.avif 513w",
+    "placeholder": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAACQBgCdASoUACAAPv1mq06rJSOiMAgBYB+JZADIBJQDgrgHW6Q+yaGCsxDYOWXLvPrr110JlDtb0jbOTSVQAPllTmiV46QsTAnBCX37fPWxbC6Vlky5vWD7qo9sZ+pGbWLk+KDqO1JqAHKjmAMAGt5Q6Vfh+I7V9FYCHsgVem6dOs/NA0/xNzkFLx24k1bKHf7t+CePw8XcAnq86CyFMbEiWkOKPzqMg2wSQSKwnyPBCcrgS7kqRw1XUoj2C/t/prmn/bFgKTqtp6NSBaLv32DSViOFzuUFdDP58wnFwFjdtQdvGU8HUbkKq4yhfITKBSCDg0Z1UIQ5xYkROfWgcKpe4j7DTDdH++x6j8MnLfkVMkvjjeaQJogAAAA=",
+    "width": 513,
+    "height": 810
+  },
+  "/about-profile-2026.webp": {
+    "url": "/optimized/158f0ea8334ca0a0ac78.webp",
+    "srcSet": "/optimized/14b86d861255040a133b.webp 480w, /optimized/840c234be3bc50631822.webp 960w, /optimized/158f0ea8334ca0a0ac78.webp 1122w",
+    "avifSrcSet": "/optimized/f0cfc5f114d8f62177a3.avif 480w, /optimized/1ec6075911c927462a54.avif 960w, /optimized/ce25a774400bd1091239.avif 1122w",
+    "placeholder": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBQCdASoaACAAPv1uqU8rJqOiMBgMAWAfiWgAwoA0b7nTwTK0v4BGp92rOBZy8RFTDxubEAD+9CO6uj+yYUy1dA/vshwodMSnvIdNGOFQ7Ef2UXbQLW8lU857ul3C+hDfM7wBf+XR14CZaHGsTBohf3mmsWucO/+YLF1CI3dizxSJPRJHkLk3j47jZU+3o1c+TklKBMUOawgriXmPc5EVuXrEAl09WgzwmG8PXqvAAA==",
+    "width": 1122,
+    "height": 1402
+  },
+  "/about-background.webp": {
+    "url": "/optimized/0fe6b4850a6bc3244653.webp",
+    "srcSet": "/optimized/2dd55f4562efa966867d.webp 480w, /optimized/460a7ac56f8552b573e0.webp 960w, /optimized/0fe6b4850a6bc3244653.webp 1920w",
+    "avifSrcSet": "/optimized/571a88056bf9e0698a6b.avif 480w, /optimized/67e2df1c9da9c96a9169.avif 960w, /optimized/314032a8f8de56cfe73f.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAABwBQCdASogABUAPv1qqk8rJiOiMBgMAWAfiWwAnTlA4CAdmr8exp7JAV3J3LYCLMf33DUgAP7o8OGEkrTI5HVlQqXZyF1RoksbgIyoZjfqyS58LuUIJcmf5UJO/JT/6Vsqx24sEOH3tfReQcD4hqjRvdXzY5wgnabjGLUq+GxC1hWbWpaE106EQqmdyW9HD9oODOK9vENyJ2OqyCgMGxCIkWMWbrbW6OPuvUfJU7Q+MC3/7DBpOksI+YeLlbNDH25GUwBxqgcHWY3k1kRBnr7eOqc9OHwjY9kRgPTKBmAAAA==",
+    "width": 1920,
+    "height": 1280
+  },
+  "/contact-background.webp": {
+    "url": "/optimized/8d7cc064f4392917698a.webp",
+    "srcSet": "/optimized/2c6f41804b886b7a45b8.webp 480w, /optimized/5abedd16629ed98b9444.webp 960w, /optimized/8d7cc064f4392917698a.webp 1920w",
+    "avifSrcSet": "/optimized/f5c7f18ee1147c460d01.avif 480w, /optimized/404acfb1f04bb1e03a8a.avif 960w, /optimized/9b30153c704db4dd754c.avif 1920w",
+    "placeholder": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASogABEAPv1qrE8rJiQiMAgBYB+JYgABHxts3l2QN7jK3r2HgAD+0oH0WOQqIozgbhWxHePppGf76pT9sVbLZtaQTp4k34B34A5n7OvqGUv7wv3EdopBgSWlgGuqsHRYnDxtfi42vZauT+W+J0CXR7qi9rQ8AAAA",
+    "width": 1920,
+    "height": 998
+  },
+  "/media/embedded-intro.mp4": {
+    "url": "/optimized/3df8acec12dd6c3d9a9e.mp4"
+  }
+}
