@@ -1,5 +1,7 @@
 import { profilePages } from './profile-pages.mjs'
 
+import { renderHome } from './home.mjs'
+
 const origin = 'https://chironyang.uk'
 const alternateLinks = `<link rel="alternate" hreflang="zh-CN" href="${origin}/zh/">
     <link rel="alternate" hreflang="en" href="${origin}/en/">
@@ -16,7 +18,7 @@ function localizedHome(html, lang) {
       .replace('杨博开 · Yang Bokai', 'Bokai Yang').replace('大连理工大学电子信息工程本科生', 'Electronic Information Engineering student at Dalian University of Technology')
       .replace('href="/resume/"', 'href="/en/resume/"').replace('简历与项目', 'Résumé and projects')
   }
-  return result
+  return result.replace('<div id="app"></div>', () => `<div id="app">${renderHome(lang === 'en')}</div>`)
 }
 
 export default function portfolioPages() {

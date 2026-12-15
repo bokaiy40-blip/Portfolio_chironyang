@@ -1,4 +1,4 @@
-import { skillCards, menuItems, socialVideoItems, socialIconItems, socialFollowItems, photoWallItems, yoyoHobbyMarkup, socialFollowLabel, logoWallMarkup, portfolioMarkup } from './sections/content'
+import { skillCards, menuItems, socialVideoItems, socialIconItems, socialFollowItems, photoWallItems, yoyoHobbyMarkup, socialFollowLabel, logoWallMarkup } from './sections/content'
 import { t, english } from './locale'
 import './style.css'
 import { gsap } from 'gsap'
@@ -38,8 +38,6 @@ const runWhenIdle = (callback: () => void, timeout = 1200) => {
 if (import.meta.env.VITE_VERCEL_ANALYTICS === 'true') runWhenIdle(() => {
   void import('@vercel/analytics').then(({ inject }) => inject()).catch(() => undefined)
 })
-
-app.innerHTML = portfolioMarkup
 
 const staggeredMenuMount = app.querySelector<HTMLElement>('#staggered-menu-mount')
 if (staggeredMenuMount) {
