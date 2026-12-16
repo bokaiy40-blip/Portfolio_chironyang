@@ -1,4 +1,4 @@
-import { t, english } from '../locale'
+import { t } from '../locale'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import { gsap } from 'gsap'
 import './StaggeredMenu.css'
@@ -361,12 +361,6 @@ const StaggeredMenu = ({
               </li>
             ))}
           </ul>
-          <div className="sm-preferences">
-            <a href={english ? '/en/resume/' : '/resume/'}>{t('简历与项目', 'Résumé and projects')}</a>
-            <a href={location.pathname + (new URLSearchParams(location.search).get('mode') === 'lite' ? '' : '?mode=lite') + location.hash}>
-              {new URLSearchParams(location.search).get('mode') === 'lite' ? t('自动画质', 'Automatic quality') : t('轻量模式', 'Lite mode')}
-            </a>
-          </div>
           {displaySocials && socialItems.length > 0 && (
             <div className="sm-socials" aria-label={t('社交链接', 'Social links')}>
               <h3 className="sm-socials-title">SOCIALS</h3>

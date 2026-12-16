@@ -431,7 +431,4 @@
   }
 }
 
-.sm-preferences { display:flex; flex-wrap:wrap; gap:8px 20px; padding:10px 0; }
-.sm-preferences a { text-decoration:underline; text-underline-offset:4px; font-size:14px; }
-
 [data-open] { --editorial-font:'Source Han Serif VF' }
