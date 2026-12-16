@@ -29,6 +29,15 @@ gsap.ticker.lagSmoothing(0)
 const app = document.querySelector<HTMLDivElement>('#app')
 if (!app) throw new Error('App root is missing')
 
+const contactEmail = app.querySelector<HTMLAnchorElement>('[data-contact-email]')
+if (contactEmail) {
+  const address = `${contactEmail.dataset.emailUser}@${contactEmail.dataset.emailHost}`
+  contactEmail.href = `mailto:${address}`
+  contactEmail.textContent = address
+  contactEmail.removeAttribute('data-email-user')
+  contactEmail.removeAttribute('data-email-host')
+}
+
 const runWhenIdle = (callback: () => void, timeout = 1200) => {
   const requestIdle = (window as unknown as { requestIdleCallback?: (task: () => void, options?: { timeout: number }) => number }).requestIdleCallback
   if (requestIdle) requestIdle(callback, { timeout })

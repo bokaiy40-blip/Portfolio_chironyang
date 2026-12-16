@@ -40,10 +40,31 @@
       }
     </script>
     <title>杨博开 · Embedded / Robotics / AI</title>
+    <style>
+      *,*::before,*::after{box-sizing:border-box}
+      html,body{min-width:320px;min-height:100%;margin:0;background:#fcfcfb;color:#050505;font-family:'Helvetica Neue','PingFang SC','Microsoft YaHei',Arial,sans-serif}
+      body{overflow-x:hidden}
+      .site-header{position:fixed;top:12px;right:0;left:0;z-index:20;display:flex;height:42px;padding:0 14px;align-items:center;justify-content:space-between;pointer-events:none}
+      .brand{display:flex;width:92px;height:48px;flex-direction:column;align-items:stretch;color:#0b0b0b;font-family:'Brier','Bodoni MT','Didot',Georgia,serif;font-size:28px;font-weight:700;letter-spacing:-.085em;line-height:1;text-transform:uppercase;pointer-events:auto}
+      .brand-line{display:flex;width:100%;align-items:flex-start;justify-content:flex-start;gap:0;letter-spacing:0;transform:none;transform-origin:left top}.brand-line>span{display:block;flex:0 0 auto}.brand-line>span:last-child{margin-left:0}.brand-line:first-child{font-family:Georgia,'Times New Roman',serif;font-size:.72em;font-weight:400}.brand-line:last-child{font-size:1.08em;font-weight:700;transform:scaleY(.9)}
+      .header-actions{display:flex;margin-right:104px;align-items:center;gap:7px;pointer-events:auto}
+      .language-switch{color:#111;font-size:12px}
+      .contact-link-button{position:relative;display:flex;width:104px;height:44px;padding:11px 15px;align-items:center;justify-content:center;overflow:hidden;border:1px solid transparent;border-radius:10px;background:#d2ff00;color:#050505;font-size:12px;font-weight:700}
+      .contact-link-button .contact-link-label{position:relative;z-index:2;display:block;width:50px;height:1em;flex:0 0 50px;overflow:hidden;color:#050505;font-weight:800;white-space:nowrap}.contact-link-button .span-mother,.contact-link-button .span-mother2{display:flex;overflow:hidden;line-height:1}.contact-link-button .span-mother{position:relative;z-index:2}.contact-link-button .span-mother2{position:absolute;top:0;left:0;z-index:2}.contact-link-button .span-mother2 span{transform:translateY(-1.2em)}.contact-link-button>svg{position:relative;z-index:2;width:20px;height:20px;flex:0 0 20px;margin-left:10px;color:#050505}
+      .hero-frame{position:relative;width:100%;min-height:100vh;min-height:100dvh;overflow:hidden;background:#fefefe;perspective:1200px}
+      .flip-card{position:absolute;inset:0;transform-style:preserve-3d}.face{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden}.front-face{display:grid;place-items:center}
+      .hero-content{position:absolute;top:50%;left:50%;z-index:2;display:flex;width:max-content;align-items:center;flex-direction:column;gap:11px;pointer-events:none;transform:translate(-50%,-50%);transform-style:preserve-3d}
+      .hero-title{position:relative;z-index:2;margin:0;color:#000;font-size:clamp(30px,9vw,58px);font-weight:700;line-height:1.05;letter-spacing:.02em;text-align:center;white-space:nowrap}
+      .title-base,.title-middle,.title-signature{display:inline-block;transform-origin:center}.english-signature{font-weight:400}
+      .hero-subtitle{margin:0;color:rgb(0 0 0 / 48%);font-size:9px;letter-spacing:.025em;line-height:1.4;text-align:center;white-space:nowrap}
+      .explore-prompt{position:absolute;bottom:36px;left:50%;z-index:2;margin:0;color:rgb(0 0 0 / 38%);font-size:8px;font-weight:500;letter-spacing:.22em;line-height:1.4;transform:translateX(-50%);white-space:nowrap}
+      .resume-download-button{position:absolute;bottom:clamp(70px,12vh,100px);left:50%;z-index:4;display:inline-flex;width:max-content;min-width:142px;height:42px;padding:0 14px;align-items:center;justify-content:center;gap:6px;overflow:hidden;border:0;border-radius:999px;background:rgb(0 0 0 / 82%);box-shadow:0 6px 18px rgb(0 0 0 / 16%);color:#f1f1f1;font-size:13px;font-weight:700;line-height:1;text-decoration:none;transform:translateX(-50%)}.resume-download-button>svg{position:relative;z-index:2;display:block;width:19px;height:19px;flex:0 0 19px}.resume-download-label{position:relative;z-index:2;display:block;width:52px;height:1em;overflow:hidden;line-height:1;white-space:nowrap}.resume-download-label .resume-span-mother,.resume-download-label .resume-span-mother2{display:flex;overflow:hidden;line-height:1}.resume-download-label .resume-span-mother{position:relative;z-index:2}.resume-download-label .resume-span-mother2{position:absolute;top:0;left:0;z-index:2}.resume-download-label .resume-span-mother2 span{transform:translateY(-1.2em)}
+      .inverted-layer{display:none}
+    </style>
   </head>
   <body>
     <div id="app"></div>
     <noscript><main><h1>杨博开 · Yang Bokai</h1><p>大连理工大学电子信息工程本科生 · Embedded systems / Robotics / AI</p><p><a href="/resume/">简历与项目</a></p></main></noscript>
-    <script type="module" src="/src/main.ts"></script>
+    <script type="module" src="/src/bootstrap.ts"></script>
   </body>
 </html>
