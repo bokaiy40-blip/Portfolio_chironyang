@@ -21,6 +21,7 @@ function localizedHome(html, lang) {
   return result
     .replace('<div id="app"></div>', () => `<div id="app">${renderHome(lang === 'en')}</div>`)
     .replace('placeholder="name@example.com"', 'data-email-placeholder placeholder=""')
+    .replace('href="mailto:"', '')
 }
 
 export default function portfolioPages() {
