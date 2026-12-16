@@ -12,7 +12,7 @@ export function renderHome(english) {
       <div id="staggered-menu-mount" class="staggered-menu-mount" aria-label="${t('主导航菜单', 'Main navigation')}"></div>
       <div class="header-actions"><a class="language-switch" href="${english ? '/zh/' : '/en/'}" lang="${english ? 'zh-CN' : 'en'}">${english ? '中文' : 'EN'}</a>
         <div class="tooltip-container contact-tooltip">
-        <button class="contact-link-button" id="contact-badge-toggle" aria-controls="contact-badge-popover" aria-expanded="false" type="button" aria-label="${t('联系我', 'Contact')}">
+        <button class="contact-link-button" type="button" aria-label="${t('联系我', 'Contact')}">
           <span class="contact-link-label"><span class="span-mother"><span>C</span><span>o</span><span>n</span><span>t</span><span>a</span><span>c</span><span>t</span></span><span class="span-mother2" aria-hidden="true"><span>C</span><span>o</span><span>n</span><span>t</span><span>a</span><span>c</span><span>t</span></span></span>
           <svg class="share-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M18 8a3 3 0 1 0-2.83-4H15a3 3 0 0 0 .17 1L8.9 8.56A3 3 0 0 0 7 8a3 3 0 1 0 1.9 5.44l6.27 3.56A3 3 0 0 0 15 18a3 3 0 1 0 1.17-2.39L9.9 12.05a3 3 0 0 0 0-1.1l6.27-3.56A3 3 0 0 0 18 8Z" /></svg>
         </button>
@@ -30,7 +30,6 @@ export function renderHome(english) {
           </div>
         </div>
       </div>
-      <div class="contact-badge-popover" id="contact-badge-popover" aria-hidden="true"><div id="contact-badge-canvas"></div></div>
     </header>
     <main>
       <section id="home" class="hero-frame" aria-label="${t('个人介绍，点击查看关于我', 'Personal introduction. Open About me.')}" role="button" tabindex="0" aria-pressed="false">
