@@ -37,6 +37,11 @@ if (contactEmail) {
   contactEmail.removeAttribute('data-email-user')
   contactEmail.removeAttribute('data-email-host')
 }
+const contactEmailInput = app.querySelector<HTMLInputElement>('[data-email-placeholder]')
+if (contactEmailInput) {
+  contactEmailInput.placeholder = 'name@example.com'
+  contactEmailInput.removeAttribute('data-email-placeholder')
+}
 
 const runWhenIdle = (callback: () => void, timeout = 1200) => {
   const requestIdle = (window as unknown as { requestIdleCallback?: (task: () => void, options?: { timeout: number }) => number }).requestIdleCallback

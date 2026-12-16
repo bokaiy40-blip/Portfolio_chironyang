@@ -18,7 +18,9 @@ function localizedHome(html, lang) {
       .replace('杨博开 · Yang Bokai', 'Bokai Yang').replace('大连理工大学电子信息工程本科生', 'Electronic Information Engineering student at Dalian University of Technology')
       .replace('href="/resume/"', 'href="/en/resume/"').replace('简历与项目', 'Résumé and projects')
   }
-  return result.replace('<div id="app"></div>', () => `<div id="app">${renderHome(lang === 'en')}</div>`)
+  return result
+    .replace('<div id="app"></div>', () => `<div id="app">${renderHome(lang === 'en')}</div>`)
+    .replace('placeholder="name@example.com"', 'data-email-placeholder placeholder=""')
 }
 
 export default function portfolioPages() {
