@@ -664,3 +664,51 @@
     font-size:12px;
   }
 }
+
+/* Let competition cards grow to fit every detail and keep the CTA inside the
+   card. At tablet widths, use the timeline grid so wrapped copy can expand. */
+#competitions .competition-card,
+#competitions .competition-card:nth-child(even) {
+  height:auto;
+  aspect-ratio:auto;
+}
+
+#competitions .competition-info,
+#competitions .competition-card:nth-child(even) .competition-info {
+  height:auto;
+}
+
+#competitions .competition-more-button {
+  flex:0 0 auto;
+}
+
+@media (max-width:1200px) and (min-width:701px) {
+  #competitions .competition-grid {
+    display:grid !important;
+    height:auto;
+    grid-template-columns:minmax(0,1fr) clamp(64px,7vw,100px) minmax(0,1fr) !important;
+    grid-template-rows:repeat(4,minmax(210px,auto));
+    row-gap:clamp(34px,4vw,58px) !important;
+  }
+
+  #competitions .competition-card:nth-child(1) { grid-column:3; grid-row:1; }
+  #competitions .competition-card:nth-child(2) { grid-column:1; grid-row:2; }
+  #competitions .competition-card:nth-child(3) { grid-column:3; grid-row:3; }
+  #competitions .competition-card:nth-child(4) { grid-column:1; grid-row:4; }
+  #competitions .competition-grid > .competition-card:nth-child(n) {
+    top:auto;
+    right:auto;
+    left:auto;
+  }
+
+  #competitions .competition-card,
+  #competitions .competition-card:nth-child(even) {
+    position:relative;
+    top:auto;
+    right:auto;
+    left:auto;
+    width:100%;
+    min-height:0;
+    transform:none !important;
+  }
+}

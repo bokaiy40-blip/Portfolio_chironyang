@@ -882,7 +882,11 @@ const aboutFace = document.querySelector<HTMLElement>('#about-face')!
 let aboutInitialized = false
 let isFlipped = false
 const toggleCard = () => {
-  if (aboutProfileImage && !aboutProfileImage.hasAttribute('src')) applyResponsiveImage(aboutProfileImage, '/about-profile-2026.webp', '120px')
+  if (aboutProfileImage && !aboutProfileImage.hasAttribute('src')) {
+    aboutProfileImage.loading = 'eager'
+    aboutProfileImage.fetchPriority = 'high'
+    applyResponsiveImage(aboutProfileImage, '/about-profile-2026.webp', '160px')
+  }
   isFlipped = !isFlipped
   flipCard.classList.toggle('is-flipped', isFlipped)
   document.documentElement.classList.toggle('is-card-flipped', isFlipped)
