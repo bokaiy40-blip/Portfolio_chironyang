@@ -102,7 +102,6 @@ html[lang=en] .contact-step h3, html[lang=en] .education-brand strong { overflow
 .practice-wall-copy h3 a:focus-visible, .project-link { text-decoration:underline; text-underline-offset:.2em }
 .project-link { margin:.75em 0; align-self:flex-start; font-size:.9rem }
 
-.contact-badge-static { width:100%; height:100%; object-fit:contain }
 @media(max-width:400px) { .header-actions { gap:1px } .language-switch {padding:7px} }
 
 @media(max-width:360px) {
