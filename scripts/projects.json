@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "embedded-control",
+    "title": [
+      "STM32 机电控制原型",
+      "STM32 mechatronic control"
+    ],
+    "role": [
+      "南京 · 嵌入式开发实习",
+      "Nanjing · Embedded engineering internship"
+    ],
+    "overview": [
+      "原型需要把视觉模块的识别结果传到主控和串口屏，让操作者在同一个界面观察设备状态。",
+      "The prototype needed to carry recognition results from a vision module to the main controller and display device status on a touchscreen."
+    ],
+    "work": [
+      "我在 STM32G4 上编写状态机、外设驱动和数据记录逻辑，参与 K210、主控和串口屏之间的 UART 通信联调，并完成界面开发和装配调试。",
+      "I wrote state-machine logic, peripheral drivers and data logging on the STM32G4. I integrated UART messages between the K210, controller and touchscreen, developed the interface and helped assemble and debug the prototype."
+    ],
+    "result": [
+      "从视觉识别到屏幕显示的端到端响应时间低于 8 秒。",
+      "The end-to-end response from visual recognition to the screen was under eight seconds."
+    ],
+    "photo": "/practice/research-institute.webp"
+  },
+  {
+    "slug": "robot-navigation",
+    "title": [
+      "视觉复合机器人",
+      "Vision-guided mobile manipulation"
+    ],
+    "role": [
+      "大连理工大学 · 校级大创项目负责人",
+      "Dalian University of Technology · Student project lead"
+    ],
+    "overview": [
+      "在 ROSMASTER X3 Plus 移动平台上，移动操作需要可靠的地图、定位和导航作为基础。",
+      "Mobile manipulation on the ROSMASTER X3 Plus required a working map, localization and navigation stack."
+    ],
+    "work": [
+      "我负责项目，配置和测试 ROS 导航功能，通过 Gmapping 建图、AMCL 定位和 RViz 可视化观察平台的运行情况。",
+      "I led the project, configured ROS navigation and tested the platform using Gmapping for mapping, AMCL for localization and RViz for inspection."
+    ],
+    "result": [
+      "完成了实机导航配置与测试，并根据机器人周围环境调整局部代价地图参数。",
+      "I tested the navigation configuration on the robot and tuned the local costmap parameters against its surroundings."
+    ],
+    "photo": "/practice/robotics-project.webp"
+  },
+  {
+    "slug": "iot-design",
+    "title": [
+      "物联网系统现场联调",
+      "Field integration for an IoT system"
+    ],
+    "role": [
+      "全国大学生物联网设计竞赛",
+      "National Undergraduate IoT Design Competition"
+    ],
+    "overview": [
+      "现场环境光线不足，光电门的工作条件与最初调试时出现差异。",
+      "Lighting at the competition venue differed from the conditions in which the optical gate had been tested."
+    ],
+    "work": [
+      "发现现场光照问题后，我设计了光电门补光 PCB，并参与硬件连接、数据采集和整机联调。",
+      "After identifying the lighting issue, I designed a supplemental-lighting PCB for the optical gate and worked on hardware connections, data acquisition and system integration."
+    ],
+    "result": [
+      "团队获得 2026 年全国大学生物联网设计竞赛全国二等奖。项目折页可在作品集竞赛板块查看。",
+      "The team received a national second prize in 2026. The project brochure is available in the competition gallery."
+    ],
+    "photo": "/competitions/iot-design.webp"
+  },
+  {
+    "slug": "digit-recognition",
+    "title": [
+      "手写数字识别",
+      "Handwritten digit recognition"
+    ],
+    "role": [
+      "香港中文大学 · 暑期学校",
+      "The Chinese University of Hong Kong · Summer school"
+    ],
+    "overview": [
+      "将 MNIST 上训练的数字分类器接入手写界面，让使用者可以直接绘制数字并得到结果。",
+      "The project connected an MNIST classifier to a drawing interface so a user could write a digit and see a prediction."
+    ],
+    "work": [
+      "我使用 PyTorch 构建卷积神经网络，并用 Tkinter 开发手写输入和识别界面。",
+      "I built a convolutional neural network in PyTorch and developed the drawing and recognition interface in Tkinter."
+    ],
+    "result": [
+      "模型在测试集上的准确率约为 98%，暑校项目成绩为 A。",
+      "The model reached about 98% test accuracy. I received an A for the summer program."
+    ],
+    "photo": "/practice/handwriting-recognition.webp"
+  },
+  {
+    "slug": "terrain-visualization",
+    "title": [
+      "地形数据可视化",
+      "Terrain data visualization"
+    ],
+    "role": [
+      "发明专利申请 · 第二作者",
+      "Invention patent application · Second author"
+    ],
+    "overview": [
+      "将采样的数字高程模型数据转换成可读的图形，供技术资料展示。",
+      "The project needed readable figures to present sampled digital elevation model data in technical documentation."
+    ],
+    "work": [
+      "我使用 Python 绘制地形剖面，整理图表与说明资料，并参与专利申请文档的撰写。",
+      "I plotted terrain profiles in Python, organized the figures and supporting descriptions, and contributed to the patent application documents."
+    ],
+    "result": [
+      "图形与配套说明用于呈现项目结果，我作为第二作者参与了该发明专利申请。",
+      "The figures and accompanying descriptions illustrated the project results. I contributed to the invention patent application as second author."
+    ],
+    "photo": "/practice/patent-notice.webp"
+  }
+]

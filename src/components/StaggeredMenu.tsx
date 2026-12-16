@@ -1,3 +1,4 @@
+import { t, english } from '../locale'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import { gsap } from 'gsap'
 import './StaggeredMenu.css'
@@ -323,12 +324,12 @@ const StaggeredMenu = ({
           <div key={`${color}-${index}`} className="sm-prelayer" style={{ background: color }} />
         ))}
       </div>
-      <header className="staggered-menu-header" aria-label="主导航菜单">
+      <header className="staggered-menu-header" aria-label={t('主导航菜单', 'Main navigation')}>
         {showLogo && <div className="sm-logo" aria-label="Logo"><span>CHIRON</span></div>}
         <button
           ref={toggleBtnRef}
           className="sm-toggle"
-          aria-label={open ? '关闭菜单' : '打开菜单'}
+          aria-label={open ? t('关闭菜单', 'Close menu') : t('打开菜单', 'Open menu')}
           aria-expanded={open}
           aria-controls="staggered-menu-panel"
           onClick={toggleMenu}
@@ -360,8 +361,14 @@ const StaggeredMenu = ({
               </li>
             ))}
           </ul>
+          <div className="sm-preferences">
+            <a href={english ? '/en/resume/' : '/resume/'}>{t('简历与项目', 'Résumé and projects')}</a>
+            <a href={location.pathname + (new URLSearchParams(location.search).get('mode') === 'lite' ? '' : '?mode=lite') + location.hash}>
+              {new URLSearchParams(location.search).get('mode') === 'lite' ? t('自动画质', 'Automatic quality') : t('轻量模式', 'Lite mode')}
+            </a>
+          </div>
           {displaySocials && socialItems.length > 0 && (
-            <div className="sm-socials" aria-label="社交链接">
+            <div className="sm-socials" aria-label={t('社交链接', 'Social links')}>
               <h3 className="sm-socials-title">SOCIALS</h3>
               <ul className="sm-socials-list" role="list">
                 {socialItems.map((social, index) => (

@@ -136,7 +136,7 @@ export const createTopography = (container: HTMLElement, options: TopographyOpti
   let renderer: Renderer
 
   try {
-    renderer = new Renderer({ webgl: 2, alpha: true, premultipliedAlpha: true, antialias: false, dpr: Math.min(window.devicePixelRatio || 1, 2) })
+    renderer = new Renderer({ webgl: 2, alpha: true, premultipliedAlpha: true, antialias: false, dpr: Math.min(window.devicePixelRatio || 1, window.matchMedia('(pointer: coarse)').matches ? 1.25 : 2) })
   } catch {
     container.classList.add('topography-fallback')
     return () => {}
@@ -209,7 +209,14 @@ export const createTopography = (container: HTMLElement, options: TopographyOpti
   let pageVisible = !document.hidden
   let scrollStopTimer: number | undefined
   const t0 = performance.now()
+  const frameInterval = matchMedia('(pointer: coarse)').matches ? 1000 / 30 : 0
+  let lastFrame = -Infinity
   const loop = (now: number) => {
+    if (now - lastFrame < frameInterval - 1) {
+      raf = requestAnimationFrame(loop)
+      return
+    }
+    lastFrame = now
     const time = (now - t0) * 0.001
     const amplitude = config.morphAmount
     const speed = reducedMotion ? 0 : config.speed
