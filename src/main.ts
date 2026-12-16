@@ -11,6 +11,8 @@ import { createRoot } from 'react-dom/client'
 import StaggeredMenu from './components/StaggeredMenu'
 import { mediaUrl, applyResponsiveImage, imageSources, prefersLightMedia } from './media'
 
+document.documentElement.classList.add('app-styles-ready')
+
 gsap.registerPlugin(ScrollTrigger)
 
 const smoothScroll = prefersLightMedia() ? undefined : new Lenis({
