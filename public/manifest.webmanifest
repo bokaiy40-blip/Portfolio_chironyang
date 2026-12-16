@@ -9,13 +9,13 @@
   "theme_color": "#d2ff00",
   "icons": [
     {
-      "src": "/chiron-app-icon-192.png",
+      "src": "/chiron-app-icon-192-v2.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/chiron-app-icon-512.png",
+      "src": "/chiron-app-icon-512-v2.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
